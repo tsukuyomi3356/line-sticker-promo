@@ -71,11 +71,16 @@ def run():
     org_id,channel_id=matching[0]
     print("CHANNEL=Threads @tsukuyomi3356",flush=True)
 
-    q=("query {posts(first: 100, input: {organizationId: " + json.dumps(org_id)
-       + ", filter: {channelIds: [" + json.dumps(channel_id)
-       + '], startDate: "2026-10-19T00:00:00.000Z", endDate: "2026-10-22T00:00:00.000Z"}'
-       + ", sort: [{field: dueAt, direction: desc}]})"
-       + "{edges {node {id text dueAt channelId}} pageInfo {hasNextPage}}}")
+    # Official Buffer GraphQL posts syntax: status/channelIds are filter keys;
+    # sort belongs to posts(), not input. Only scheduled posts need a
+    # preflight check since the requested 17:17 time is still in the future.
+    q=("query { posts(first: 100, input: {organizationId: "
+       + json.dumps(org_id)
+       + ", filter: {status: [scheduled], channelIds: ["
+       + json.dumps(channel_id)
+       + "] } }, sort: [{field: dueAt, direction: asc}])"
+       + " {edges {node {id text dueAt channelId}}"
+       + " pageInfo {hasNextPage endCursor}} }")
     posts=gql(q).get("posts") or {}
     if not isinstance(posts.get("edges"), list):
         stop("Cannot check for duplicate posts")
