@@ -31,6 +31,10 @@ def gql(query):
     except (URLError, TimeoutError, ValueError):
         stop("Buffer API communication failed")
     if output.get("errors"):
+        for err in output["errors"][:3]:
+            # Redact our credential if the server unexpectedly echoes it.
+            details = str(err.get("message", "unknown")).replace(KEY, "[redacted]")
+            print("BUFFER_GRAPHQL_ERROR: " + details[:350], flush=True)
         stop("Buffer API GraphQL error; count=" + str(len(output["errors"])))
     if not isinstance(output.get("data"), dict):
         stop("Buffer returned no data")
@@ -71,16 +75,13 @@ def run():
     org_id,channel_id=matching[0]
     print("CHANNEL=Threads @tsukuyomi3356",flush=True)
 
-    # Official Buffer GraphQL posts syntax: status/channelIds are filter keys;
-    # sort belongs to posts(), not input. Only scheduled posts need a
-    # preflight check since the requested 17:17 time is still in the future.
-    q=("query { posts(first: 100, input: {organizationId: "
-       + json.dumps(org_id)
-       + ", filter: {status: [scheduled], channelIds: ["
+
+    # Use Buffer's documented posts() pagination query with the minimum
+    # supported arguments. Do not request a sort order.
+    q=("query {posts(first: 20, input: {organizationId: "
+       + json.dumps(org_id) + ", filter: {status: [scheduled], channelIds: ["
        + json.dumps(channel_id)
-       + "] } }, sort: [{field: dueAt, direction: asc}])"
-       + " {edges {node {id text dueAt channelId}}"
-       + " pageInfo {hasNextPage endCursor}} }")
+       + "]}}) {edges {node {id text dueAt channelId}} pageInfo {hasNextPage endCursor}}}")
     posts=gql(q).get("posts") or {}
     if not isinstance(posts.get("edges"), list):
         stop("Cannot check for duplicate posts")
