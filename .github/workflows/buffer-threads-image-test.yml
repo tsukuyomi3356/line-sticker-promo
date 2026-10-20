@@ -1,0 +1,23 @@
+name: Buffer Threads 16-sticker image reservation test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: single-threads-image-test-20261020
+  cancel-in-progress: false
+
+jobs:
+  reserve-image-post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Check out private automation repository
+        uses: actions/checkout@v4
+      - name: Reserve one Threads image post for 17-17 JST
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python3 scripts/reserve_threads_image_test.py
