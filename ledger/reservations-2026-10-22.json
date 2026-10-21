@@ -238,6 +238,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-22:threads:37323397",
+      "service": "threads",
+      "sticker_id": "37323397",
+      "title": "ごはん写真への返信｜かわいい食事反応",
+      "text": "友達から届いた料理や外食の写真。おいしそう、と返すだけでなく、味やお店を聞いたり、盛り付けやボリュームに反応したりすると会話が続きます。ハムスターが「何味なの？」「どこで食べたの？」など、食事写真への自然なリアクションを届けるスタンプです。\n\nhttps://line.me/S/sticker/37323397",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37323397.jpg",
+      "image_sha256": "30119c606c443f8617439c50b63ff51a6c3eea81d5b7bae9be51349de9a625d7",
+      "pattern": "使用場面型",
+      "opener": "友達から届いた料理や外食の写真。おいしそう、と返すだけでなく、味やお店を聞いたり、盛り付けやボリュームに反応したりすると会話が続きます。ハムスターが「何味なの？」「どこで食べたの？」など、食事写真への自然なリアクションを届けるスタンプです。",
+      "scheduled_at": "2026-10-22T09:47:00+09:00",
+      "state": "attempting"
     }
   ]
 }
