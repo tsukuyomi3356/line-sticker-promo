@@ -146,7 +146,7 @@
       "service": "x",
       "sticker_id": "37344316",
       "title": "やかんの小ツッコミ｜面白い返事・日常",
-      "text": "その話、そこにツッコむ!? やかんが「情報量多い！」「急に真面目！」と反応。友達との雑談に使える16個です。\nhttps://line.me/S/sticker/37344316",
+      "text": "友達の話が急展開したり、一度にいろいろ届いたり。「ちょっと待ってw」とやかんが反応。気軽な雑談に添えるツッコミ16個です。\nhttps://line.me/S/sticker/37344316",
       "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/569dcedf2d58afb189254dbc008145f6e56e7133/stamps/daily-20261021-37344316.jpg",
       "image_sha256": "a496cdad57437dd8d9db35eb56754835c6d89b38f09d086c58cc84cf29f3379a",
       "scheduled_at": "2026-10-21T21:35:00+09:00",
@@ -155,9 +155,11 @@
       "asset_ids": [
         null
       ],
-      "text_edit_state": "準備中",
+      "text_edit_state": "変更成功",
       "text_before_edit": "その話、そこにツッコむ!? やかんが「情報量多い！」「急に真面目！」と反応。友達との雑談に使える16個です。\nhttps://line.me/S/sticker/37344316",
-      "text_edit_target": "友達の話が急展開したり、一度にいろいろ届いたり。「ちょっと待ってw」とやかんが反応。気軽な雑談に添えるツッコミ16個です。\nhttps://line.me/S/sticker/37344316"
+      "text_edit_target": "友達の話が急展開したり、一度にいろいろ届いたり。「ちょっと待ってw」とやかんが反応。気軽な雑談に添えるツッコミ16個です。\nhttps://line.me/S/sticker/37344316",
+      "text_character_count": 96,
+      "text_edit_verified_at": "2026-10-21T14:32:19.013358+09:00"
     },
     {
       "key": "2026-10-21:x:37344293",
