@@ -126,7 +126,7 @@
       "service": "x",
       "sticker_id": "37397712",
       "title": "返信ゆっくり｜あとで返す・既読の連絡",
-      "text": "読んだよ。でも、すぐには返せない…。そんなときは亀がひと言。「あとで返すね」「待ってくれてありがとう」など16個。\nhttps://line.me/S/sticker/37397712",
+      "text": "仕事中や外出中、読めたけれどすぐ返せないLINEに。亀が「夜に返すね」とお知らせ。返信を待ってくれた相手へのお礼にも使える16個。\nhttps://line.me/S/sticker/37397712",
       "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/569dcedf2d58afb189254dbc008145f6e56e7133/stamps/daily-20261021-37397712.jpg",
       "image_sha256": "acb168c38277ca40069042d758bdcbf1a71c543e5129cf55e5038adc85af1e07",
       "scheduled_at": "2026-10-21T20:35:00+09:00",
@@ -135,9 +135,11 @@
       "asset_ids": [
         null
       ],
-      "text_edit_state": "準備中",
+      "text_edit_state": "変更成功",
       "text_before_edit": "読んだよ。でも、すぐには返せない…。そんなときは亀がひと言。「あとで返すね」「待ってくれてありがとう」など16個。\nhttps://line.me/S/sticker/37397712",
-      "text_edit_target": "仕事中や外出中、読めたけれどすぐ返せないLINEに。亀が「夜に返すね」とお知らせ。返信を待ってくれた相手へのお礼にも使える16個。\nhttps://line.me/S/sticker/37397712"
+      "text_edit_target": "仕事中や外出中、読めたけれどすぐ返せないLINEに。亀が「夜に返すね」とお知らせ。返信を待ってくれた相手へのお礼にも使える16個。\nhttps://line.me/S/sticker/37397712",
+      "text_character_count": 100,
+      "text_edit_verified_at": "2026-10-21T14:32:11.360426+09:00"
     },
     {
       "key": "2026-10-21:x:37344316",
