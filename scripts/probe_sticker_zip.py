@@ -23,7 +23,7 @@ def main():
                 infos=archive.infolist()
                 if len(infos)>120:raise ValueError("Unreasonable number of entries")
                 items=[i.filename for i in infos if not i.is_dir() and i.filename.lower().endswith(SUFFIX)]
-                regular=[p for p in items if re.fullmatch(r"(?:[0-9]+|[0-9]+@[0-9]x)\\.(?:png|webp|jpe?g)",p,re.I)]
+                regular=[p for p in items if re.fullmatch(r"(?:[0-9]+|[0-9]+@[0-9]x)\.(?:png|webp|jpe?g)",p,re.I)]
                 print(f"CANDIDATE_{n}=ZIP_OK SIZE={len(data)} ALL_IMAGES={len(items)} NUMERIC_IMAGES={len(regular)}")
                 print(f"CANDIDATE_{n}_ENTRY_SAMPLES={items[:9]}")
                 if len(regular) in (8,16,24):
