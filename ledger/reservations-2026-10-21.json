@@ -45,6 +45,17 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-21:x:37431938",
+      "service": "x",
+      "sticker_id": "37431938",
+      "title": "会話をやさしく終える2｜またね・返信不要",
+      "text": "会話を終えたいけれど、そっけなくしたくない。「ありがとう、またね」「お返事はお気になさらず」など、気遣いを添える24個。\nhttps://line.me/S/sticker/37431938",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/569dcedf2d58afb189254dbc008145f6e56e7133/stamps/daily-20261021-37431938.jpg",
+      "image_sha256": "b81b03bd46b4512a02437f50c883067d2c2fd3d294597613156a205095caad3b",
+      "scheduled_at": "2026-10-21T17:35:00+09:00",
+      "state": "attempting"
     }
   ]
 }
