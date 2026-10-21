@@ -70,6 +70,24 @@ def main():
     ledger=json.loads(Path(sys.argv[2]).read_text(encoding="utf-8"))
     if ledger.get("reconciled_with_buffer") is not True or ledger.get("legacy_history_imported") is not True:
         stop("Ledger must be confirmed fully migrated and reconciled")
+    # Conservative exclusions imported from the historical Library ledger.
+    # These are a partial list: absence here never proves a sticker was unposted.
+    hold_path=Path("ledger/legacy-holds-2026-10-20.json")
+    if not hold_path.is_file():
+        stop("Missing conservative historic hold list")
+    holds=json.loads(hold_path.read_text(encoding="utf-8"))
+    if holds.get("reconciled_with_buffer") is not False or holds.get("legacy_history_imported") is not False:
+        stop("Unexpected change in historical hold-list safety markers")
+    blocked=set()
+    for item in holds.get("historical_posts",[]):
+        for channel in item.get("channels",[]):
+            blocked.add((channel,str(item.get("sticker_id",""))))
+    for item in holds.get("reserved_2026_10_20",[]):
+        for channel in item.get("channels",[]):
+            blocked.add((channel,str(item.get("sticker_id",""))))
+    for item in req["posts"]:
+        if (item.get("channel"),str(item.get("sticker_id"))) in blocked:
+            stop("Request includes historically promoted or reserved sticker")
     records=ledger.get("posts")
     if not isinstance(records,list):
         stop("Ledger posts missing")
