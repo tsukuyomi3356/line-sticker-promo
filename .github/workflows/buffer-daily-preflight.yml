@@ -1,6 +1,12 @@
 name: Buffer X and Threads queue preflight (read only)
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - feature/safe-daily-promo-20261021
+    paths:
+      - '.github/workflows/buffer-daily-preflight.yml'
+      - 'scripts/buffer_daily_preflight.py'
 permissions:
   contents: read
 concurrency:
