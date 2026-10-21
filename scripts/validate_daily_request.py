@@ -58,6 +58,8 @@ def validate(data, today=None, now=None):
             errors.append(prefix + ": post text must contain product URL")
         elif len(text) > (140 if channel == "x" else 500):
             errors.append(prefix + ": post text exceeds configured limit")
+        elif channel == "threads" and not text.rstrip().endswith("？"):
+            errors.append(prefix + ": Threads post must end with Japanese question mark")
         image = entry.get("image_url")
         if not isinstance(image, str) or not IMAGE.fullmatch(image):
             errors.append(prefix + ": verified public collage URL is required")
