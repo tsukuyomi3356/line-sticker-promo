@@ -6,7 +6,7 @@
       "service": "x",
       "sticker_id": "37431926",
       "title": "〇〇のように11｜植物の面白い例え・日常",
-      "text": "返事に植物のたとえをひとつ。サボテンのトゲトゲ気分も、桜のお祝いも。友達へのお礼やリアクションに使える16個です。\nhttps://line.me/S/sticker/37431926",
+      "text": "友達に少しきつく返してしまったあとや、うれしい報告にお祝いを送りたいときに。サボテンや桜が気持ちを例える、植物の日常返信16個。\nhttps://line.me/S/sticker/37431926",
       "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/569dcedf2d58afb189254dbc008145f6e56e7133/stamps/daily-20261021-37431926.jpg",
       "image_sha256": "c5776828c7c0ce12420dd8aa073bfe2277bed4b097bc6425f9a525d290bd6341",
       "scheduled_at": "2026-10-21T14:35:00+09:00",
@@ -15,9 +15,11 @@
       "asset_ids": [
         null
       ],
-      "text_edit_state": "準備中",
+      "text_edit_state": "変更成功",
       "text_before_edit": "返事に植物のたとえをひとつ。サボテンのトゲトゲ気分も、桜のお祝いも。友達へのお礼やリアクションに使える16個です。\nhttps://line.me/S/sticker/37431926",
-      "text_edit_target": "友達に少しきつく返してしまったあとや、うれしい報告にお祝いを送りたいときに。サボテンや桜が気持ちを例える、植物の日常返信16個。\nhttps://line.me/S/sticker/37431926"
+      "text_edit_target": "友達に少しきつく返してしまったあとや、うれしい報告にお祝いを送りたいときに。サボテンや桜が気持ちを例える、植物の日常返信16個。\nhttps://line.me/S/sticker/37431926",
+      "text_character_count": 99,
+      "text_edit_verified_at": "2026-10-21T14:31:27.148049+09:00"
     },
     {
       "key": "2026-10-21:x:37431943",
