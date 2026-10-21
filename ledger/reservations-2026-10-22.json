@@ -187,6 +187,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-22:threads:37341306",
+      "service": "threads",
+      "sticker_id": "37341306",
+      "title": "やさしい聞き返し｜質問・確認・予定の返事",
+      "text": "予定の話が進んでから「何時だったっけ」「どこ集合？」と聞き直したくなること、ありますよね。日時・場所・人数・持ち物・変更点などを、角を立てずにもう一度確認したい場面に。友達との予定調整やグループLINEで、短い言葉でもやわらかく伝えられるスタンプです。\n\nhttps://line.me/S/sticker/37341306",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37341306.jpg",
+      "image_sha256": "75800f8fa2338ea6e86782d04a82429ae479b0092ff29fac26ec0776f2c07016",
+      "pattern": "共感・あるある型",
+      "opener": "予定の話が進んでから「何時だったっけ」「どこ集合？」と聞き直したくなること、ありますよね。日時・場所・人数・持ち物・変更点などを、角を立てずにもう一度確認したい場面に。友達との予定調整やグループLINEで、短い言葉でもやわらかく伝えられるスタンプです。",
+      "scheduled_at": "2026-10-22T06:47:00+09:00",
+      "state": "attempting"
     }
   ]
 }
