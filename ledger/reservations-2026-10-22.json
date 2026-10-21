@@ -272,6 +272,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-22:threads:37323392",
+      "service": "threads",
+      "sticker_id": "37323392",
+      "title": "〇〇のように第6弾｜日常の面白い例え",
+      "text": "「ハシビロコウのように待機中」「カタツムリのように進む」「ドミノのように予定が崩れた」。普通に状況を伝えるより、少し笑える例えを添えたいときに使えるシリーズです。ナマケモノのようにやる気が出ない日など、日常の小さな本音を雑談や返信に混ぜられます。\n\nhttps://line.me/S/sticker/37323392",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37323392.jpg",
+      "image_sha256": "36a44fa398a6cca652f2c64f40da2828138aeca1f6bbdfc3142d3f1114ac07f7",
+      "pattern": "共感・あるある型",
+      "opener": "「ハシビロコウのように待機中」「カタツムリのように進む」「ドミノのように予定が崩れた」。普通に状況を伝えるより、少し笑える例えを添えたいときに使えるシリーズです。ナマケモノのようにやる気が出ない日など、日常の小さな本音を雑談や返信に混ぜられます。",
+      "scheduled_at": "2026-10-22T11:47:00+09:00",
+      "state": "attempting"
     }
   ]
 }
