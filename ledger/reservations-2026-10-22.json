@@ -114,7 +114,11 @@
       "pattern": "面白さ・意外性型",
       "opener": "待機中、予定が崩れた、やる気ゼロ。日常の状態を動物や物に例えて伝える16個です。",
       "scheduled_at": "2026-10-22T11:25:00+09:00",
-      "state": "attempting"
+      "state": "created",
+      "post_id": "6ad91c62c21668bfe51ae809",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
