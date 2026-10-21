@@ -1,5 +1,10 @@
 name: Daily promo guardrail tests (no posting)
 on:
+  pull_request:
+    paths:
+      - 'scripts/validate_daily_request.py'
+      - 'tests/test_validate_daily_request.py'
+      - '.github/workflows/daily-promo-tests.yml'
   push:
     paths:
       - 'scripts/validate_daily_request.py'
