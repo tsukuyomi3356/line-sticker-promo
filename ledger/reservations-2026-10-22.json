@@ -221,6 +221,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-22:threads:37341290",
+      "service": "threads",
+      "sticker_id": "37341290",
+      "title": "決められない裁判長｜迷い・保留・返事",
+      "text": "誘いや相談に返事をしたいけれど、まだ決めきれない。そんな迷いを、決められない裁判長が少しユーモラスに表します。「迷い中」「二択」「保留」といった気持ちを重くしすぎず伝えたい場面に。結論を急がず、考える時間がほしいときの返信にも使える16個です。\n\nhttps://line.me/S/sticker/37341290",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37341290.jpg",
+      "image_sha256": "fca4faf16a72caff68a926fadfed62433397ff73f8884cb7c253e3168b274678",
+      "pattern": "悩み解決型",
+      "opener": "誘いや相談に返事をしたいけれど、まだ決めきれない。そんな迷いを、決められない裁判長が少しユーモラスに表します。「迷い中」「二択」「保留」といった気持ちを重くしすぎず伝えたい場面に。結論を急がず、考える時間がほしいときの返信にも使える16個です。",
+      "scheduled_at": "2026-10-22T08:47:00+09:00",
+      "state": "attempting"
     }
   ]
 }
