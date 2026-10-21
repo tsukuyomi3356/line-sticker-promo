@@ -295,7 +295,11 @@
       "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/569dcedf2d58afb189254dbc008145f6e56e7133/stamps/daily-20261021-37130802.jpg",
       "image_sha256": "9f85602154f166856df74f88e22d07360a2e1750f80e0e96f4dfa42ad26e63da",
       "scheduled_at": "2026-10-21T23:42:00+09:00",
-      "state": "attempting"
+      "state": "created",
+      "post_id": "6ad84b7f9fdbc474fb004d7f",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
