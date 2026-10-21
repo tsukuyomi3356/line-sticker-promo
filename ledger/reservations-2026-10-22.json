@@ -85,6 +85,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-22:x:37323393",
+      "service": "x",
+      "sticker_id": "37323393",
+      "title": "バイトのシフト交代｜相談・勤務変更連絡",
+      "text": "シフト交代や勤務変更の相談を、短く分かりやすく。確認からお礼までそろえた連絡用スタンプです。\nhttps://line.me/S/sticker/37323393",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37323393.jpg",
+      "image_sha256": "5a8e329accd7cc6ee216bd12cfb90d77cbce96158b1311c77e29dfd229ea1819",
+      "pattern": "シンプル紹介型",
+      "opener": "シフト交代や勤務変更の相談を、短く分かりやすく。確認からお礼までそろえた連絡用スタンプです。",
+      "scheduled_at": "2026-10-22T10:25:00+09:00",
+      "state": "attempting"
     }
   ]
 }
