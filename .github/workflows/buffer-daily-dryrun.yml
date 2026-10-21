@@ -1,0 +1,24 @@
+name: Daily Buffer booking safety dry run (no posting)
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - feature/safe-daily-promo-20261021
+    paths:
+      - 'scripts/buffer_reserve_daily.py'
+      - '.github/workflows/buffer-daily-dryrun.yml'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Syntax check only - no Buffer post
+        run: python3 -m py_compile scripts/buffer_reserve_daily.py scripts/buffer_daily_preflight.py scripts/validate_daily_request.py
+      - name: Explain missing prerequisites
+        run: |
+          echo "SYNTAX_CHECK_OK: no Buffer write attempted"
+          echo "BLOCKED: requires verified request, public image collage and reconciled historical ledger"
+          echo "BLOCKED: durable crash-safe posting writer not yet enabled"
