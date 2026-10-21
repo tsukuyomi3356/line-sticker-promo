@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-22",
+  "posts": [
+    {
+      "key": "2026-10-22:x:37341318",
+      "service": "x",
+      "sticker_id": "37341318",
+      "title": "船釣り仲間｜出船・釣果・帰港連絡",
+      "text": "出船前の集合から釣果、帰港まで。船釣り仲間との連絡をひとまとめにしたスタンプです。\nhttps://line.me/S/sticker/37341318",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37341318.jpg",
+      "image_sha256": "cc706f65201eca81898242365eb9dc3312f2fe2718fbb63afea5b360e1e2e15b",
+      "pattern": "使用場面型",
+      "opener": "出船前の集合から釣果、帰港まで。船釣り仲間との連絡をひとまとめにしたスタンプです。",
+      "scheduled_at": "2026-10-22T05:25:00+09:00",
+      "state": "attempting"
+    }
+  ]
+}
