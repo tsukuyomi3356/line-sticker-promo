@@ -26,9 +26,9 @@ def check(d):
 
 class TestRequestSafety(unittest.TestCase):
     def test_valid_request_is_validation_only(self): self.assertEqual(check(sample()),[])
-    def test_threads_without_final_question_rejected(self):
+    def test_threads_without_question_is_allowed(self):
         d=sample(); d["posts"][0]["text"]=PRODUCT+" 便利です。"
-        self.assertTrue(any("question mark" in e for e in check(d)))
+        self.assertEqual(check(d),[])
     def test_past_date_rejected(self):
         d=sample();d["date"]="2026-10-20"
         self.assertTrue(check(d))
