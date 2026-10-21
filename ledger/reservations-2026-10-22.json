@@ -97,7 +97,11 @@
       "pattern": "シンプル紹介型",
       "opener": "シフト交代や勤務変更の相談を、短く分かりやすく。確認からお礼までそろえた連絡用スタンプです。",
       "scheduled_at": "2026-10-22T10:25:00+09:00",
-      "state": "attempting"
+      "state": "created",
+      "post_id": "6ad91c5c2109dcc39c07d404",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
