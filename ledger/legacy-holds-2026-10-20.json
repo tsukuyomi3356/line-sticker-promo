@@ -1,0 +1,63 @@
+{
+  "source": "LINEスタンプ_SNS宣伝台帳.md",
+  "source_library_id": "libfile_9615883be4388191a0e5e2ae51679328",
+  "note": "PARTIAL_IMPORT_ONLY: This file is a conservative hold list, NOT an authoritative, complete posting ledger. Do not set reconciled_with_buffer or legacy_history_imported true.",
+  "historical_posts": [
+    {
+      "sticker_id": "37323440",
+      "channels": [
+        "x",
+        "threads"
+      ],
+      "reason": "Historical Buffer Sent 2026-10-19"
+    },
+    {
+      "sticker_id": "37341293",
+      "channels": [
+        "threads"
+      ],
+      "reason": "Historical Buffer Sent 2026-10-18"
+    }
+  ],
+  "reserved_2026_10_20": [
+    {
+      "sticker_id": "37397742",
+      "channels": [
+        "x",
+        "threads"
+      ]
+    },
+    {
+      "sticker_id": "37397729",
+      "channels": [
+        "x",
+        "threads"
+      ]
+    },
+    {
+      "sticker_id": "37352477",
+      "channels": [
+        "x",
+        "threads"
+      ]
+    },
+    {
+      "sticker_id": "37397724",
+      "channels": [
+        "x",
+        "threads"
+      ]
+    },
+    {
+      "sticker_id": "37397713",
+      "channels": [
+        "x",
+        "threads"
+      ]
+    }
+  ],
+  "unknown_historical_works": "Threads previous 51 Sent records and X 1 Sent need complete ID/text reconciliation; exclude uncertain titles rather than guess.",
+  "imported_at": "2026-10-21",
+  "reconciled_with_buffer": false,
+  "legacy_history_imported": false
+}
