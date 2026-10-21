@@ -86,7 +86,7 @@
       "service": "x",
       "sticker_id": "37431918",
       "title": "縁起物｜招き猫・だるまの幸運と応援",
-      "text": "大切な人の結果を待つ日に。招き猫やだるまが「幸あれ！」「きっと大丈夫！」と応援。励ましや感謝を伝える16個です。\nhttps://line.me/S/sticker/37431918",
+      "text": "試験や面接を控えた友達に、気負わせず応援を送りたい日に。招き猫やだるまが幸運を願う、励まし・感謝のスタンプ16個です。\nhttps://line.me/S/sticker/37431918",
       "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/569dcedf2d58afb189254dbc008145f6e56e7133/stamps/daily-20261021-37431918.jpg",
       "image_sha256": "2b4f6d258e1417088b919f3ebe528d61d40af3f6303b48799e2210210d85ca75",
       "scheduled_at": "2026-10-21T18:35:00+09:00",
@@ -95,9 +95,11 @@
       "asset_ids": [
         null
       ],
-      "text_edit_state": "準備中",
+      "text_edit_state": "変更成功",
       "text_before_edit": "大切な人の結果を待つ日に。招き猫やだるまが「幸あれ！」「きっと大丈夫！」と応援。励ましや感謝を伝える16個です。\nhttps://line.me/S/sticker/37431918",
-      "text_edit_target": "試験や面接を控えた友達に、気負わせず応援を送りたい日に。招き猫やだるまが幸運を願う、励まし・感謝のスタンプ16個です。\nhttps://line.me/S/sticker/37431918"
+      "text_edit_target": "試験や面接を控えた友達に、気負わせず応援を送りたい日に。招き猫やだるまが幸運を願う、励まし・感謝のスタンプ16個です。\nhttps://line.me/S/sticker/37431918",
+      "text_character_count": 94,
+      "text_edit_verified_at": "2026-10-21T14:31:56.601725+09:00"
     },
     {
       "key": "2026-10-21:x:37431917",
