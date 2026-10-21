@@ -255,6 +255,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-22:threads:37323393",
+      "service": "threads",
+      "sticker_id": "37323393",
+      "title": "バイトのシフト交代｜相談・勤務変更連絡",
+      "text": "バイトのシフトを代わってほしいときや、勤務時間を確認したいときに使える連絡用スタンプです。「午前なら入れます」「何時までですか」「店長に確認します」など、相談から確定、お礼までの流れをカバー。文字だけだと少し硬くなりやすい連絡を、見やすく伝えたい場面に向いています。\n\nhttps://line.me/S/sticker/37323393",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37323393.jpg",
+      "image_sha256": "5a8e329accd7cc6ee216bd12cfb90d77cbce96158b1311c77e29dfd229ea1819",
+      "pattern": "悩み解決型",
+      "opener": "バイトのシフトを代わってほしいときや、勤務時間を確認したいときに使える連絡用スタンプです。「午前なら入れます」「何時までですか」「店長に確認します」など、相談から確定、お礼までの流れをカバー。文字だけだと少し硬くなりやすい連絡を、見やすく伝えたい場面に向いています。",
+      "scheduled_at": "2026-10-22T10:47:00+09:00",
+      "state": "attempting"
     }
   ]
 }
