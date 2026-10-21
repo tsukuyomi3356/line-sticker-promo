@@ -323,6 +323,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-22:threads:37300174",
+      "service": "threads",
+      "sticker_id": "37300174",
+      "title": "名古屋弁・愛知の方言｜日常会話と返事",
+      "text": "味噌カツのキャラクターが、名古屋弁で日常会話。「やっとかめ！」「でらうまい！」「ほんだがね」「行こまい」「いかんて！」など、挨拶・返事・お誘い・リアクションに使える言葉がそろっています。愛知の家族や友達とのやり取りに、方言らしい温かさを添えたいときに。\n\nhttps://line.me/S/sticker/37300174",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37300174.jpg",
+      "image_sha256": "309e21cf9fa10207994a6d5b3100cd23c48836caaae913342bf66cc46fddd69a",
+      "pattern": "シンプル紹介型",
+      "opener": "味噌カツのキャラクターが、名古屋弁で日常会話。「やっとかめ！」「でらうまい！」「ほんだがね」「行こまい」「いかんて！」など、挨拶・返事・お誘い・リアクションに使える言葉がそろっています。愛知の家族や友達とのやり取りに、方言らしい温かさを添えたいときに。",
+      "scheduled_at": "2026-10-22T14:47:00+09:00",
+      "state": "attempting"
     }
   ]
 }
