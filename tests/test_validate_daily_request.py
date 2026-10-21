@@ -18,7 +18,7 @@ IMAGE="https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets
 def sample():
     return {"date":"2026-10-21","author_id":"242076","posts":[
       {"channel":"threads","sticker_id":"37344294","title":"宇宙の例え","product_url":PRODUCT,
-       "sticker_count":16,"image_url":IMAGE,"text":"宇宙を話題に "+PRODUCT,
+       "sticker_count":16,"image_url":IMAGE,"text":"宇宙を話題に "+PRODUCT+" 使ってみたいですか？",
        "scheduled_at":"2026-10-21T12:11:00+09:00","idempotency_key":"2026-10-21:threads:37344294"}]}
 
 def check(d):
@@ -26,6 +26,9 @@ def check(d):
 
 class TestRequestSafety(unittest.TestCase):
     def test_valid_request_is_validation_only(self): self.assertEqual(check(sample()),[])
+    def test_threads_without_final_question_rejected(self):
+        d=sample(); d["posts"][0]["text"]=PRODUCT+" 便利です。"
+        self.assertTrue(any("question mark" in e for e in check(d)))
     def test_past_date_rejected(self):
         d=sample();d["date"]="2026-10-20"
         self.assertTrue(check(d))
@@ -51,7 +54,7 @@ class TestRequestSafety(unittest.TestCase):
         d=sample();nextpost=deepcopy(d["posts"][0])
         nextpost["sticker_id"]="37344295"
         nextpost["product_url"]="https://line.me/S/sticker/37344295"
-        nextpost["text"]="別の投稿 "+nextpost["product_url"]
+        nextpost["text"]="別の投稿 "+nextpost["product_url"]+" どうですか？"
         nextpost["idempotency_key"]="2026-10-21:threads:37344295"
         nextpost["scheduled_at"]="2026-10-21T12:40:00+09:00"
         d["posts"].append(nextpost)
@@ -62,7 +65,7 @@ class TestRequestSafety(unittest.TestCase):
             p=deepcopy(sample()["posts"][0])
             p["sticker_id"]=str(37344000+n)
             p["product_url"]=f"https://line.me/S/sticker/{p['sticker_id']}"
-            p["text"]=p["product_url"]
+            p["text"]=p["product_url"]+" どうですか？"
             p["idempotency_key"]=f"2026-10-21:threads:{p['sticker_id']}"
             p["scheduled_at"]=(NOW+timedelta(hours=n+1)).isoformat()
             d["posts"].append(p)
