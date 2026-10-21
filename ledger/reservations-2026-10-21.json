@@ -210,6 +210,17 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-21:threads:37431918",
+      "service": "threads",
+      "sticker_id": "37431918",
+      "title": "縁起物｜招き猫・だるまの幸運と応援",
+      "text": "試験や挑戦を控えた友達へ、応援を送りたいときに。\n招き猫・だるま・鶴などの縁起物が、幸運を願う気持ちを届ける16個。「いい知らせ待ってます！」という返事にも。\nhttps://line.me/S/sticker/37431918",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/569dcedf2d58afb189254dbc008145f6e56e7133/stamps/daily-20261021-37431918.jpg",
+      "image_sha256": "2b4f6d258e1417088b919f3ebe528d61d40af3f6303b48799e2210210d85ca75",
+      "scheduled_at": "2026-10-21T18:42:00+09:00",
+      "state": "attempting"
     }
   ]
 }
