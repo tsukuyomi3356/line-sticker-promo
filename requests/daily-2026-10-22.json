@@ -1,0 +1,232 @@
+{
+  "date": "2026-10-22",
+  "timezone": "Asia/Tokyo",
+  "selection_summary": {
+    "latest": 0,
+    "existing_unpromoted": 10,
+    "sales_repromotion": 0,
+    "note": "作者ページ上位の最新作品と確認済み販売実績作品は過去履歴または前日予約に含まれ、14日間隔または一巡条件を満たさないため、既存未宣伝10作品へ振替。"
+  },
+  "products": [
+    {
+      "sticker_id": "37341318",
+      "title": "船釣り仲間｜出船・釣果・帰港連絡",
+      "author_id": "242076",
+      "count": 24,
+      "product_url": "https://store.line.me/stickershop/product/37341318/ja",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37341318.jpg",
+      "image_sha256": "cc706f65201eca81898242365eb9dc3312f2fe2718fbb63afea5b360e1e2e15b",
+      "selection_type": "existing_unpromoted",
+      "patterns": {
+        "x": "使用場面型",
+        "threads": "使用場面型"
+      },
+      "openers": {
+        "x": "出船前の集合から釣果、帰港まで。船釣り仲間との連絡をひとまとめにしたスタンプです。",
+        "threads": "船釣りの日は、出船時間や集合場所、釣り場の移動、帰港予定など、仲間への連絡が意外と多いもの。釣果報告や仕掛けの相談、帰宅のひと言まで、実際の流れに沿って使えるスタンプです。魚の話で盛り上がるグループLINEにも、予定を簡潔に共有したいときにも使えます。"
+      },
+      "texts": {
+        "x": "出船前の集合から釣果、帰港まで。船釣り仲間との連絡をひとまとめにしたスタンプです。\nhttps://line.me/S/sticker/37341318",
+        "threads": "船釣りの日は、出船時間や集合場所、釣り場の移動、帰港予定など、仲間への連絡が意外と多いもの。釣果報告や仕掛けの相談、帰宅のひと言まで、実際の流れに沿って使えるスタンプです。魚の話で盛り上がるグループLINEにも、予定を簡潔に共有したいときにも使えます。\n\nhttps://line.me/S/sticker/37341318"
+      }
+    },
+    {
+      "sticker_id": "37341306",
+      "title": "やさしい聞き返し｜質問・確認・予定の返事",
+      "author_id": "242076",
+      "count": 24,
+      "product_url": "https://store.line.me/stickershop/product/37341306/ja",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37341306.jpg",
+      "image_sha256": "75800f8fa2338ea6e86782d04a82429ae479b0092ff29fac26ec0776f2c07016",
+      "selection_type": "existing_unpromoted",
+      "patterns": {
+        "x": "悩み解決型",
+        "threads": "共感・あるある型"
+      },
+      "openers": {
+        "x": "聞き直したいけれど、少し言いづらい。日時や集合場所をやさしく確認できるスタンプです。",
+        "threads": "予定の話が進んでから「何時だったっけ」「どこ集合？」と聞き直したくなること、ありますよね。日時・場所・人数・持ち物・変更点などを、角を立てずにもう一度確認したい場面に。友達との予定調整やグループLINEで、短い言葉でもやわらかく伝えられるスタンプです。"
+      },
+      "texts": {
+        "x": "聞き直したいけれど、少し言いづらい。日時や集合場所をやさしく確認できるスタンプです。\nhttps://line.me/S/sticker/37341306",
+        "threads": "予定の話が進んでから「何時だったっけ」「どこ集合？」と聞き直したくなること、ありますよね。日時・場所・人数・持ち物・変更点などを、角を立てずにもう一度確認したい場面に。友達との予定調整やグループLINEで、短い言葉でもやわらかく伝えられるスタンプです。\n\nhttps://line.me/S/sticker/37341306"
+      }
+    },
+    {
+      "sticker_id": "37341297",
+      "title": "写真サークル｜撮影会・集合・写真共有連絡",
+      "author_id": "242076",
+      "count": 24,
+      "product_url": "https://store.line.me/stickershop/product/37341297/ja",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37341297.jpg",
+      "image_sha256": "27621b48e94007f5028053f7b0ab12efcf71df87196a24cd3488b3d04bc9a744",
+      "selection_type": "existing_unpromoted",
+      "patterns": {
+        "x": "シンプル紹介型",
+        "threads": "使用場面型"
+      },
+      "openers": {
+        "x": "撮影会の参加連絡から機材確認、写真共有まで。カメラ仲間との予定調整に使えるスタンプです。",
+        "threads": "撮影会の参加・欠席、集合時間、現地到着、撮影場所の移動。カメラ仲間との連絡は、当日だけでもいろいろあります。機材確認や撮影終了、撮った写真の共有・選定まで、サークル活動の流れに合わせて使えるスタンプです。次の撮影予定を相談するときにも自然に使えます。"
+      },
+      "texts": {
+        "x": "撮影会の参加連絡から機材確認、写真共有まで。カメラ仲間との予定調整に使えるスタンプです。\nhttps://line.me/S/sticker/37341297",
+        "threads": "撮影会の参加・欠席、集合時間、現地到着、撮影場所の移動。カメラ仲間との連絡は、当日だけでもいろいろあります。機材確認や撮影終了、撮った写真の共有・選定まで、サークル活動の流れに合わせて使えるスタンプです。次の撮影予定を相談するときにも自然に使えます。\n\nhttps://line.me/S/sticker/37341297"
+      }
+    },
+    {
+      "sticker_id": "37341290",
+      "title": "決められない裁判長｜迷い・保留・返事",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37341290/ja",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37341290.jpg",
+      "image_sha256": "fca4faf16a72caff68a926fadfed62433397ff73f8884cb7c253e3168b274678",
+      "selection_type": "existing_unpromoted",
+      "patterns": {
+        "x": "面白さ・意外性型",
+        "threads": "悩み解決型"
+      },
+      "openers": {
+        "x": "すぐには決められない返事を、裁判長がちょっとユーモラスに。迷い・二択・保留に使えます。",
+        "threads": "誘いや相談に返事をしたいけれど、まだ決めきれない。そんな迷いを、決められない裁判長が少しユーモラスに表します。「迷い中」「二択」「保留」といった気持ちを重くしすぎず伝えたい場面に。結論を急がず、考える時間がほしいときの返信にも使える16個です。"
+      },
+      "texts": {
+        "x": "すぐには決められない返事を、裁判長がちょっとユーモラスに。迷い・二択・保留に使えます。\nhttps://line.me/S/sticker/37341290",
+        "threads": "誘いや相談に返事をしたいけれど、まだ決めきれない。そんな迷いを、決められない裁判長が少しユーモラスに表します。「迷い中」「二択」「保留」といった気持ちを重くしすぎず伝えたい場面に。結論を急がず、考える時間がほしいときの返信にも使える16個です。\n\nhttps://line.me/S/sticker/37341290"
+      }
+    },
+    {
+      "sticker_id": "37323397",
+      "title": "ごはん写真への返信｜かわいい食事反応",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37323397/ja",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37323397.jpg",
+      "image_sha256": "30119c606c443f8617439c50b63ff51a6c3eea81d5b7bae9be51349de9a625d7",
+      "selection_type": "existing_unpromoted",
+      "patterns": {
+        "x": "共感・あるある型",
+        "threads": "使用場面型"
+      },
+      "openers": {
+        "x": "おいしそうな写真が届いたとき、ひと言だけでは惜しい。食事トークを広げるハムスターの返信です。",
+        "threads": "友達から届いた料理や外食の写真。おいしそう、と返すだけでなく、味やお店を聞いたり、盛り付けやボリュームに反応したりすると会話が続きます。ハムスターが「何味なの？」「どこで食べたの？」など、食事写真への自然なリアクションを届けるスタンプです。"
+      },
+      "texts": {
+        "x": "おいしそうな写真が届いたとき、ひと言だけでは惜しい。食事トークを広げるハムスターの返信です。\nhttps://line.me/S/sticker/37323397",
+        "threads": "友達から届いた料理や外食の写真。おいしそう、と返すだけでなく、味やお店を聞いたり、盛り付けやボリュームに反応したりすると会話が続きます。ハムスターが「何味なの？」「どこで食べたの？」など、食事写真への自然なリアクションを届けるスタンプです。\n\nhttps://line.me/S/sticker/37323397"
+      }
+    },
+    {
+      "sticker_id": "37323393",
+      "title": "バイトのシフト交代｜相談・勤務変更連絡",
+      "author_id": "242076",
+      "count": 24,
+      "product_url": "https://store.line.me/stickershop/product/37323393/ja",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37323393.jpg",
+      "image_sha256": "5a8e329accd7cc6ee216bd12cfb90d77cbce96158b1311c77e29dfd229ea1819",
+      "selection_type": "existing_unpromoted",
+      "patterns": {
+        "x": "シンプル紹介型",
+        "threads": "悩み解決型"
+      },
+      "openers": {
+        "x": "シフト交代や勤務変更の相談を、短く分かりやすく。確認からお礼までそろえた連絡用スタンプです。",
+        "threads": "バイトのシフトを代わってほしいときや、勤務時間を確認したいときに使える連絡用スタンプです。「午前なら入れます」「何時までですか」「店長に確認します」など、相談から確定、お礼までの流れをカバー。文字だけだと少し硬くなりやすい連絡を、見やすく伝えたい場面に向いています。"
+      },
+      "texts": {
+        "x": "シフト交代や勤務変更の相談を、短く分かりやすく。確認からお礼までそろえた連絡用スタンプです。\nhttps://line.me/S/sticker/37323393",
+        "threads": "バイトのシフトを代わってほしいときや、勤務時間を確認したいときに使える連絡用スタンプです。「午前なら入れます」「何時までですか」「店長に確認します」など、相談から確定、お礼までの流れをカバー。文字だけだと少し硬くなりやすい連絡を、見やすく伝えたい場面に向いています。\n\nhttps://line.me/S/sticker/37323393"
+      }
+    },
+    {
+      "sticker_id": "37323392",
+      "title": "〇〇のように第6弾｜日常の面白い例え",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37323392/ja",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37323392.jpg",
+      "image_sha256": "36a44fa398a6cca652f2c64f40da2828138aeca1f6bbdfc3142d3f1114ac07f7",
+      "selection_type": "existing_unpromoted",
+      "patterns": {
+        "x": "面白さ・意外性型",
+        "threads": "共感・あるある型"
+      },
+      "openers": {
+        "x": "待機中、予定が崩れた、やる気ゼロ。日常の状態を動物や物に例えて伝える16個です。",
+        "threads": "「ハシビロコウのように待機中」「カタツムリのように進む」「ドミノのように予定が崩れた」。普通に状況を伝えるより、少し笑える例えを添えたいときに使えるシリーズです。ナマケモノのようにやる気が出ない日など、日常の小さな本音を雑談や返信に混ぜられます。"
+      },
+      "texts": {
+        "x": "待機中、予定が崩れた、やる気ゼロ。日常の状態を動物や物に例えて伝える16個です。\nhttps://line.me/S/sticker/37323392",
+        "threads": "「ハシビロコウのように待機中」「カタツムリのように進む」「ドミノのように予定が崩れた」。普通に状況を伝えるより、少し笑える例えを添えたいときに使えるシリーズです。ナマケモノのようにやる気が出ない日など、日常の小さな本音を雑談や返信に混ぜられます。\n\nhttps://line.me/S/sticker/37323392"
+      }
+    },
+    {
+      "sticker_id": "37313252",
+      "title": "うっかりミス・やらかし報告｜面白い返信",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37313252/ja",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37313252.jpg",
+      "image_sha256": "5d9336f89ca3fbe9d2461bb74c812661506605f989031b9989babb129c922213",
+      "selection_type": "existing_unpromoted",
+      "patterns": {
+        "x": "共感・あるある型",
+        "threads": "面白さ・意外性型"
+      },
+      "openers": {
+        "x": "忘れ物、寝坊、乗り間違い。うっかりした日の報告を、少し笑える返信にしたスタンプです。",
+        "threads": "鍵がない、寝坊した、予定を勘違いしていた。日常のうっかりは、報告するのも少し気まずいものです。「あ、忘れてた！」「今から立て直す！」など、失敗を隠さず伝えながら空気を重くしすぎないスタンプ。友達や家族への連絡、送信ミスのフォローにも使えます。"
+      },
+      "texts": {
+        "x": "忘れ物、寝坊、乗り間違い。うっかりした日の報告を、少し笑える返信にしたスタンプです。\nhttps://line.me/S/sticker/37313252",
+        "threads": "鍵がない、寝坊した、予定を勘違いしていた。日常のうっかりは、報告するのも少し気まずいものです。「あ、忘れてた！」「今から立て直す！」など、失敗を隠さず伝えながら空気を重くしすぎないスタンプ。友達や家族への連絡、送信ミスのフォローにも使えます。\n\nhttps://line.me/S/sticker/37313252"
+      }
+    },
+    {
+      "sticker_id": "37300209",
+      "title": "陶芸仲間の連絡｜ろくろ・釉薬・焼き上がり",
+      "author_id": "242076",
+      "count": 24,
+      "product_url": "https://store.line.me/stickershop/product/37300209/ja",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37300209.jpg",
+      "image_sha256": "b1b41b69aa944ed48dc2fdf5568d9bf1e1815bd220608ff3aba54310698556fa",
+      "selection_type": "existing_unpromoted",
+      "patterns": {
+        "x": "使用場面型",
+        "threads": "シンプル紹介型"
+      },
+      "openers": {
+        "x": "土練り、ろくろ、釉薬、焼き上がり。陶芸教室や仲間との進み具合を器のキャラが伝えます。",
+        "threads": "陶芸教室の参加連絡から、土練り、ろくろ、手びねり、削り、釉薬、素焼き・本焼きまで。作品づくりの工程に沿った言葉を、器のキャラクターが伝えます。焼き上がりの報告や作品の受け取り予定など、陶芸仲間だからこそ交わす連絡をまとめた24個です。"
+      },
+      "texts": {
+        "x": "土練り、ろくろ、釉薬、焼き上がり。陶芸教室や仲間との進み具合を器のキャラが伝えます。\nhttps://line.me/S/sticker/37300209",
+        "threads": "陶芸教室の参加連絡から、土練り、ろくろ、手びねり、削り、釉薬、素焼き・本焼きまで。作品づくりの工程に沿った言葉を、器のキャラクターが伝えます。焼き上がりの報告や作品の受け取り予定など、陶芸仲間だからこそ交わす連絡をまとめた24個です。\n\nhttps://line.me/S/sticker/37300209"
+      }
+    },
+    {
+      "sticker_id": "37300174",
+      "title": "名古屋弁・愛知の方言｜日常会話と返事",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37300174/ja",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37300174.jpg",
+      "image_sha256": "309e21cf9fa10207994a6d5b3100cd23c48836caaae913342bf66cc46fddd69a",
+      "selection_type": "existing_unpromoted",
+      "patterns": {
+        "x": "面白さ・意外性型",
+        "threads": "シンプル紹介型"
+      },
+      "openers": {
+        "x": "味噌カツが名古屋弁で会話。「やっとかめ」「でらうまい」など、挨拶や返事に使える16個です。",
+        "threads": "味噌カツのキャラクターが、名古屋弁で日常会話。「やっとかめ！」「でらうまい！」「ほんだがね」「行こまい」「いかんて！」など、挨拶・返事・お誘い・リアクションに使える言葉がそろっています。愛知の家族や友達とのやり取りに、方言らしい温かさを添えたいときに。"
+      },
+      "texts": {
+        "x": "味噌カツが名古屋弁で会話。「やっとかめ」「でらうまい」など、挨拶や返事に使える16個です。\nhttps://line.me/S/sticker/37300174",
+        "threads": "味噌カツのキャラクターが、名古屋弁で日常会話。「やっとかめ！」「でらうまい！」「ほんだがね」「行こまい」「いかんて！」など、挨拶・返事・お誘い・リアクションに使える言葉がそろっています。愛知の家族や友達とのやり取りに、方言らしい温かさを添えたいときに。\n\nhttps://line.me/S/sticker/37300174"
+      }
+    }
+  ]
+}
