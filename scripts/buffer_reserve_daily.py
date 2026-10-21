@@ -85,6 +85,9 @@ def main():
     for item in holds.get("reserved_2026_10_20",[]):
         for channel in item.get("channels",[]):
             blocked.add((channel,str(item.get("sticker_id",""))))
+    for candidate in holds.get("historical_id_candidates_needing_review",[]):
+        for channel in EXPECTED:
+            blocked.add((channel,str(candidate)))
     for item in req["posts"]:
         if (item.get("channel"),str(item.get("sticker_id"))) in blocked:
             stop("Request includes historically promoted or reserved sticker")
