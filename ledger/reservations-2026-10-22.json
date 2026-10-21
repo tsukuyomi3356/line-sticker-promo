@@ -51,6 +51,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-22:x:37341290",
+      "service": "x",
+      "sticker_id": "37341290",
+      "title": "決められない裁判長｜迷い・保留・返事",
+      "text": "すぐには決められない返事を、裁判長がちょっとユーモラスに。迷い・二択・保留に使えます。\nhttps://line.me/S/sticker/37341290",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37341290.jpg",
+      "image_sha256": "fca4faf16a72caff68a926fadfed62433397ff73f8884cb7c253e3168b274678",
+      "pattern": "面白さ・意外性型",
+      "opener": "すぐには決められない返事を、裁判長がちょっとユーモラスに。迷い・二択・保留に使えます。",
+      "scheduled_at": "2026-10-22T08:25:00+09:00",
+      "state": "attempting"
     }
   ]
 }
