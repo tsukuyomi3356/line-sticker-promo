@@ -1,0 +1,19 @@
+name: Probe authentic LINE sticker ZIP (read only)
+on:
+  push:
+    branches:
+      - feature/safe-daily-promo-20261021
+    paths:
+      - 'scripts/probe_sticker_zip.py'
+      - '.github/workflows/line-sticker-zip-probe.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect public LINE sticker ZIP package contents
+        run: python3 scripts/probe_sticker_zip.py
