@@ -37,12 +37,17 @@ def main():
         org_id=str(organization["id"])
         query="query {channels(input: {organizationId: "+json.dumps(org_id)+"}) {id name service}}"
         for item in graphql(query).get("channels") or []:
-            service=str(item.get("service","")).lower()
-            name=str(item.get("name","")).lstrip("@").lower()
-            if service in EXPECTED and name==EXPECTED[service]:
-                matched[service].append((org_id,str(item["id"])))
+            raw_service=str(item.get("service","")).strip().lower()
+            service="x" if raw_service in ("x","twitter") else raw_service
+            name=str(item.get("name","")).strip().lstrip("@").lower()
+            if service in EXPECTED:
+                print("CHANNEL_CANDIDATE service="+raw_service+" handle="+name[:64]+" expected_match="+str(name==EXPECTED[service]).lower(),flush=True)
+                if name==EXPECTED[service]:
+                    matched[service].append((org_id,str(item["id"])))
+    for channel, matches in matched.items():
+        print("CHANNEL_MATCH_COUNT "+channel+"="+str(len(matches)),flush=True)
     if any(len(matches)!=1 for matches in matched.values()):
-        fail("Cannot uniquely match both expected X and Threads channels")
+        fail("Cannot uniquely match both expected X and Threads channels; read diagnostics above")
     today=datetime.now(JST).date()
     print("PRECHECK_DAY="+today.isoformat())
     for service, entries in matched.items():
