@@ -26,7 +26,7 @@
       "service": "x",
       "sticker_id": "37431943",
       "title": "消防団｜訓練・集合・点検の実用活動連絡",
-      "text": "消防団のグループ連絡に。訓練の出欠、集合、点検、片付けまで、団員同士のひと言をまとめた24個です。\nhttps://line.me/S/sticker/37431943",
+      "text": "消防団の訓練前、グループLINEで出欠や到着を知らせるひと言に。集合・資機材点検・片付けまで、団員同士の活動連絡24個です。\nhttps://line.me/S/sticker/37431943",
       "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/569dcedf2d58afb189254dbc008145f6e56e7133/stamps/daily-20261021-37431943.jpg",
       "image_sha256": "0523b285eca6b104aff2377054f85cbdaa9d92234063ebfa95abbd1e0af27777",
       "scheduled_at": "2026-10-21T15:35:00+09:00",
@@ -35,9 +35,11 @@
       "asset_ids": [
         null
       ],
-      "text_edit_state": "準備中",
+      "text_edit_state": "変更成功",
       "text_before_edit": "消防団のグループ連絡に。訓練の出欠、集合、点検、片付けまで、団員同士のひと言をまとめた24個です。\nhttps://line.me/S/sticker/37431943",
-      "text_edit_target": "消防団の訓練前、グループLINEで出欠や到着を知らせるひと言に。集合・資機材点検・片付けまで、団員同士の活動連絡24個です。\nhttps://line.me/S/sticker/37431943"
+      "text_edit_target": "消防団の訓練前、グループLINEで出欠や到着を知らせるひと言に。集合・資機材点検・片付けまで、団員同士の活動連絡24個です。\nhttps://line.me/S/sticker/37431943",
+      "text_character_count": 97,
+      "text_edit_verified_at": "2026-10-21T14:31:34.604650+09:00"
     },
     {
       "key": "2026-10-21:x:37431941",
