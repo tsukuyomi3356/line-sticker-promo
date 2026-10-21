@@ -153,6 +153,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-22:x:37300174",
+      "service": "x",
+      "sticker_id": "37300174",
+      "title": "名古屋弁・愛知の方言｜日常会話と返事",
+      "text": "味噌カツが名古屋弁で会話。「やっとかめ」「でらうまい」など、挨拶や返事に使える16個です。\nhttps://line.me/S/sticker/37300174",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37300174.jpg",
+      "image_sha256": "309e21cf9fa10207994a6d5b3100cd23c48836caaae913342bf66cc46fddd69a",
+      "pattern": "面白さ・意外性型",
+      "opener": "味噌カツが名古屋弁で会話。「やっとかめ」「でらうまい」など、挨拶や返事に使える16個です。",
+      "scheduled_at": "2026-10-22T14:25:00+09:00",
+      "state": "attempting"
     }
   ]
 }
