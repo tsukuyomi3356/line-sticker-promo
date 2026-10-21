@@ -166,7 +166,7 @@
       "service": "x",
       "sticker_id": "37344293",
       "title": "気持ちに寄り添う｜共感・聞く返事",
-      "text": "友達の話に、まず「うん、聞いてるよ」。悩みや疲れに寄り添い、共感や気遣いを短く伝える返信スタンプ16個です。\nhttps://line.me/S/sticker/37344293",
+      "text": "友達から仕事の悩みが届いた夜、すぐに助言はできなくても。「うん、聞いてるよ」と、話を受け止める気持ちを伝える返事16個です。\nhttps://line.me/S/sticker/37344293",
       "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/569dcedf2d58afb189254dbc008145f6e56e7133/stamps/daily-20261021-37344293.jpg",
       "image_sha256": "aefd9a2c72e90819a2f81262e45b3051ac0a2312d4eb36fb4f4492b1a95a9116",
       "scheduled_at": "2026-10-21T22:35:00+09:00",
@@ -175,9 +175,11 @@
       "asset_ids": [
         null
       ],
-      "text_edit_state": "準備中",
+      "text_edit_state": "変更成功",
       "text_before_edit": "友達の話に、まず「うん、聞いてるよ」。悩みや疲れに寄り添い、共感や気遣いを短く伝える返信スタンプ16個です。\nhttps://line.me/S/sticker/37344293",
-      "text_edit_target": "友達から仕事の悩みが届いた夜、すぐに助言はできなくても。「うん、聞いてるよ」と、話を受け止める気持ちを伝える返事16個です。\nhttps://line.me/S/sticker/37344293"
+      "text_edit_target": "友達から仕事の悩みが届いた夜、すぐに助言はできなくても。「うん、聞いてるよ」と、話を受け止める気持ちを伝える返事16個です。\nhttps://line.me/S/sticker/37344293",
+      "text_character_count": 97,
+      "text_edit_verified_at": "2026-10-21T14:32:27.289725+09:00"
     },
     {
       "key": "2026-10-21:x:37130802",
