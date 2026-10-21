@@ -119,6 +119,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-22:x:37313252",
+      "service": "x",
+      "sticker_id": "37313252",
+      "title": "うっかりミス・やらかし報告｜面白い返信",
+      "text": "忘れ物、寝坊、乗り間違い。うっかりした日の報告を、少し笑える返信にしたスタンプです。\nhttps://line.me/S/sticker/37313252",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37313252.jpg",
+      "image_sha256": "5d9336f89ca3fbe9d2461bb74c812661506605f989031b9989babb129c922213",
+      "pattern": "共感・あるある型",
+      "opener": "忘れ物、寝坊、乗り間違い。うっかりした日の報告を、少し笑える返信にしたスタンプです。",
+      "scheduled_at": "2026-10-22T12:25:00+09:00",
+      "state": "attempting"
     }
   ]
 }
