@@ -76,7 +76,25 @@ def main():
         print(service.upper()+"_TODAY_SCHEDULED_COUNT="+str(today_count))
         print(service.upper()+"_ESTIMATED_WAITING_ROOM="+str(max(0,10-len(edges))))
     print("READ_ONLY_SUCCESS: no posts created, edited or deleted")
-    print("NOT_VERIFIED: sent history, ledger, image integrity, 20-post writer")
+    print("NOT_VERIFIED: ledger, image integrity, 20-post writer")
+    for organization in organizations:
+        oid=str(organization["id"])
+        cursor=None
+        seen=set()
+        total=0
+        while True:
+            args="first: 100, "+("after: "+json.dumps(cursor)+", " if cursor else "")
+            q="query {posts("+args+"input: {organizationId: "+json.dumps(oid)+"}) {edges {node {id text dueAt channelId status}} pageInfo {hasNextPage endCursor}}}"
+            result=graphql(q).get("posts") or {}
+            for e in result.get("edges",[]):
+                print("HISTORY_POST="+json.dumps(e["node"],ensure_ascii=False),flush=True)
+                total+=1
+            page=result.get("pageInfo") or {}
+            if not page.get("hasNextPage"): break
+            cursor=page.get("endCursor")
+            if not cursor or cursor in seen or total>5000: fail("History pagination unsafe")
+            seen.add(cursor)
+        print("HISTORY_COMPLETE_COUNT="+str(total),flush=True)
 
 if __name__=="__main__":
     main()
