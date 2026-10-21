@@ -165,6 +165,17 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-21:threads:37431943",
+      "service": "threads",
+      "sticker_id": "37431943",
+      "title": "消防団｜訓練・集合・点検の実用活動連絡",
+      "text": "訓練の参加連絡から、資機材・車両の点検、活動終了の報告まで。\n消防団で交わす短い連絡を24個にまとめました。集合日時などの詳しい情報は文章で添えて使えます。\nhttps://line.me/S/sticker/37431943",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/569dcedf2d58afb189254dbc008145f6e56e7133/stamps/daily-20261021-37431943.jpg",
+      "image_sha256": "0523b285eca6b104aff2377054f85cbdaa9d92234063ebfa95abbd1e0af27777",
+      "scheduled_at": "2026-10-21T15:42:00+09:00",
+      "state": "attempting"
     }
   ]
 }
