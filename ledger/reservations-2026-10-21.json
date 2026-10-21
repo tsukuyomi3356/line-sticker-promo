@@ -255,6 +255,17 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-21:threads:37344316",
+      "service": "threads",
+      "sticker_id": "37344316",
+      "title": "やかんの小ツッコミ｜面白い返事・日常",
+      "text": "話の展開に追いつけないときも、思わずツッコミたくなったときも。\n「そこ!?」「なんでそうなるw」「ちょっと待ってw」など、やかんが会話に反応する16個です。気軽な雑談のお供に。\nhttps://line.me/S/sticker/37344316",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/569dcedf2d58afb189254dbc008145f6e56e7133/stamps/daily-20261021-37344316.jpg",
+      "image_sha256": "a496cdad57437dd8d9db35eb56754835c6d89b38f09d086c58cc84cf29f3379a",
+      "scheduled_at": "2026-10-21T21:42:00+09:00",
+      "state": "attempting"
     }
   ]
 }
