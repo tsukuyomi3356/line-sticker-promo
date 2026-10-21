@@ -1,0 +1,18 @@
+name: Daily promo guardrail tests (no posting)
+on:
+  push:
+    paths:
+      - 'scripts/validate_daily_request.py'
+      - 'tests/test_validate_daily_request.py'
+      - '.github/workflows/daily-promo-tests.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Offline validation tests
+        run: python3 -m unittest discover -s tests -p 'test_validate_daily_request.py' -v
