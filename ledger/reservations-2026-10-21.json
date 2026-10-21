@@ -106,7 +106,7 @@
       "service": "x",
       "sticker_id": "37431917",
       "title": "忍者ことば｜ござる・御意の面白い日常返信",
-      "text": "いつもの了解を「御意！」に、お礼を「かたじけない！」に。かわいい忍者が日常の返事を伝える16個です。\nhttps://line.me/S/sticker/37431917",
+      "text": "友達への了解を「御意！」に、頼み事を終えた報告を「任務完了でござる！」に。いつもの返事を少し楽しくする忍者ことば16個。\nhttps://line.me/S/sticker/37431917",
       "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/569dcedf2d58afb189254dbc008145f6e56e7133/stamps/daily-20261021-37431917.jpg",
       "image_sha256": "b8c52bbdf2da1364bde21eb98ce05cd0330e262faf584932cfbabf2b9093b913",
       "scheduled_at": "2026-10-21T19:35:00+09:00",
@@ -115,9 +115,11 @@
       "asset_ids": [
         null
       ],
-      "text_edit_state": "準備中",
+      "text_edit_state": "変更成功",
       "text_before_edit": "いつもの了解を「御意！」に、お礼を「かたじけない！」に。かわいい忍者が日常の返事を伝える16個です。\nhttps://line.me/S/sticker/37431917",
-      "text_edit_target": "友達への了解を「御意！」に、頼み事を終えた報告を「任務完了でござる！」に。いつもの返事を少し楽しくする忍者ことば16個。\nhttps://line.me/S/sticker/37431917"
+      "text_edit_target": "友達への了解を「御意！」に、頼み事を終えた報告を「任務完了でござる！」に。いつもの返事を少し楽しくする忍者ことば16個。\nhttps://line.me/S/sticker/37431917",
+      "text_character_count": 95,
+      "text_edit_verified_at": "2026-10-21T14:32:04.197833+09:00"
     },
     {
       "key": "2026-10-21:x:37397712",
