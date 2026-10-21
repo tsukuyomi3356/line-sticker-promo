@@ -1,0 +1,27 @@
+name: Build review collage from real LINE images (no posting)
+on:
+  push:
+    branches:
+      - feature/safe-daily-promo-20261021
+    paths:
+      - 'scripts/review_real_sticker_collage.py'
+      - '.github/workflows/review-real-collage.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Pillow
+        run: python3 -m pip install --user Pillow
+      - name: Download real LINE sticker ZIP and create non-public review image
+        run: python3 scripts/review_real_sticker_collage.py
+      - name: Upload preview artifacts for human verification
+        uses: actions/upload-artifact@v4
+        with:
+          name: real-line-sticker-review-37344294
+          path: artifacts/sticker-review/
+          retention-days: 1
