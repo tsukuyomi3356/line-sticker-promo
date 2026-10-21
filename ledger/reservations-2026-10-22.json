@@ -29,7 +29,11 @@
       "pattern": "悩み解決型",
       "opener": "聞き直したいけれど、少し言いづらい。日時や集合場所をやさしく確認できるスタンプです。",
       "scheduled_at": "2026-10-22T06:25:00+09:00",
-      "state": "attempting"
+      "state": "created",
+      "post_id": "6ad91c43b4d22f4a9818847a",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
