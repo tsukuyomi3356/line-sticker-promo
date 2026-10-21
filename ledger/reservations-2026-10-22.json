@@ -102,6 +102,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-22:x:37323392",
+      "service": "x",
+      "sticker_id": "37323392",
+      "title": "〇〇のように第6弾｜日常の面白い例え",
+      "text": "待機中、予定が崩れた、やる気ゼロ。日常の状態を動物や物に例えて伝える16個です。\nhttps://line.me/S/sticker/37323392",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37323392.jpg",
+      "image_sha256": "36a44fa398a6cca652f2c64f40da2828138aeca1f6bbdfc3142d3f1114ac07f7",
+      "pattern": "面白さ・意外性型",
+      "opener": "待機中、予定が崩れた、やる気ゼロ。日常の状態を動物や物に例えて伝える16個です。",
+      "scheduled_at": "2026-10-22T11:25:00+09:00",
+      "state": "attempting"
     }
   ]
 }
