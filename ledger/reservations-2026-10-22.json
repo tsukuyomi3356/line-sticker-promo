@@ -170,6 +170,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-22:threads:37341318",
+      "service": "threads",
+      "sticker_id": "37341318",
+      "title": "船釣り仲間｜出船・釣果・帰港連絡",
+      "text": "船釣りの日は、出船時間や集合場所、釣り場の移動、帰港予定など、仲間への連絡が意外と多いもの。釣果報告や仕掛けの相談、帰宅のひと言まで、実際の流れに沿って使えるスタンプです。魚の話で盛り上がるグループLINEにも、予定を簡潔に共有したいときにも使えます。\n\nhttps://line.me/S/sticker/37341318",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37341318.jpg",
+      "image_sha256": "cc706f65201eca81898242365eb9dc3312f2fe2718fbb63afea5b360e1e2e15b",
+      "pattern": "使用場面型",
+      "opener": "船釣りの日は、出船時間や集合場所、釣り場の移動、帰港予定など、仲間への連絡が意外と多いもの。釣果報告や仕掛けの相談、帰宅のひと言まで、実際の流れに沿って使えるスタンプです。魚の話で盛り上がるグループLINEにも、予定を簡潔に共有したいときにも使えます。",
+      "scheduled_at": "2026-10-22T05:47:00+09:00",
+      "state": "attempting"
     }
   ]
 }
