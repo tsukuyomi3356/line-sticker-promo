@@ -1,4 +1,6 @@
 {
   "date": "2026-10-22",
-  "write": true
+  "write": false,
+  "status": "completed",
+  "verified_count": 20
 }
