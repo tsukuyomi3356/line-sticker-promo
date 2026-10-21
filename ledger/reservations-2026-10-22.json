@@ -34,6 +34,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-22:x:37341297",
+      "service": "x",
+      "sticker_id": "37341297",
+      "title": "写真サークル｜撮影会・集合・写真共有連絡",
+      "text": "撮影会の参加連絡から機材確認、写真共有まで。カメラ仲間との予定調整に使えるスタンプです。\nhttps://line.me/S/sticker/37341297",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/25d4228aff908dc362089ece2b6481c89cb7ff88/stamps/daily-20261022-37341297.jpg",
+      "image_sha256": "27621b48e94007f5028053f7b0ab12efcf71df87196a24cd3488b3d04bc9a744",
+      "pattern": "シンプル紹介型",
+      "opener": "撮影会の参加連絡から機材確認、写真共有まで。カメラ仲間との予定調整に使えるスタンプです。",
+      "scheduled_at": "2026-10-22T07:25:00+09:00",
+      "state": "attempting"
     }
   ]
 }
