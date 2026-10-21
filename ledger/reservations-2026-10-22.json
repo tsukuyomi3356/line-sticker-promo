@@ -46,7 +46,11 @@
       "pattern": "シンプル紹介型",
       "opener": "撮影会の参加連絡から機材確認、写真共有まで。カメラ仲間との予定調整に使えるスタンプです。",
       "scheduled_at": "2026-10-22T07:25:00+09:00",
-      "state": "attempting"
+      "state": "created",
+      "post_id": "6ad91c492109dcc39c07d0ef",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
