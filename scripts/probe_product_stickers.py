@@ -47,6 +47,11 @@ def main():
     print("HEURISTIC_PATHS="+json.dumps([urlsplit(u).path for u in matching[:30]],ensure_ascii=False))
     print("STATUS=DIAGNOSTIC_ONLY")
     print("NOT_VERIFIED=author, full sticker count, ordering, original art, published collage, Buffer booking")
+    for label in ("stickerList", "stickerId", "sticker-image", "sticker_item", "stickerPack", "stickerImages"):
+        print("HTML_KEYWORD_"+label+"="+str(source.lower().count(label.lower())))
+    for label in ("animation", "sticker", "package", "preview"):
+        paths=[urlsplit(u).path for u in all_urls if isinstance(u,str) and label in u.lower()]
+        print("RELATED_URL_EXAMPLES_"+label+"="+json.dumps(paths[:4],ensure_ascii=False))
     if len(matching) not in (8,16,24):
-        sys.exit("NEEDS_PARSER_IMPROVEMENT: insufficient or ambiguous image selection")
+        print("DIAGNOSTIC_INCOMPLETE: ordered real sticker image URLs not yet identified; do not post")
 if __name__=="__main__":main()
