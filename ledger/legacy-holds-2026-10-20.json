@@ -59,5 +59,31 @@
   "unknown_historical_works": "Threads previous 51 Sent records and X 1 Sent need complete ID/text reconciliation; exclude uncertain titles rather than guess.",
   "imported_at": "2026-10-21",
   "reconciled_with_buffer": false,
-  "legacy_history_imported": false
+  "legacy_history_imported": false,
+  "historical_id_candidates_needing_review": [
+    "36906802",
+    "36952315",
+    "36956625",
+    "36996593",
+    "36996609",
+    "37015994",
+    "37344294"
+  ],
+  "historical_id_candidates_note": "IDs appear in original Library ledger's historical Threads posts or uncertainty list. Conservative exclusion only; do not infer channel/repost eligibility without full reconciliation.",
+  "historical_unknown_topics_excluded": [
+    "birdwatching",
+    "北九州弁",
+    "疲れた返信",
+    "釣り",
+    "ボードゲーム",
+    "登山",
+    "サウナ",
+    "コーヒー",
+    "トラック業界用語",
+    "犬の散歩・お世話",
+    "オンラインゲーム仲間",
+    "猫の家族連絡",
+    "キャンプ",
+    "倉庫・清掃連絡"
+  ]
 }
