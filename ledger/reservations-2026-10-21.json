@@ -186,7 +186,7 @@
       "service": "x",
       "sticker_id": "37130802",
       "title": "会話をやさしく終える｜またね・返信不要",
-      "text": "寝る前のLINE、やさしく締めくくりたい日に。「今日はこのへんで」「返信は大丈夫だよ」など、会話の終わりに使える16個。\nhttps://line.me/S/sticker/37130802",
+      "text": "楽しく話したあとの寝る前LINEに。「今日はこのへんで」「返信は大丈夫だよ」と、相手を気遣いながら会話を締めくくる16個です。\nhttps://line.me/S/sticker/37130802",
       "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/569dcedf2d58afb189254dbc008145f6e56e7133/stamps/daily-20261021-37130802.jpg",
       "image_sha256": "9f85602154f166856df74f88e22d07360a2e1750f80e0e96f4dfa42ad26e63da",
       "scheduled_at": "2026-10-21T23:35:00+09:00",
@@ -195,9 +195,11 @@
       "asset_ids": [
         null
       ],
-      "text_edit_state": "準備中",
+      "text_edit_state": "変更成功",
       "text_before_edit": "寝る前のLINE、やさしく締めくくりたい日に。「今日はこのへんで」「返信は大丈夫だよ」など、会話の終わりに使える16個。\nhttps://line.me/S/sticker/37130802",
-      "text_edit_target": "楽しく話したあとの寝る前LINEに。「今日はこのへんで」「返信は大丈夫だよ」と、相手を気遣いながら会話を締めくくる16個です。\nhttps://line.me/S/sticker/37130802"
+      "text_edit_target": "楽しく話したあとの寝る前LINEに。「今日はこのへんで」「返信は大丈夫だよ」と、相手を気遣いながら会話を締めくくる16個です。\nhttps://line.me/S/sticker/37130802",
+      "text_character_count": 98,
+      "text_edit_verified_at": "2026-10-21T14:32:34.993376+09:00"
     },
     {
       "key": "2026-10-21:threads:37431926",
