@@ -153,6 +153,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-23:x:37015800",
+      "service": "x",
+      "sticker_id": "37015800",
+      "title": "比喩で返す｜面白い日常ネタスタンプ",
+      "text": "馬車馬のように働いた、鬼のように忙しい。\nその日の気分を比喩で返す、少し笑える日常スタンプです。\nhttps://line.me/S/sticker/37015800",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37015800.jpg",
+      "image_sha256": "53dd27c81396415e1b2992d835c6865c30a18012c49175990be4d347145e3f7b",
+      "pattern": "面白さ・意外性型",
+      "opener": "馬車馬のように働いた、鬼のように忙しい。",
+      "scheduled_at": "2026-10-23T15:15:00+09:00",
+      "state": "attempting"
     }
   ]
 }
