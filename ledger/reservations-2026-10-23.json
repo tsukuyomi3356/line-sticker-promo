@@ -12,7 +12,7 @@
       "pattern": "活動場面導入型",
       "opener": "集合場所は決まったけれど、買い出しや薪の担当がまだ曖昧。",
       "scheduled_at": "2026-10-23T05:30:00+09:00",
-      "state": "created",
+      "state": "verified",
       "post_id": "6ada6e5de391db54dafceeb7",
       "asset_ids": [
         null
