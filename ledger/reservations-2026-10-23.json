@@ -34,6 +34,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-23:x:37480559",
+      "service": "x",
+      "sticker_id": "37480559",
+      "title": "〇〇のように14｜ホラーな面白い日常返信",
+      "text": "ゾンビのようにへろへろ、ミイラのように身動きとれない。\n疲れや空腹をホラーな例えで返す24個です。\nhttps://line.me/S/sticker/37480559",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37480559.jpg",
+      "image_sha256": "e20efe8dba50cafc469723415cdd47767cbe9ff5dd176c39109b4c13944a94e2",
+      "pattern": "面白さ・意外性型",
+      "opener": "ゾンビのようにへろへろ、ミイラのように身動きとれない。",
+      "scheduled_at": "2026-10-23T07:40:00+09:00",
+      "state": "attempting"
     }
   ]
 }
