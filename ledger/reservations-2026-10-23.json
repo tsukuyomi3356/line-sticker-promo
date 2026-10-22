@@ -29,7 +29,11 @@
       "pattern": "悩み解決型",
       "opener": "送信後に日付や時間の間違いに気づくこと、ありますよね。",
       "scheduled_at": "2026-10-23T06:35:00+09:00",
-      "state": "attempting"
+      "state": "created",
+      "post_id": "6ada6e6280b62e657504783a",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
