@@ -1,0 +1,36 @@
+{
+  "date": "2026-10-23",
+  "timezone": "Asia/Tokyo",
+  "rule": "実測1000閲覧以上の元投稿に対する1回限りの3日後再宣伝",
+  "entries": [
+    {
+      "sticker_id": "37431941",
+      "title": "吹奏楽部・楽団｜合奏・パート練・連絡用",
+      "reported_metrics": {
+        "impressions": 1314,
+        "likes": 10,
+        "source": "user_reported",
+        "reported_post_date_jst": "2026-10-22"
+      },
+      "candidate_original_posts": [
+        {
+          "service": "x",
+          "post_id": "6ad84b38d894396f66c89ce3",
+          "published_at_jst": "2026-10-21T16:35:00+09:00",
+          "earliest_72h_jst": "2026-10-24T16:35:00+09:00"
+        },
+        {
+          "service": "threads",
+          "post_id": "6ad84b6150009d9e950cee4d",
+          "published_at_jst": "2026-10-21T16:42:00+09:00",
+          "earliest_72h_jst": "2026-10-24T16:42:00+09:00"
+        }
+      ],
+      "status": "held_not_due_and_sns_unresolved",
+      "decision": "2026-10-23は再宣伝しない",
+      "reason": "1314閲覧のSNS・元投稿IDが一意に照合できず、候補はいずれも元投稿から72時間未満。ユーザー報告日を基準にすると最短でも2026-10-25。",
+      "repost_id": null,
+      "chain_repromotion_allowed": false
+    }
+  ]
+}
