@@ -233,7 +233,11 @@
       "pattern": "共感・あるある型",
       "opener": "一日が終わるころには、もう何もしたくない。元気な返事はできないけれど、無言で終わらせるのも少し違う。そんな日もありますよね。",
       "scheduled_at": "2026-10-23T09:07:00+09:00",
-      "state": "attempting"
+      "state": "created",
+      "post_id": "6ada6ea6e391db54dafcfa7c",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
