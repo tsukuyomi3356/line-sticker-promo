@@ -102,6 +102,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-23:x:37472079",
+      "service": "x",
+      "sticker_id": "37472079",
+      "title": "書道教室・習字仲間｜稽古と作品展の連絡",
+      "text": "次の稽古は参加できる？清書の提出日はいつ？\n書道教室や習字仲間の連絡を筆くんが伝える24個です。\nhttps://line.me/S/sticker/37472079",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37472079.jpg",
+      "image_sha256": "e7e5a82e6c9d103dd052c82ddc1cbddd831a145c9ff353d90be5405182e64aae",
+      "pattern": "活動場面導入型",
+      "opener": "次の稽古は参加できる？清書の提出日はいつ？",
+      "scheduled_at": "2026-10-23T12:00:00+09:00",
+      "state": "attempting"
     }
   ]
 }
