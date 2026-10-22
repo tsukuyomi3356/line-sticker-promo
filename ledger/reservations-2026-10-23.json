@@ -199,7 +199,11 @@
       "pattern": "悩み解決型",
       "opener": "送ったあとで、日付や時間の間違いに気づく。説明し直そうとすると、文章が長くなってしまうこともありますよね。",
       "scheduled_at": "2026-10-23T06:57:00+09:00",
-      "state": "attempting"
+      "state": "created",
+      "post_id": "6ada6e9b2f4faf5f79660b75",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
