@@ -165,7 +165,11 @@
       "pattern": "面白さ・意外性型",
       "opener": "馬車馬のように働いた、鬼のように忙しい。",
       "scheduled_at": "2026-10-23T15:15:00+09:00",
-      "state": "attempting"
+      "state": "created",
+      "post_id": "6ada6e8ee374ecc98223f18a",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
