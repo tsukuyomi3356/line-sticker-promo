@@ -131,7 +131,11 @@
       "pattern": "活動場面導入型",
       "opener": "内見前の鍵確認から、設備不具合の写真共有、修繕手配まで。",
       "scheduled_at": "2026-10-23T13:05:00+09:00",
-      "state": "attempting"
+      "state": "created",
+      "post_id": "6ada6e8380b62e6575047c6e",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
