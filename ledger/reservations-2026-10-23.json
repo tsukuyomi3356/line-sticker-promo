@@ -17,6 +17,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-23:x:37480572",
+      "service": "x",
+      "sticker_id": "37480572",
+      "title": "うっかりミスの訂正・送信間違いの謝罪",
+      "text": "送信後に日付や時間の間違いに気づくこと、ありますよね。\n訂正・取り消し・再送をやさしく伝える16個です。\nhttps://line.me/S/sticker/37480572",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37480572.jpg",
+      "image_sha256": "bfe8db611fe3175364e83e5e43cb7d99ef878f913a8e57baf2dd0276956becbc",
+      "pattern": "悩み解決型",
+      "opener": "送信後に日付や時間の間違いに気づくこと、ありますよね。",
+      "scheduled_at": "2026-10-23T06:35:00+09:00",
+      "state": "attempting"
     }
   ]
 }
