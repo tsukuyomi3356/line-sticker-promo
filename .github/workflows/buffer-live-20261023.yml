@@ -1,0 +1,26 @@
+name: Same-day verified Buffer reservations 20261023
+on:
+  push:
+    branches: [feature/safe-daily-promo-20261021]
+    paths: [operations/execute-20261023.json, .github/workflows/buffer-live-20261023.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: buffer-reservation-writer
+  cancel-in-progress: false
+jobs:
+  reserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate request syntax
+        run: python -m py_compile scripts/buffer_reserve_daily_20261023.py
+      - name: Validate and reserve only when explicitly enabled
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          export POSTS_WRITE_ENABLED="$(python -c 'import json; print(str(json.load(open("operations/execute-20261023.json"))["write"]).lower())')"
+          python scripts/buffer_reserve_daily_20261023.py requests/daily-2026-10-23.json
