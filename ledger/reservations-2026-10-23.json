@@ -63,7 +63,11 @@
       "pattern": "共感・あるある型",
       "opener": "「やる気が行方不明」「今日はもう閉店」。",
       "scheduled_at": "2026-10-23T08:45:00+09:00",
-      "state": "attempting"
+      "state": "created",
+      "post_id": "6ada6e6d9a872e8621a01b8b",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
