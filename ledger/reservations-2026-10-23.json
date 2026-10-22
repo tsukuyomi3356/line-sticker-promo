@@ -182,7 +182,7 @@
       "pattern": "活動場面導入型",
       "opener": "集合場所は決まったのに、買い出しや薪の担当がまだ曖昧。到着時間もそれぞれ違って、当日のグループLINEは連絡が増えがちです。",
       "scheduled_at": "2026-10-23T05:52:00+09:00",
-      "state": "created",
+      "state": "verified",
       "post_id": "6ada6e9443a2d9ebee17626c",
       "asset_ids": [
         null
