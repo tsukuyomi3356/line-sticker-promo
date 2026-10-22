@@ -148,7 +148,7 @@
       "pattern": "シンプル紹介型",
       "opener": "頼まれごとの引き受けから確認、進捗、完了報告まで。",
       "scheduled_at": "2026-10-23T14:10:00+09:00",
-      "state": "created",
+      "state": "verified",
       "post_id": "6ada6e882f4faf5f796606a8",
       "asset_ids": [
         null
