@@ -85,6 +85,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-23:x:37477480",
+      "service": "x",
+      "sticker_id": "37477480",
+      "title": "〇〇のように15・乗り物の面白い例え",
+      "text": "仕事は新幹線のように進行中、気分は気球のようにふわふわ。\n乗り物で日常を例える24個です。\nhttps://line.me/S/sticker/37477480",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37477480.jpg",
+      "image_sha256": "9d7f59c2f2a671a40cf008f1f8f1fe83f4e9df7c7fe8a6c9d30c31406f55e333",
+      "pattern": "面白さ・意外性型",
+      "opener": "仕事は新幹線のように進行中、気分は気球のようにふわふわ。",
+      "scheduled_at": "2026-10-23T10:55:00+09:00",
+      "state": "attempting"
     }
   ]
 }
