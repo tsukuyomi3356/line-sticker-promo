@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-23",
+  "posts": [
+    {
+      "key": "2026-10-23:x:37480582",
+      "service": "x",
+      "sticker_id": "37480582",
+      "title": "キャンプ仲間の集合連絡・設営と撤収",
+      "text": "集合場所は決まったけれど、買い出しや薪の担当がまだ曖昧。\n設営から撤収まで、キャンプ仲間の連絡に使える24個です。\nhttps://line.me/S/sticker/37480582",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37480582.jpg",
+      "image_sha256": "bbe2e9ec7f30bf980b64813ba103b9ac79b18284e3a31a67bc84f9fdc3331b75",
+      "pattern": "活動場面導入型",
+      "opener": "集合場所は決まったけれど、買い出しや薪の担当がまだ曖昧。",
+      "scheduled_at": "2026-10-23T05:30:00+09:00",
+      "state": "attempting"
+    }
+  ]
+}
