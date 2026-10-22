@@ -187,6 +187,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-23:threads:37480572",
+      "service": "threads",
+      "sticker_id": "37480572",
+      "title": "うっかりミスの訂正・送信間違いの謝罪",
+      "text": "送ったあとで、日付や時間の間違いに気づく。説明し直そうとすると、文章が長くなってしまうこともありますよね。\n\n「さっきの訂正です」「いったん取り消し」「こちらが正しいです」「修正版を送ります」など、送信ミスや勘違いのあとに使える16個です。相手を急かさず、謝罪からやり直しまでを短く落ち着いて伝えたい場面に。仕事の連絡にも、家族や友達との予定調整にもなじみます。\n\nhttps://line.me/S/sticker/37480572",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37480572.jpg",
+      "image_sha256": "bfe8db611fe3175364e83e5e43cb7d99ef878f913a8e57baf2dd0276956becbc",
+      "pattern": "悩み解決型",
+      "opener": "送ったあとで、日付や時間の間違いに気づく。説明し直そうとすると、文章が長くなってしまうこともありますよね。",
+      "scheduled_at": "2026-10-23T06:57:00+09:00",
+      "state": "attempting"
     }
   ]
 }
