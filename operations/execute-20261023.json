@@ -1,5 +1,5 @@
 {
   "date": "2026-10-23",
-  "write": true,
-  "note": "Dry run 39846700780 passed; enable one serialized verified write."
+  "write": false,
+  "note": "Disarmed after 17 verified reservations; remaining 3 held after repeated HTTP 429 before mutation."
 }
