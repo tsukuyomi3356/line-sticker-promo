@@ -80,7 +80,11 @@
       "pattern": "使用場面型",
       "opener": "仮装の相談、お菓子のお礼、集合や到着の連絡まで。",
       "scheduled_at": "2026-10-23T09:50:00+09:00",
-      "state": "attempting"
+      "state": "created",
+      "post_id": "6ada6e7243a2d9ebee175bf9",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
