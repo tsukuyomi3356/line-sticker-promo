@@ -267,7 +267,11 @@
       "pattern": "面白さ・意外性型",
       "opener": "予定どおり進んでいる日もあれば、バスのように少し遅れる日もある。気分や進み具合をそのまま言うより、乗り物に例えると会話がちょっと楽しくなります。",
       "scheduled_at": "2026-10-23T11:17:00+09:00",
-      "state": "attempting"
+      "state": "created",
+      "post_id": "6ada6eb1e391db54dafd00cf",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
