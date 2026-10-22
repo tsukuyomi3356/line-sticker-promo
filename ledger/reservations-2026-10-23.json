@@ -238,6 +238,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-23:threads:37480543",
+      "service": "threads",
+      "sticker_id": "37480543",
+      "title": "ハロウィン｜仮装・お菓子と集合の連絡",
+      "text": "仮装はどうする？何時に集まる？写真も撮りたい。ハロウィンが近づくと、友達や家族との相談が少しずつ増えてきます。\n\n挨拶や仮装の相談、集合時間・到着の連絡、お菓子へのお礼、「写真撮ろう！」「今日はありがとう！」まで。準備中からパーティーのあとまで、予定を一緒に楽しむ会話に使える16個です。季節の挨拶だけでなく、当日の連絡にも自然につながります。\n\nhttps://line.me/S/sticker/37480543",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37480543.jpg",
+      "image_sha256": "4674d73e4f93691c3fd9cb00dff14c2e585a4565a2380861295187ce06635c7c",
+      "pattern": "使用場面型",
+      "opener": "仮装はどうする？何時に集まる？写真も撮りたい。ハロウィンが近づくと、友達や家族との相談が少しずつ増えてきます。",
+      "scheduled_at": "2026-10-23T10:12:00+09:00",
+      "state": "attempting"
     }
   ]
 }
