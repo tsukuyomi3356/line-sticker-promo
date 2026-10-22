@@ -68,6 +68,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-23:x:37480543",
+      "service": "x",
+      "sticker_id": "37480543",
+      "title": "ハロウィン｜仮装・お菓子と集合の連絡",
+      "text": "仮装の相談、お菓子のお礼、集合や到着の連絡まで。\nハロウィンの予定を楽しくつなぐ16個です。\nhttps://line.me/S/sticker/37480543",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37480543.jpg",
+      "image_sha256": "4674d73e4f93691c3fd9cb00dff14c2e585a4565a2380861295187ce06635c7c",
+      "pattern": "使用場面型",
+      "opener": "仮装の相談、お菓子のお礼、集合や到着の連絡まで。",
+      "scheduled_at": "2026-10-23T09:50:00+09:00",
+      "state": "attempting"
     }
   ]
 }
