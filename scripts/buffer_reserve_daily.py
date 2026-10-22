@@ -2,7 +2,9 @@
 """Same-day image reservations with durable write-ahead journal and reconciliation.
 A dispatched write requires a tested immutable request. Never retry ambiguous mutations.
 """
-import base64, hashlib, html, json, os, re, sys
+import base64, hashlib, html, json, os, re, sys, time, random
+from email.utils import parsedate_to_datetime
+from datetime import timezone
 from datetime import datetime,timedelta
 from pathlib import Path
 from urllib.request import Request,urlopen
@@ -18,14 +20,31 @@ def check(ok,msg):
     if not ok: raise RuntimeError(msg)
 def now(): return datetime.now(JST)
 def stamp(s): return datetime.fromisoformat(s.replace('Z','+00:00')).astimezone(JST)
-def http(url,payload=None,token=None,method=None):
+def http(url,payload=None,token=None,method=None,retry_read=False):
+    """Retry only safe reads; never replay Buffer mutations or GitHub writes."""
     headers={'User-Agent':'line-promo-reservation','Accept':'application/json'}
     if token: headers['Authorization']='Bearer '+token
     if payload is not None: headers['Content-Type']='application/json'
-    req=Request(url,data=None if payload is None else json.dumps(payload,ensure_ascii=False).encode(),headers=headers,method=method)
-    with urlopen(req,timeout=35) as r: return json.load(r)
+    data=None if payload is None else json.dumps(payload,ensure_ascii=False).encode()
+    attempts=4 if retry_read else 1
+    for attempt in range(attempts):
+        req=Request(url,data=data,headers=headers,method=method)
+        try:
+            with urlopen(req,timeout=35) as r: return json.load(r)
+        except HTTPError as e:
+            if e.code!=429 or attempt==attempts-1: raise
+            raw=e.headers.get('Retry-After','')
+            try: delay=float(raw)
+            except ValueError:
+                try: delay=max(0,(parsedate_to_datetime(raw)-datetime.now(timezone.utc)).total_seconds())
+                except (TypeError,ValueError,OverflowError): delay=2**attempt*5
+            delay=min(120,max(1,delay))+random.uniform(0,1)
+            print('RATE_LIMIT_READ_RETRY attempt='+str(attempt+1)+' wait_seconds='+str(round(delay,1)),flush=True)
+            time.sleep(delay)
 def gql(q):
-    r=http('https://api.buffer.com',{'query':q},os.environ['BUFFER_API_KEY'])
+    # Only GraphQL queries are retried; createPost mutations are NEVER replayed.
+    is_read=q.lstrip().startswith('query ')
+    r=http('https://api.buffer.com',{'query':q},os.environ['BUFFER_API_KEY'],retry_read=is_read)
     check(not r.get('errors'),'Buffer GraphQL rejected request')
     return r['data']
 def channels():

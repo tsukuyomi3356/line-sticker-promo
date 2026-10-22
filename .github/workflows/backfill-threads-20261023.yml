@@ -1,0 +1,19 @@
+name: Threads three-post backfill 2026-10-23
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: buffer-reservation-writer
+  cancel-in-progress: false
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run Threads-only backfill
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/backfill_threads_20261023.py
