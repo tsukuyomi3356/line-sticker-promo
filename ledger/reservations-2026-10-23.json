@@ -255,6 +255,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-23:threads:37477480",
+      "service": "threads",
+      "sticker_id": "37477480",
+      "title": "〇〇のように15・乗り物の面白い例え",
+      "text": "予定どおり進んでいる日もあれば、バスのように少し遅れる日もある。気分や進み具合をそのまま言うより、乗り物に例えると会話がちょっと楽しくなります。\n\n新幹線、バス、飛行機、気球、自転車などで、仕事の進捗・うれしい気持ち・落ち込み・手伝い・誘い・応援を表現する24個です。状況報告を少しやわらげたいときや、友達への返事にひとひねり加えたいときに使えます。\n\nhttps://line.me/S/sticker/37477480",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37477480.jpg",
+      "image_sha256": "9d7f59c2f2a671a40cf008f1f8f1fe83f4e9df7c7fe8a6c9d30c31406f55e333",
+      "pattern": "面白さ・意外性型",
+      "opener": "予定どおり進んでいる日もあれば、バスのように少し遅れる日もある。気分や進み具合をそのまま言うより、乗り物に例えると会話がちょっと楽しくなります。",
+      "scheduled_at": "2026-10-23T11:17:00+09:00",
+      "state": "attempting"
     }
   ]
 }
