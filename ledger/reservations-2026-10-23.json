@@ -114,7 +114,11 @@
       "pattern": "活動場面導入型",
       "opener": "次の稽古は参加できる？清書の提出日はいつ？",
       "scheduled_at": "2026-10-23T12:00:00+09:00",
-      "state": "attempting"
+      "state": "created",
+      "post_id": "6ada6e7d43a2d9ebee175f22",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
