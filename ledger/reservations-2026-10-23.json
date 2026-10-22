@@ -51,6 +51,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-23:x:37480558",
+      "service": "x",
+      "sticker_id": "37480558",
+      "title": "ネガティブ本音｜自虐ナマケモノ日常返信",
+      "text": "「やる気が行方不明」「今日はもう閉店」。\n仕事終わりの本音を、ナマケモノがゆるく伝える16個です。\nhttps://line.me/S/sticker/37480558",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37480558.jpg",
+      "image_sha256": "92d2385a3d3a4216fe5718ab8c86168b4f62af53450446e943dc279ed969554b",
+      "pattern": "共感・あるある型",
+      "opener": "「やる気が行方不明」「今日はもう閉店」。",
+      "scheduled_at": "2026-10-23T08:45:00+09:00",
+      "state": "attempting"
     }
   ]
 }
