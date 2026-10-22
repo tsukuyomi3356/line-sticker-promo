@@ -136,6 +136,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-23:x:37472077",
+      "service": "x",
+      "sticker_id": "37472077",
+      "title": "仕事の返事・進捗報告｜おまかせロボット",
+      "text": "頼まれごとの引き受けから確認、進捗、完了報告まで。\nおまかせロボットが仕事の返事を伝える16個です。\nhttps://line.me/S/sticker/37472077",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37472077.jpg",
+      "image_sha256": "7e96d2f8a634d09d559f0b1e6bb3f194bc0eb296a14144f58b84fdd0f7ebf578",
+      "pattern": "シンプル紹介型",
+      "opener": "頼まれごとの引き受けから確認、進捗、完了報告まで。",
+      "scheduled_at": "2026-10-23T14:10:00+09:00",
+      "state": "attempting"
     }
   ]
 }
