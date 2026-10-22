@@ -170,6 +170,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-23:threads:37480582",
+      "service": "threads",
+      "sticker_id": "37480582",
+      "title": "キャンプ仲間の集合連絡・設営と撤収",
+      "text": "集合場所は決まったのに、買い出しや薪の担当がまだ曖昧。到着時間もそれぞれ違って、当日のグループLINEは連絡が増えがちです。\n\n参加確認、出発・到着、テント設営、焚き火、雨や寒さへの対応、朝ごはん、撤収、忘れ物確認まで。キャンプの流れに沿った24個です。週末の予定を決めるときから、帰宅前の片づけ確認まで、仲間との細かなやり取りに使えます。\n\nhttps://line.me/S/sticker/37480582",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37480582.jpg",
+      "image_sha256": "bbe2e9ec7f30bf980b64813ba103b9ac79b18284e3a31a67bc84f9fdc3331b75",
+      "pattern": "活動場面導入型",
+      "opener": "集合場所は決まったのに、買い出しや薪の担当がまだ曖昧。到着時間もそれぞれ違って、当日のグループLINEは連絡が増えがちです。",
+      "scheduled_at": "2026-10-23T05:52:00+09:00",
+      "state": "attempting"
     }
   ]
 }
