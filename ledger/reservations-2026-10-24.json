@@ -170,6 +170,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-24:threads:37500693",
+      "service": "threads",
+      "sticker_id": "37500693",
+      "title": "ネイルサロンの予約・接客・施術連絡",
+      "text": "予約日時の確認、希望デザインの画像共有、カラーや長さの相談。施術前に確認したいことを、お客様へやわらかく伝えられます。\n\n来店案内から施術後のお礼、次回予約まで、ネイルサロンの接客連絡に使える24個です。\n\nhttps://line.me/S/sticker/37500693",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/83e9390fddcfc4907822035a94996bb8e641d375/stamps/daily-20261024-37500693.jpg",
+      "image_sha256": "02e49adbe11bfc59d6a8f22460b94a039e5d83063173b2f15dc3c1bdb4ec8151",
+      "pattern": "使用場面型",
+      "opener": "予約日時の確認、希望デザインの画像共有、カラーや長さの相談。施術前に確認したいことを、お客様へやわらかく伝えられます。",
+      "scheduled_at": "2026-10-24T05:42:00+09:00",
+      "state": "attempting"
     }
   ]
 }
