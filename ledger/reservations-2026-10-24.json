@@ -165,7 +165,11 @@
       "pattern": "活動場面導入型",
       "opener": "課題本は読了した？次回は会場参加、それともオンライン？",
       "scheduled_at": "2026-10-24T15:05:00+09:00",
-      "state": "attempting"
+      "state": "created",
+      "post_id": "6adbbdfe0b5343d0704b0cad",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
