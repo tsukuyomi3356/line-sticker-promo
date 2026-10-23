@@ -102,6 +102,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-24:x:37478017",
+      "service": "x",
+      "sticker_id": "37478017",
+      "title": "陶芸教室の連絡・欠席と焼成・作品受取",
+      "text": "次の稽古を休む連絡から、素焼き・釉薬・本焼きの確認まで。\n陶芸教室のやり取りに使える24個です。\nhttps://line.me/S/sticker/37478017",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/83e9390fddcfc4907822035a94996bb8e641d375/stamps/daily-20261024-37478017.jpg",
+      "image_sha256": "9024d1f3804982024b4f9d8d250cc86d68e8fd50e55109c9db2169d133f9fe7b",
+      "pattern": "活動場面導入型",
+      "opener": "次の稽古を休む連絡から、素焼き・釉薬・本焼きの確認まで。",
+      "scheduled_at": "2026-10-24T11:50:00+09:00",
+      "state": "attempting"
     }
   ]
 }
