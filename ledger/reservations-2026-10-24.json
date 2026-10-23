@@ -85,6 +85,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-24:x:37477492",
+      "service": "x",
+      "sticker_id": "37477492",
+      "title": "心配へのやさしい返事・気遣いにありがとう",
+      "text": "心配してくれた人へ、今の体調や感謝をそっと返したいときに。\n気遣いへのやさしい返事16個です。\nhttps://line.me/S/sticker/37477492",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/83e9390fddcfc4907822035a94996bb8e641d375/stamps/daily-20261024-37477492.jpg",
+      "image_sha256": "483c7aa05d672790ff411ef39411abdadfcfcee23f149fbe4ec9af86631d3417",
+      "pattern": "悩み解決型",
+      "opener": "心配してくれた人へ、今の体調や感謝をそっと返したいときに。",
+      "scheduled_at": "2026-10-24T10:45:00+09:00",
+      "state": "attempting"
     }
   ]
 }
