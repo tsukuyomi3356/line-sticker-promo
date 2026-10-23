@@ -97,7 +97,11 @@
       "pattern": "悩み解決型",
       "opener": "心配してくれた人へ、今の体調や感謝をそっと返したいときに。",
       "scheduled_at": "2026-10-24T10:45:00+09:00",
-      "state": "attempting"
+      "state": "created",
+      "post_id": "6adbbdcebd33ce99c3eb1ccc",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
