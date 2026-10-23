@@ -182,7 +182,7 @@
       "pattern": "使用場面型",
       "opener": "予約日時の確認、希望デザインの画像共有、カラーや長さの相談。施術前に確認したいことを、お客様へやわらかく伝えられます。",
       "scheduled_at": "2026-10-24T05:42:00+09:00",
-      "state": "created",
+      "state": "verified",
       "post_id": "6adbbe083d5b27036b4de822",
       "asset_ids": [
         null
