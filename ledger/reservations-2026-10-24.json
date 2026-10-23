@@ -80,7 +80,7 @@
       "pattern": "悩み解決型",
       "opener": "予定変更の相談に「別の日でもOK」「無理しないでね」。",
       "scheduled_at": "2026-10-24T09:40:00+09:00",
-      "state": "created",
+      "state": "verified",
       "post_id": "6adbbdc3bd33ce99c3eb1b5c",
       "asset_ids": [
         null
