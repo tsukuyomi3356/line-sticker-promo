@@ -46,7 +46,7 @@
       "pattern": "使用場面型",
       "opener": "車検予約から見積もり、追加整備、納車準備まで。",
       "scheduled_at": "2026-10-24T07:30:00+09:00",
-      "state": "created",
+      "state": "verified",
       "post_id": "6adbbdaebd33ce99c3eb14ef",
       "asset_ids": [
         null
