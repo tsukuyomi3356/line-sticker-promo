@@ -119,6 +119,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-24:x:37472071",
+      "service": "x",
+      "sticker_id": "37472071",
+      "title": "うれしい報告｜子ヤギの日常リアクション",
+      "text": "「今日ちょっといいことあった」「無事に終わったよ」。\n小さな達成を子ヤギが伝える16個です。\nhttps://line.me/S/sticker/37472071",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/83e9390fddcfc4907822035a94996bb8e641d375/stamps/daily-20261024-37472071.jpg",
+      "image_sha256": "e7fc5e9ba57a0fa434397e067d5c0cec1cc69b28291ea1cb854a147a7076b590",
+      "pattern": "共感・あるある型",
+      "opener": "「今日ちょっといいことあった」「無事に終わったよ」。",
+      "scheduled_at": "2026-10-24T12:55:00+09:00",
+      "state": "attempting"
     }
   ]
 }
