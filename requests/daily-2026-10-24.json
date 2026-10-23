@@ -1,0 +1,307 @@
+{
+  "date": "2026-10-24",
+  "timezone": "Asia/Tokyo",
+  "author": {
+    "id": "242076",
+    "name": "ネタさま",
+    "url": "https://store.line.me/stickershop/author/242076/ja"
+  },
+  "selection_summary": {
+    "latest": 4,
+    "existing_unpromoted": 4,
+    "sales_verified": 0,
+    "existing_unpromoted_fallback": 2,
+    "note": "14日間隔と販売実績の安全な照合を優先し、販売実績枠2件は未宣伝販売中作品へ振替。"
+  },
+  "length_test": {
+    "threads": {
+      "medium": 5,
+      "long": 5
+    },
+    "x": {
+      "medium": 5,
+      "detailed": 5
+    },
+    "day": 2
+  },
+  "high_view_exception": {
+    "sticker_id": "37431941",
+    "reported_impressions": 1314,
+    "reported_likes": 10,
+    "status": "held_not_due_and_sns_unresolved",
+    "decision": "2026-10-24は再宣伝しない",
+    "reason": "ユーザー報告の元投稿日は2026-10-22で3日後は2026-10-25以降。SNS/元投稿IDも一意未解決。"
+  },
+  "products": [
+    {
+      "sticker_id": "37500693",
+      "title": "ネイルサロンの予約・接客・施術連絡",
+      "author_id": "242076",
+      "count": 24,
+      "product_url": "https://store.line.me/stickershop/product/37500693/ja",
+      "share_url": "https://line.me/S/sticker/37500693",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/83e9390fddcfc4907822035a94996bb8e641d375/stamps/daily-20261024-37500693.jpg",
+      "image_sha256": "02e49adbe11bfc59d6a8f22460b94a039e5d83063173b2f15dc3c1bdb4ec8151",
+      "selection_type": "latest",
+      "length_class": {
+        "x": "medium",
+        "threads": "medium"
+      },
+      "texts": {
+        "x": "予約日時やデザイン画像、オフの有無を確認したいときに。\nネイルサロンの接客連絡をまとめた24個です。\nhttps://line.me/S/sticker/37500693",
+        "threads": "予約日時の確認、希望デザインの画像共有、カラーや長さの相談。施術前に確認したいことを、お客様へやわらかく伝えられます。\n\n来店案内から施術後のお礼、次回予約まで、ネイルサロンの接客連絡に使える24個です。\n\nhttps://line.me/S/sticker/37500693"
+      },
+      "patterns": {
+        "x": "使用場面型",
+        "threads": "使用場面型"
+      },
+      "openers": {
+        "x": "予約日時やデザイン画像、オフの有無を確認したいときに。",
+        "threads": "予約日時の確認、希望デザインの画像共有、カラーや長さの相談。施術前に確認したいことを、お客様へやわらかく伝えられます。"
+      }
+    },
+    {
+      "sticker_id": "37492877",
+      "title": "楽器のように！面白い例えと日常返信",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37492877/ja",
+      "share_url": "https://line.me/S/sticker/37492877",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/83e9390fddcfc4907822035a94996bb8e641d375/stamps/daily-20261024-37492877.jpg",
+      "image_sha256": "7a22080141c1bc19737278e889a5dd303cc77e1abb19f7df53ed410b7b51c819",
+      "selection_type": "latest",
+      "length_class": {
+        "x": "detailed",
+        "threads": "long"
+      },
+      "texts": {
+        "x": "お祝いはシンバルのように華やかに、応援は太鼓のように力強く。\n楽器の例えで返す16個です。\nhttps://line.me/S/sticker/37492877",
+        "threads": "友達からうれしい報告が届いたら、シンバルのように華やかにお祝い。少し元気がない相手には、太鼓のようにドンと背中を押したい。いつもの返事を、楽器らしい動きと音のイメージで伝えます。\n\n応援、お祝い、拍手、気分転換など、家族や友達との日常会話に使える16個です。楽器を擬人化した表情も、会話に少し意外な楽しさを添えてくれます。\n\nhttps://line.me/S/sticker/37492877"
+      },
+      "patterns": {
+        "x": "面白さ・意外性型",
+        "threads": "面白さ・意外性型"
+      },
+      "openers": {
+        "x": "お祝いはシンバルのように華やかに、応援は太鼓のように力強く。",
+        "threads": "友達からうれしい報告が届いたら、シンバルのように華やかにお祝い。少し元気がない相手には、太鼓のようにドンと背中を押したい。いつもの返事を、楽器らしい動きと音のイメージで伝えます。"
+      }
+    },
+    {
+      "sticker_id": "37492850",
+      "title": "車検・自動車整備の予約と作業連絡",
+      "author_id": "242076",
+      "count": 24,
+      "product_url": "https://store.line.me/stickershop/product/37492850/ja",
+      "share_url": "https://line.me/S/sticker/37492850",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/83e9390fddcfc4907822035a94996bb8e641d375/stamps/daily-20261024-37492850.jpg",
+      "image_sha256": "ef26f677e1ad0400b8f0897480aa7b8fb03ba2640b0c61edf5b3b686ab8b16e2",
+      "selection_type": "latest",
+      "length_class": {
+        "x": "medium",
+        "threads": "medium"
+      },
+      "texts": {
+        "x": "車検予約から見積もり、追加整備、納車準備まで。\n整備工場とお客様の連絡に使える24個です。\nhttps://line.me/S/sticker/37492850",
+        "threads": "車検や点検の予約確定、車の預かり、見積もりの確認。作業中の追加整備や部品手配も、短い連絡で分かりやすく伝えたい場面があります。\n\n作業完了から納車準備、引き取り依頼まで、整備工場とお客様の業務連絡に使える24個です。\n\nhttps://line.me/S/sticker/37492850"
+      },
+      "patterns": {
+        "x": "使用場面型",
+        "threads": "使用場面型"
+      },
+      "openers": {
+        "x": "車検予約から見積もり、追加整備、納車準備まで。",
+        "threads": "車検や点検の予約確定、車の預かり、見積もりの確認。作業中の追加整備や部品手配も、短い連絡で分かりやすく伝えたい場面があります。"
+      }
+    },
+    {
+      "sticker_id": "37492839",
+      "title": "迷い中！決められない時の面白い返事",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37492839/ja",
+      "share_url": "https://line.me/S/sticker/37492839",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/83e9390fddcfc4907822035a94996bb8e641d375/stamps/daily-20261024-37492839.jpg",
+      "image_sha256": "d5b59dbf45d672eb7341dc8a4747e6cbc8bfc897771d0f26afda41a78fb7cfda",
+      "selection_type": "latest",
+      "length_class": {
+        "x": "detailed",
+        "threads": "long"
+      },
+      "texts": {
+        "x": "食事も行き先も、すぐには決められない日があります。\n矢印キャラが「ちょっと考えさせて」を伝える16個です。\nhttps://line.me/S/sticker/37492839",
+        "threads": "友達から「どっちにする？」と聞かれても、どちらもよくて決めきれない。食事のお店や休日の行き先など、少し考える時間がほしいことはありますよね。\n\n「まだ決められない」「ちょっと考えさせて」など、優柔不断な気持ちを矢印キャラが面白く伝える16個です。返事を止めたままにせず、いったん保留したいときにも。迷っていることを重くしすぎずに知らせられます。\n\nhttps://line.me/S/sticker/37492839"
+      },
+      "patterns": {
+        "x": "共感・あるある型",
+        "threads": "共感・あるある型"
+      },
+      "openers": {
+        "x": "食事も行き先も、すぐには決められない日があります。",
+        "threads": "友達から「どっちにする？」と聞かれても、どちらもよくて決めきれない。食事のお店や休日の行き先など、少し考える時間がほしいことはありますよね。"
+      }
+    },
+    {
+      "sticker_id": "37492838",
+      "title": "予定変更も大丈夫！日程調整と返信",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37492838/ja",
+      "share_url": "https://line.me/S/sticker/37492838",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/83e9390fddcfc4907822035a94996bb8e641d375/stamps/daily-20261024-37492838.jpg",
+      "image_sha256": "a35187024163e2b701b6c76bce0deef0175f61c617e288ff91a8961d99ec0acd",
+      "selection_type": "existing_unpromoted",
+      "length_class": {
+        "x": "detailed",
+        "threads": "long"
+      },
+      "texts": {
+        "x": "予定変更の相談に「別の日でもOK」「無理しないでね」。\n日程調整をラッコがやさしく伝える16個です。\nhttps://line.me/S/sticker/37492838",
+        "threads": "楽しみにしていた約束でも、仕事や体調で予定を変えたい日はあります。相手から変更の相談が届いたとき、残念な気持ちより先に「大丈夫だよ」と伝えられると、やり取りも少し穏やかになります。\n\n「別の日でもOK」「少し遅れても大丈夫」「また連絡するね」など、友達との約束や待ち合わせの日程調整に使える16個です。かわいいラッコが、相手を責めずに次の予定へつなげます。\n\nhttps://line.me/S/sticker/37492838"
+      },
+      "patterns": {
+        "x": "悩み解決型",
+        "threads": "悩み解決型"
+      },
+      "openers": {
+        "x": "予定変更の相談に「別の日でもOK」「無理しないでね」。",
+        "threads": "楽しみにしていた約束でも、仕事や体調で予定を変えたい日はあります。相手から変更の相談が届いたとき、残念な気持ちより先に「大丈夫だよ」と伝えられると、やり取りも少し穏やかになります。"
+      }
+    },
+    {
+      "sticker_id": "37477492",
+      "title": "心配へのやさしい返事・気遣いにありがとう",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37477492/ja",
+      "share_url": "https://line.me/S/sticker/37477492",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/83e9390fddcfc4907822035a94996bb8e641d375/stamps/daily-20261024-37477492.jpg",
+      "image_sha256": "483c7aa05d672790ff411ef39411abdadfcfcee23f149fbe4ec9af86631d3417",
+      "selection_type": "existing_unpromoted",
+      "length_class": {
+        "x": "medium",
+        "threads": "medium"
+      },
+      "texts": {
+        "x": "心配してくれた人へ、今の体調や感謝をそっと返したいときに。\n気遣いへのやさしい返事16個です。\nhttps://line.me/S/sticker/37477492",
+        "threads": "心配してくれた友達や家族へ、「ありがとう」「今日はゆっくり休むね」と返したいときに。\n\n少し元気になった報告や、返信できなかったおわびも含め、体調と感謝をやさしく伝えられる16個です。\n\nhttps://line.me/S/sticker/37477492"
+      },
+      "patterns": {
+        "x": "悩み解決型",
+        "threads": "悩み解決型"
+      },
+      "openers": {
+        "x": "心配してくれた人へ、今の体調や感謝をそっと返したいときに。",
+        "threads": "心配してくれた友達や家族へ、「ありがとう」「今日はゆっくり休むね」と返したいときに。"
+      }
+    },
+    {
+      "sticker_id": "37478017",
+      "title": "陶芸教室の連絡・欠席と焼成・作品受取",
+      "author_id": "242076",
+      "count": 24,
+      "product_url": "https://store.line.me/stickershop/product/37478017/ja",
+      "share_url": "https://line.me/S/sticker/37478017",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/83e9390fddcfc4907822035a94996bb8e641d375/stamps/daily-20261024-37478017.jpg",
+      "image_sha256": "9024d1f3804982024b4f9d8d250cc86d68e8fd50e55109c9db2169d133f9fe7b",
+      "selection_type": "existing_unpromoted",
+      "length_class": {
+        "x": "detailed",
+        "threads": "long"
+      },
+      "texts": {
+        "x": "次の稽古を休む連絡から、素焼き・釉薬・本焼きの確認まで。\n陶芸教室のやり取りに使える24個です。\nhttps://line.me/S/sticker/37478017",
+        "threads": "次の稽古に参加できないときは欠席や振替を連絡。作り始めた作品は、乾燥を待って素焼きへ進み、釉薬をかけて本焼きへ。陶芸教室では、完成までの間にも先生や仲間へ確認したいことがいくつもあります。\n\nろくろ・手びねりの制作から焼成、完成作品の受け取りまで、教室の流れに沿って使える24個です。稽古日の調整だけでなく、作品の現在地を知らせたいときにも使えます。\n\nhttps://line.me/S/sticker/37478017"
+      },
+      "patterns": {
+        "x": "活動場面導入型",
+        "threads": "活動場面導入型"
+      },
+      "openers": {
+        "x": "次の稽古を休む連絡から、素焼き・釉薬・本焼きの確認まで。",
+        "threads": "次の稽古に参加できないときは欠席や振替を連絡。作り始めた作品は、乾燥を待って素焼きへ進み、釉薬をかけて本焼きへ。陶芸教室では、完成までの間にも先生や仲間へ確認したいことがいくつもあります。"
+      }
+    },
+    {
+      "sticker_id": "37472071",
+      "title": "うれしい報告｜子ヤギの日常リアクション",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37472071/ja",
+      "share_url": "https://line.me/S/sticker/37472071",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/83e9390fddcfc4907822035a94996bb8e641d375/stamps/daily-20261024-37472071.jpg",
+      "image_sha256": "e7fc5e9ba57a0fa434397e067d5c0cec1cc69b28291ea1cb854a147a7076b590",
+      "selection_type": "existing_unpromoted",
+      "length_class": {
+        "x": "medium",
+        "threads": "medium"
+      },
+      "texts": {
+        "x": "「今日ちょっといいことあった」「無事に終わったよ」。\n小さな達成を子ヤギが伝える16個です。\nhttps://line.me/S/sticker/37472071",
+        "threads": "大きなニュースではないけれど、誰かに聞いてほしい小さな達成。「やっとできたよ」「無事に終わったよ」と伝えたい日に。\n\n喜びや安心、感謝を子ヤギが届ける16個です。家族や友達への日常報告に使えます。\n\nhttps://line.me/S/sticker/37472071"
+      },
+      "patterns": {
+        "x": "共感・あるある型",
+        "threads": "共感・あるある型"
+      },
+      "openers": {
+        "x": "「今日ちょっといいことあった」「無事に終わったよ」。",
+        "threads": "大きなニュースではないけれど、誰かに聞いてほしい小さな達成。「やっとできたよ」「無事に終わったよ」と伝えたい日に。"
+      }
+    },
+    {
+      "sticker_id": "37447258",
+      "title": "〇〇のように12｜お菓子の面白い日常返信",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37447258/ja",
+      "share_url": "https://line.me/S/sticker/37447258",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/83e9390fddcfc4907822035a94996bb8e641d375/stamps/daily-20261024-37447258.jpg",
+      "image_sha256": "ee4c86f2e7917615d6353c02b34dcf970cd0c1ea755e20a884ef59c2bc5d7f98",
+      "selection_type": "existing_unpromoted_fallback",
+      "length_class": {
+        "x": "medium",
+        "threads": "medium"
+      },
+      "texts": {
+        "x": "了解はクッキーのようにサクッと、休憩はビスケットのように。\nお菓子で例える日常返信16個です。\nhttps://line.me/S/sticker/37447258",
+        "threads": "返事はクッキーのようにサクッと。少し休みたい日は、ビスケットのようにサクッと休憩。\n\nお菓子の姿に、了解・緊張・喜び・お願いなどを重ねた16個です。友達との会話を少し面白くしたいときに。\n\nhttps://line.me/S/sticker/37447258"
+      },
+      "patterns": {
+        "x": "面白さ・意外性型",
+        "threads": "面白さ・意外性型"
+      },
+      "openers": {
+        "x": "了解はクッキーのようにサクッと、休憩はビスケットのように。",
+        "threads": "返事はクッキーのようにサクッと。少し休みたい日は、ビスケットのようにサクッと休憩。"
+      }
+    },
+    {
+      "sticker_id": "37447255",
+      "title": "読書会仲間｜課題本・感想・出欠の連絡",
+      "author_id": "242076",
+      "count": 24,
+      "product_url": "https://store.line.me/stickershop/product/37447255/ja",
+      "share_url": "https://line.me/S/sticker/37447255",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/83e9390fddcfc4907822035a94996bb8e641d375/stamps/daily-20261024-37447255.jpg",
+      "image_sha256": "d6e8e366a5dc8991d559fab45ff8a643c9851828eaf71d3db0affa0cbc5e92d9",
+      "selection_type": "existing_unpromoted_fallback",
+      "length_class": {
+        "x": "detailed",
+        "threads": "long"
+      },
+      "texts": {
+        "x": "課題本は読了した？次回は会場参加、それともオンライン？\n読書会仲間の出欠・感想連絡に使える24個です。\nhttps://line.me/S/sticker/37447255",
+        "threads": "次の読書会までに課題本を読み終えたら「読了しました」。感想を話す前には「ネタバレ注意」、参加方法を決めるときは会場かオンラインかを確認します。\n\n参加・欠席の返事、課題本や会場の確認、おすすめ本の相談など、読書会の前後に使える24個です。主催者への短い返信にも、仲間と感想を交わすときにも。詳しい書名や時間は文章で添えながら、読書会らしいひと言を送れます。\n\nhttps://line.me/S/sticker/37447255"
+      },
+      "patterns": {
+        "x": "活動場面導入型",
+        "threads": "活動場面導入型"
+      },
+      "openers": {
+        "x": "課題本は読了した？次回は会場参加、それともオンライン？",
+        "threads": "次の読書会までに課題本を読み終えたら「読了しました」。感想を話す前には「ネタバレ注意」、参加方法を決めるときは会場かオンラインかを確認します。"
+      }
+    }
+  ]
+}
