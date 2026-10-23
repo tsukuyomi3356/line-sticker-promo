@@ -1,0 +1,173 @@
+#!/usr/bin/env python3
+"""Same-day image reservations with durable write-ahead journal and reconciliation.
+A dispatched write requires a tested immutable request. Never retry ambiguous mutations.
+"""
+import base64, hashlib, html, json, os, re, sys, time, random
+from email.utils import parsedate_to_datetime
+from datetime import datetime,timedelta
+from pathlib import Path
+from urllib.request import Request,urlopen
+from urllib.error import HTTPError
+from zoneinfo import ZoneInfo
+JST=ZoneInfo('Asia/Tokyo')
+EXPECTED={'x':'netasama5','threads':'tsukuyomi3356'}
+BRANCH='feature/safe-daily-promo-20261021'
+REPO='tsukuyomi3356/line-sticker-promo'
+DAY='2026-10-24'
+JOURNAL='ledger/reservations-2026-10-24.json'
+def check(ok,msg):
+    if not ok: raise RuntimeError(msg)
+def now(): return datetime.now(JST)
+def stamp(s): return datetime.fromisoformat(s.replace('Z','+00:00')).astimezone(JST)
+def http(url,payload=None,token=None,method=None):
+    headers={'User-Agent':'line-promo-reservation','Accept':'application/json'}
+    if token: headers['Authorization']='Bearer '+token
+    if payload is not None: headers['Content-Type']='application/json'
+    req=Request(url,data=None if payload is None else json.dumps(payload,ensure_ascii=False).encode(),headers=headers,method=method)
+    with urlopen(req,timeout=35) as r: return json.load(r)
+def gql(q):
+    # Reads may be retried; ambiguous mutations must never be sent again.
+    is_read=q.lstrip().startswith('query')
+    for attempt in range(4):
+        try:
+            r=http('https://api.buffer.com',{'query':q},os.environ['BUFFER_API_KEY'])
+            check(not r.get('errors'),'Buffer GraphQL rejected request')
+            return r['data']
+        except HTTPError as exc:
+            if not is_read or exc.code!=429 or attempt==3:
+                raise
+            retry_after=exc.headers.get('Retry-After','')
+            try:
+                delay=float(retry_after)
+            except ValueError:
+                try:
+                    delay=max(0,(parsedate_to_datetime(retry_after)-now()).total_seconds())
+                except (ValueError, TypeError, OverflowError):
+                    delay=5*(2**attempt)
+            delay=max(delay,5*(2**attempt))+random.uniform(0.5,2)
+            if delay>60:
+                raise RuntimeError('Rate limit requires longer cooldown; stop without writes')
+            print('READ_RATE_LIMIT_BACKOFF seconds='+str(round(delay,1)),flush=True)
+            time.sleep(delay)
+def channels():
+    found={s:[] for s in EXPECTED}
+    for o in gql('query {account {organizations {id}}}')['account']['organizations']:
+        for c in gql('query {channels(input:{organizationId:'+json.dumps(o['id'])+'}) {id name service}}')['channels']:
+            s='x' if c['service'] in ('twitter','x') else c['service']
+            if s in EXPECTED and c['name'].lstrip('@').lower()==EXPECTED[s]: found[s].append((o['id'],c['id']))
+    check(all(len(v)==1 for v in found.values()),'Ambiguous channel mapping')
+    return {s:v[0] for s,v in found.items()}
+def history(oid):
+    posts=[]; cursor=None; seen=set()
+    while True:
+        args='first:100,'+('after:'+json.dumps(cursor)+',' if cursor else '')
+        q='query {posts('+args+'input:{organizationId:'+json.dumps(oid)+'}) {edges {node {id text dueAt channelId status assets {id mimeType}}} pageInfo {hasNextPage endCursor}}}'
+        r=gql(q)['posts']; posts.extend(e['node'] for e in r['edges'])
+        if not r['pageInfo']['hasNextPage']: return posts
+        cursor=r['pageInfo']['endCursor']
+        check(cursor and cursor not in seen and len(posts)<5000,'Incomplete history')
+        seen.add(cursor)
+def ids(text): return set(re.findall(r'(?:sticker/|product/)(\d+)',text))
+def validate(req):
+    check(req['date']==DAY==str(now().date()),'Wrong date; next-day posting forbidden')
+    check(len(req['products'])==10 and len({p['sticker_id'] for p in req['products']})==10,'Need ten unique products')
+    for p in req['products']:
+        sid=p['sticker_id']; check(re.fullmatch(r'\d{7,12}',sid),'Invalid product ID')
+        check(p['author_id']=='242076' and p['count'] in (8,16,24),'Invalid metadata')
+        for s in EXPECTED:
+            t=p['texts'][s]
+            check('https://line.me/S/sticker/'+sid in t,'Missing product URL')
+            check(len(t)<= (140 if s=='x' else 500),'Text too long')
+        check(re.fullmatch(r'https://raw\.githubusercontent\.com/tsukuyomi3356/line-sticker-promo-assets/[a-f0-9]{40}/stamps/daily-20261024-'+sid+r'\.jpg',p['image_url']),'Require immutable trusted image URL')
+def remote_journal():
+    url='https://api.github.com/repos/'+REPO+'/contents/'+JOURNAL
+    try:
+        r=http(url+'?ref='+BRANCH,token=os.environ['GITHUB_TOKEN'])
+        return json.loads(base64.b64decode(r['content'])),r['sha']
+    except HTTPError as e:
+        if e.code!=404: raise
+        return {'date':DAY,'posts':[]},None
+def persist(j):
+    old,sha=remote_journal()
+    data={'message':'Persist Buffer reservation transaction state','branch':BRANCH,'content':base64.b64encode(json.dumps(j,ensure_ascii=False,indent=2).encode()).decode()}
+    if sha:data['sha']=sha
+    http('https://api.github.com/repos/'+REPO+'/contents/'+JOURNAL,data,os.environ['GITHUB_TOKEN'],'PUT')
+def verify(p,entry,cid):
+    return p['channelId']==cid and p['text']==entry['text'] and stamp(p['dueAt'])==stamp(entry['scheduled_at']) and p['status']=='scheduled' and len(p.get('assets',[]))==1 and str(p['assets'][0].get('mimeType','')).startswith('image/')
+def conflicts(posts,cid,sid,due):
+    for p in posts:
+        if p['channelId']!=cid:continue
+        if p['dueAt'] and stamp(p['dueAt']).date()==due.date() and sid in ids(p['text']): return True
+        if p['status']=='scheduled' and p['dueAt'] and abs((stamp(p['dueAt'])-due).total_seconds())<=3600:return True
+    return False
+def main():
+    req=json.loads(Path(sys.argv[1]).read_text());validate(req)
+    mapped=channels(); posts=[]
+    for oid in set(o for o,c in mapped.values()):posts.extend(history(oid))
+    check(all(p['status']!='scheduled' or p['dueAt'] for p in posts),'Invalid scheduled timestamp')
+    # Revalidate ownership, sale state and exact sticker count before any writes.
+    for p in req['products']:
+        u=p['product_url']
+        check(u=='https://store.line.me/stickershop/product/'+p['sticker_id']+'/ja','Invalid product URL')
+        with urlopen(Request(u,headers={'User-Agent':'Mozilla/5.0'}),timeout=30) as r: source=r.read(2000001).decode()
+        check('/stickershop/author/242076/ja' in source and '購入する' in source,'Sale or author unverified')
+        title=html.unescape(re.search(r'data-test="sticker-name-title">(.*?)</',source).group(1))
+        check(title==p['title'],'Product title changed')
+        parsed=[json.loads(html.unescape(x)) for x in re.findall(r"data-preview='(.*?)'",source,re.S)]
+        pics=[x for x in parsed if '/v1/sticker/' in x.get('staticUrl','')]
+        check(len(pics)==p['count'],'Product image count changed')
+        with urlopen(p['image_url'],timeout=30) as r:
+            blob=r.read(4000001);check(r.status==200 and 'image/jpeg' in r.headers.get('Content-Type','') and 5000<len(blob)<4000000 and blob[:2]==b'\xff\xd8','Invalid public image')
+        check(hashlib.sha256(blob).hexdigest()==p['image_sha256'],'Image checksum mismatch')
+    j,_=remote_journal()
+    # Unknown outcomes remain held across reruns, even if a read returns no match.
+    for e in j['posts']:
+        matches=[p for p in posts if verify(p,e,mapped[e['service']][1])]
+        if len(matches)==1:
+            e.update(state='verified',post_id=matches[0]['id'])
+        elif e['state'] in ('attempting','unknown','created','verified'):
+            raise RuntimeError('Unresolved prior mutation; no retry: '+e['key'])
+    write=os.environ.get('POSTS_WRITE_ENABLED')=='true'
+    plan=[]
+    for s,(oid,cid) in mapped.items():
+        waiting=[p for p in posts if p['channelId']==cid and p['status']=='scheduled']
+        daily=[p for p in posts if p['channelId']==cid and p.get('dueAt') and stamp(p['dueAt']).date()==now().date() and p['status'] in ('scheduled','sent')]
+        capacity=min(max(0,10-len(waiting)),max(0,10-len(daily)))
+        due=(now()+timedelta(minutes=15)).replace(second=0,microsecond=0)
+        due+=timedelta(minutes=(-due.minute)%5 + (22 if s=='threads' else 0))
+        for p in req['products']:
+            key=DAY+':'+s+':'+p['sticker_id']
+            if any(e['key']==key for e in j['posts']):continue
+            if any(x['channelId']==cid and x.get('dueAt') and stamp(x['dueAt']).date()==now().date() and p['sticker_id'] in ids(x['text']) for x in posts):continue
+            while due.date()==now().date() and conflicts(posts,cid,p['sticker_id'],due):due+=timedelta(minutes=5)
+            if due.date()!=now().date() or capacity<=0:break
+            entry={'key':key,'service':s,'sticker_id':p['sticker_id'],'title':p['title'],'text':p['texts'][s],'image_url':p['image_url'],'image_sha256':p['image_sha256'],'pattern':p['patterns'][s],'opener':p['openers'][s],'scheduled_at':due.isoformat(),'state':'planned'}
+            plan.append(entry);due+=timedelta(minutes=65);capacity-=1
+    print('VALIDATED_PLAN='+json.dumps(plan,ensure_ascii=False),flush=True)
+    if not write:print('DRY_RUN_PASSED; no posts created');return
+    # One fixed Actions concurrency group serializes all writers; persist intent before POST.
+    for e in plan:
+        time.sleep(5+random.uniform(0.5,2))
+        check(stamp(e['scheduled_at'])>now()+timedelta(minutes=5),'Reservation time is no longer safely future')
+        oid,cid=mapped[e['service']]
+        fresh=history(oid)
+        check(not conflicts(fresh,cid,e['sticker_id'],stamp(e['scheduled_at'])),'Live duplicate/time conflict')
+        check(sum(p['channelId']==cid and p['status']=='scheduled' for p in fresh)<10,'Queue became full')
+        e['state']='attempting';j['posts'].append(e);persist(j)
+        q='mutation {createPost(input:{text:'+json.dumps(e['text'],ensure_ascii=False)+',channelId:'+json.dumps(cid)+',schedulingType:automatic,mode:customScheduled,dueAt:'+json.dumps(e['scheduled_at'])+',assets:[{image:{url:'+json.dumps(e['image_url'])+'}}]}) {... on PostActionSuccess {post {id text dueAt channelId assets {id mimeType}}} ... on MutationError {message}}}'
+        try:
+            result=gql(q)['createPost'];created=result.get('post')
+        except Exception:
+            e['state']='unknown';persist(j);raise RuntimeError('Ambiguous create result held; do not retry')
+        if not created:
+            e['state']='rejected';persist(j);raise RuntimeError('Buffer rejected reservation')
+        e.update(state='created',post_id=created['id'],asset_ids=[a['id'] for a in created.get('assets',[])]);persist(j)
+        matches=[p for p in history(oid) if p['id']==created['id']]
+        check(len(matches)==1 and verify(matches[0],e,cid) and [a['id'] for a in matches[0]['assets']]==e['asset_ids'],'Readback verification failed; hold for investigation')
+        e['state']='verified';persist(j)
+        print('RESERVATION_VERIFIED='+json.dumps(e,ensure_ascii=False),flush=True)
+    print('FINAL_VERIFIED_COUNT='+str(sum(e['state']=='verified' for e in j['posts'])),flush=True)
+if __name__=='__main__':
+    try:main()
+    except Exception as e:
+        print('STOPPED_SAFE: '+str(e)[:240],flush=True);sys.exit(1)
