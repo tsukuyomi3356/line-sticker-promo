@@ -1,5 +1,5 @@
 {
   "date": "2026-10-24",
-  "write": true,
-  "note": "Dry run 40016016895 passed; enable one serialized verified write."
+  "write": false,
+  "note": "Disarmed after X10 and Threads7 verified; remaining Threads3 held after long cooldown rate limit before mutation."
 }
