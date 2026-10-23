@@ -153,6 +153,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-24:x:37447255",
+      "service": "x",
+      "sticker_id": "37447255",
+      "title": "読書会仲間｜課題本・感想・出欠の連絡",
+      "text": "課題本は読了した？次回は会場参加、それともオンライン？\n読書会仲間の出欠・感想連絡に使える24個です。\nhttps://line.me/S/sticker/37447255",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/83e9390fddcfc4907822035a94996bb8e641d375/stamps/daily-20261024-37447255.jpg",
+      "image_sha256": "d6e8e366a5dc8991d559fab45ff8a643c9851828eaf71d3db0affa0cbc5e92d9",
+      "pattern": "活動場面導入型",
+      "opener": "課題本は読了した？次回は会場参加、それともオンライン？",
+      "scheduled_at": "2026-10-24T15:05:00+09:00",
+      "state": "attempting"
     }
   ]
 }
