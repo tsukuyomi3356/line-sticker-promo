@@ -51,6 +51,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-24:x:37492839",
+      "service": "x",
+      "sticker_id": "37492839",
+      "title": "迷い中！決められない時の面白い返事",
+      "text": "食事も行き先も、すぐには決められない日があります。\n矢印キャラが「ちょっと考えさせて」を伝える16個です。\nhttps://line.me/S/sticker/37492839",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/83e9390fddcfc4907822035a94996bb8e641d375/stamps/daily-20261024-37492839.jpg",
+      "image_sha256": "d5b59dbf45d672eb7341dc8a4747e6cbc8bfc897771d0f26afda41a78fb7cfda",
+      "pattern": "共感・あるある型",
+      "opener": "食事も行き先も、すぐには決められない日があります。",
+      "scheduled_at": "2026-10-24T08:35:00+09:00",
+      "state": "attempting"
     }
   ]
 }
