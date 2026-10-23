@@ -2,7 +2,8 @@
 """Same-day image reservations with durable write-ahead journal and reconciliation.
 A dispatched write requires a tested immutable request. Never retry ambiguous mutations.
 """
-import base64, hashlib, html, json, os, re, sys
+import base64, hashlib, html, json, os, re, sys, time, random
+from email.utils import parsedate_to_datetime
 from datetime import datetime,timedelta
 from pathlib import Path
 from urllib.request import Request,urlopen
@@ -25,9 +26,29 @@ def http(url,payload=None,token=None,method=None):
     req=Request(url,data=None if payload is None else json.dumps(payload,ensure_ascii=False).encode(),headers=headers,method=method)
     with urlopen(req,timeout=35) as r: return json.load(r)
 def gql(q):
-    r=http('https://api.buffer.com',{'query':q},os.environ['BUFFER_API_KEY'])
-    check(not r.get('errors'),'Buffer GraphQL rejected request')
-    return r['data']
+    # Reads may be retried; ambiguous mutations must never be sent again.
+    is_read=q.lstrip().startswith('query')
+    for attempt in range(4):
+        try:
+            r=http('https://api.buffer.com',{'query':q},os.environ['BUFFER_API_KEY'])
+            check(not r.get('errors'),'Buffer GraphQL rejected request')
+            return r['data']
+        except HTTPError as exc:
+            if not is_read or exc.code!=429 or attempt==3:
+                raise
+            retry_after=exc.headers.get('Retry-After','')
+            try:
+                delay=float(retry_after)
+            except ValueError:
+                try:
+                    delay=max(0,(parsedate_to_datetime(retry_after)-now()).total_seconds())
+                except (ValueError, TypeError, OverflowError):
+                    delay=5*(2**attempt)
+            delay=max(delay,5*(2**attempt))+random.uniform(0.5,2)
+            if delay>60:
+                raise RuntimeError('Rate limit requires longer cooldown; stop without writes')
+            print('READ_RATE_LIMIT_BACKOFF seconds='+str(round(delay,1)),flush=True)
+            time.sleep(delay)
 def channels():
     found={s:[] for s in EXPECTED}
     for o in gql('query {account {organizations {id}}}')['account']['organizations']:
@@ -126,6 +147,7 @@ def main():
     if not write:print('DRY_RUN_PASSED; no posts created');return
     # One fixed Actions concurrency group serializes all writers; persist intent before POST.
     for e in plan:
+        time.sleep(5+random.uniform(0.5,2))
         check(stamp(e['scheduled_at'])>now()+timedelta(minutes=5),'Reservation time is no longer safely future')
         oid,cid=mapped[e['service']]
         fresh=history(oid)
