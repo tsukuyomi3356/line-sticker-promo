@@ -1,5 +1,5 @@
 {
   "date": "2026-10-24",
-  "write": false,
-  "note": "Dry run first; set true only after validation."
+  "write": true,
+  "note": "Dry run 40016016895 passed; enable one serialized verified write."
 }
