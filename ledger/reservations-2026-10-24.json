@@ -131,7 +131,11 @@
       "pattern": "共感・あるある型",
       "opener": "「今日ちょっといいことあった」「無事に終わったよ」。",
       "scheduled_at": "2026-10-24T12:55:00+09:00",
-      "state": "attempting"
+      "state": "created",
+      "post_id": "6adbbde60b5343d0704b0683",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
