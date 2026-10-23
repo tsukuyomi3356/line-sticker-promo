@@ -204,6 +204,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-24:threads:37492850",
+      "service": "threads",
+      "sticker_id": "37492850",
+      "title": "車検・自動車整備の予約と作業連絡",
+      "text": "車検や点検の予約確定、車の預かり、見積もりの確認。作業中の追加整備や部品手配も、短い連絡で分かりやすく伝えたい場面があります。\n\n作業完了から納車準備、引き取り依頼まで、整備工場とお客様の業務連絡に使える24個です。\n\nhttps://line.me/S/sticker/37492850",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/83e9390fddcfc4907822035a94996bb8e641d375/stamps/daily-20261024-37492850.jpg",
+      "image_sha256": "ef26f677e1ad0400b8f0897480aa7b8fb03ba2640b0c61edf5b3b686ab8b16e2",
+      "pattern": "使用場面型",
+      "opener": "車検や点検の予約確定、車の預かり、見積もりの確認。作業中の追加整備や部品手配も、短い連絡で分かりやすく伝えたい場面があります。",
+      "scheduled_at": "2026-10-24T07:52:00+09:00",
+      "state": "attempting"
     }
   ]
 }
