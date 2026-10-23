@@ -34,6 +34,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-24:x:37492850",
+      "service": "x",
+      "sticker_id": "37492850",
+      "title": "車検・自動車整備の予約と作業連絡",
+      "text": "車検予約から見積もり、追加整備、納車準備まで。\n整備工場とお客様の連絡に使える24個です。\nhttps://line.me/S/sticker/37492850",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/83e9390fddcfc4907822035a94996bb8e641d375/stamps/daily-20261024-37492850.jpg",
+      "image_sha256": "ef26f677e1ad0400b8f0897480aa7b8fb03ba2640b0c61edf5b3b686ab8b16e2",
+      "pattern": "使用場面型",
+      "opener": "車検予約から見積もり、追加整備、納車準備まで。",
+      "scheduled_at": "2026-10-24T07:30:00+09:00",
+      "state": "attempting"
     }
   ]
 }
