@@ -216,7 +216,7 @@
       "pattern": "使用場面型",
       "opener": "車検や点検の予約確定、車の預かり、見積もりの確認。作業中の追加整備や部品手配も、短い連絡で分かりやすく伝えたい場面があります。",
       "scheduled_at": "2026-10-24T07:52:00+09:00",
-      "state": "created",
+      "state": "verified",
       "post_id": "6adbbe1e3d5b27036b4dece0",
       "asset_ids": [
         null
