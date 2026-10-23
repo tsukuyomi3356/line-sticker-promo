@@ -221,6 +221,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-24:threads:37492839",
+      "service": "threads",
+      "sticker_id": "37492839",
+      "title": "迷い中！決められない時の面白い返事",
+      "text": "友達から「どっちにする？」と聞かれても、どちらもよくて決めきれない。食事のお店や休日の行き先など、少し考える時間がほしいことはありますよね。\n\n「まだ決められない」「ちょっと考えさせて」など、優柔不断な気持ちを矢印キャラが面白く伝える16個です。返事を止めたままにせず、いったん保留したいときにも。迷っていることを重くしすぎずに知らせられます。\n\nhttps://line.me/S/sticker/37492839",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/83e9390fddcfc4907822035a94996bb8e641d375/stamps/daily-20261024-37492839.jpg",
+      "image_sha256": "d5b59dbf45d672eb7341dc8a4747e6cbc8bfc897771d0f26afda41a78fb7cfda",
+      "pattern": "共感・あるある型",
+      "opener": "友達から「どっちにする？」と聞かれても、どちらもよくて決めきれない。食事のお店や休日の行き先など、少し考える時間がほしいことはありますよね。",
+      "scheduled_at": "2026-10-24T08:57:00+09:00",
+      "state": "attempting"
     }
   ]
 }
