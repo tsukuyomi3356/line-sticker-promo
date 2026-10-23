@@ -114,7 +114,11 @@
       "pattern": "活動場面導入型",
       "opener": "次の稽古を休む連絡から、素焼き・釉薬・本焼きの確認まで。",
       "scheduled_at": "2026-10-24T11:50:00+09:00",
-      "state": "attempting"
+      "state": "created",
+      "post_id": "6adbbddc3d5b27036b4dd723",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
