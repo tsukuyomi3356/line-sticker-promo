@@ -5,8 +5,7 @@
     "sticker_id": "37472071",
     "scheduled_at": "2026-10-24T19:50:00+09:00",
     "reason": "仕事後の小さな達成・近況報告",
-    "state": "rejected_response",
-    "old_scheduled_at": "2026-10-24T12:55:00+09:00",
-    "review": "Prior job received a parsed editPost response without a successful post (no transport exception); read-only audit 40054585531 confirmed unchanged original ID, text, image source and dueAt. Error detail was not retained. Corrected request explicitly preserves text."
+    "state": "attempting",
+    "old_scheduled_at": "2026-10-24T12:55:00+09:00"
   }
 ]
