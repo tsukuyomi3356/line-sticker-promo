@@ -76,6 +76,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-25:x:37431926",
+      "service": "x",
+      "sticker_id": "37431926",
+      "title": "〇〇のように11｜植物の面白い例え・日常",
+      "text": "「トゲトゲしてごめん」「おめでとう満開」。植物の例えで日常返信を楽しむ16個です。\nhttps://line.me/S/sticker/37431926",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0c2a96d0334fcf6d4610510428f7c651c9e3f5f9/stamps/daily-20261025-37431926.jpg",
+      "image_sha256": "c5776828c7c0ce12420dd8aa073bfe2277bed4b097bc6425f9a525d290bd6341",
+      "pattern": "面白さ・意外性型",
+      "opener": "「トゲトゲしてごめん」「おめでとう満開」。",
+      "scheduled_at": "2026-10-25T12:05:00+09:00",
+      "state": "attempting",
+      "time_reason": "昼休みの気軽な日常会話で植物の例えを楽しむ場面。",
+      "timing_fallback": false
     }
   ]
 }
