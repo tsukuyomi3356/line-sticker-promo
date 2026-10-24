@@ -190,6 +190,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-25:threads:37397712",
+      "service": "threads",
+      "sticker_id": "37397712",
+      "title": "返信ゆっくり｜あとで返す・既読の連絡",
+      "text": "朝に届いた連絡を確認できても、すぐには落ち着いて返せない日があります。既読のままにせず、返事の予定だけ先に伝えられると気持ちが少し楽になります。\n\n💬「見たよ」\n📣「あとで返すね」\n🌿「夜に返すね」\n\n連絡を見たことと、いつ返すかをやわらかく知らせる日常返信16個です。待たせる相手へのひと言や、おわびにも使えます。\n\nこんな返事を送りたい相手はいますか？\n\nhttps://line.me/S/sticker/37397712",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0c2a96d0334fcf6d4610510428f7c651c9e3f5f9/stamps/daily-20261025-37397712.jpg",
+      "image_sha256": "acb168c38277ca40069042d758bdcbf1a71c543e5129cf55e5038adc85af1e07",
+      "pattern": "悩み解決型",
+      "opener": "朝に届いた連絡を確認できても、すぐには落ち着いて返せない日があります。",
+      "scheduled_at": "2026-10-25T06:40:00+09:00",
+      "state": "attempting",
+      "time_reason": "朝の着信確認後、すぐ返せない旨を先に伝える場面。",
+      "timing_fallback": false
     }
   ]
 }
