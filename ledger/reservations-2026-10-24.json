@@ -301,7 +301,11 @@
       "pattern": "共感・あるある型",
       "opener": "うれしい出来事があったら、家族や友達に報告したくなりますよね。",
       "scheduled_at": "2026-10-24T13:17:00+09:00",
-      "state": "attempting"
+      "state": "created",
+      "post_id": "6adc169c8b3d437ddc98befe",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
