@@ -88,9 +88,13 @@
       "pattern": "面白さ・意外性型",
       "opener": "「トゲトゲしてごめん」「おめでとう満開」。",
       "scheduled_at": "2026-10-25T12:05:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "昼休みの気軽な日常会話で植物の例えを楽しむ場面。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6add10a1e4be8a4d8676faab",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
