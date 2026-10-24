@@ -50,7 +50,7 @@
       "pattern": "活動場面導入型",
       "opener": "消防団の訓練案内、集合、点検、活動終了まで。",
       "scheduled_at": "2026-10-25T08:40:00+09:00",
-      "state": "created",
+      "state": "verified",
       "time_reason": "休日の消防団訓練・集合前後の連絡に合う午前帯。",
       "timing_fallback": false,
       "post_id": "6add10798b3d437ddcd76cb9",
