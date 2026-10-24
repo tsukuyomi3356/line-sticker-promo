@@ -304,6 +304,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-25:threads:37397742",
+      "service": "threads",
+      "sticker_id": "37397742",
+      "title": "大阪弁・関西弁｜ヒョウの日常リアクション",
+      "text": "気の合う相手との午後の雑談に、関西らしいテンポを添えて。\n\n💬「ほんまありがとう」\n📣「ええで〜」\n🌿「なんでやねん」\n\nヒョウが大阪弁で返す日常リアクション16個です。\n\n会話に入れたい大阪弁はどれですか？\n\nhttps://line.me/S/sticker/37397742",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0c2a96d0334fcf6d4610510428f7c651c9e3f5f9/stamps/daily-20261025-37397742.jpg",
+      "image_sha256": "c1077fbfc601d52d09160d35ad71f71652c687cbeca1be7d352f9461e97331f5",
+      "pattern": "使用場面型",
+      "opener": "気の合う相手との午後の雑談に、関西らしいテンポを添えて。",
+      "scheduled_at": "2026-10-25T14:20:00+09:00",
+      "state": "attempting",
+      "time_reason": "午後の友達との雑談や軽いツッコミに合う時間帯。",
+      "timing_fallback": false
     }
   ]
 }
