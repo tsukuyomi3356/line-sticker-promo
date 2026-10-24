@@ -57,6 +57,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-25:x:37447246",
+      "service": "x",
+      "sticker_id": "37447246",
+      "title": "褒められて照れる｜お礼の返事と照れ反応",
+      "text": "褒め言葉への返事に迷ったら。うれしさ、感謝、照れを自然に伝える16個です。\nhttps://line.me/S/sticker/37447246",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0c2a96d0334fcf6d4610510428f7c651c9e3f5f9/stamps/daily-20261025-37447246.jpg",
+      "image_sha256": "a1871f7154b21bad742083b74382183b3115e846677cbd86dcfff713b3c27cc6",
+      "pattern": "共感・あるある型",
+      "opener": "褒め言葉への返事に迷ったら。",
+      "scheduled_at": "2026-10-25T10:00:00+09:00",
+      "state": "attempting",
+      "time_reason": "午前の活動後、褒め言葉やねぎらいへ返事をする場面。",
+      "timing_fallback": false
     }
   ]
 }
