@@ -62,6 +62,19 @@ def validate(req):
             check('https://line.me/S/sticker/'+sid in t,'Missing product URL')
             check(len(t)<= (140 if s=='x' else 500),'Text too long')
         check(re.fullmatch(r'https://raw\.githubusercontent\.com/tsukuyomi3356/line-sticker-promo-assets/[a-f0-9]{40}/stamps/daily-'+DAY.replace('-','')+'-'+sid+r'\.jpg',p['image_url']),'Require immutable trusted image URL')
+def validate_post_format(product, service):
+    if service!='threads': return
+    text=product['texts'][service]
+    parts=text.split('\n\n')
+    check(len(parts)==5 and parts[-1]==product['share_url'],'Require four blocks and final standalone URL')
+    lines=parts[1].splitlines()
+    evidence=product.get('verified_examples',{})
+    words=evidence.get('words',[])
+    check(len(lines) in (2,3) and len(words)==len(lines),'Require 2-3 verified example lines')
+    check(evidence.get('source')==product['product_url'] and evidence.get('image_sha256')==product['image_sha256'],'Example evidence mismatch')
+    check(all(line.endswith('「'+word+'」') and line.index('「')>0 for line,word in zip(lines,words)),'Example words differ from checked images')
+    check(str(product['count']) in parts[2] and ('？' in parts[3] or '?' in parts[3]),'Product count or question missing')
+
 def remote_journal():
     url='https://api.github.com/repos/'+REPO+'/contents/'+JOURNAL
     try:
@@ -105,7 +118,7 @@ def main():
     j,_=remote_journal()
     # Unknown outcomes remain held across reruns, even if a read returns no match.
     for e in j['posts']:
-        matches=[p for p in posts if p['id']==e.get('post_id') and p['channelId']==mapped[e['service']][1] and p['text']==e['text'] and (verify(p,e,mapped[e['service']][1]) or (p['status']=='sent' and e['state']=='verified'))]
+        matches=[p for p in posts if p['id']==e.get('post_id') and p['channelId']==mapped[e['service']][1] and p['text']==e['text'] and (verify(p,e,mapped[e['service']][1]) or (p['status']=='sent' and e['state']=='verified' and len(p.get('assets',[]))==1 and str(p['assets'][0].get('mimeType','')).startswith('image/')))]
         if len(matches)==1:
             e.update(state='verified',post_id=matches[0]['id'])
         elif e['state'] in ('attempting','unknown','created','verified'):
@@ -124,6 +137,7 @@ def main():
             if any(x['channelId']==cid and x.get('dueAt') and stamp(x['dueAt']).date()==now().date() and p['sticker_id'] in ids(x['text']) for x in posts):continue
             while due.date()==now().date() and conflicts(posts,cid,p['sticker_id'],due):due+=timedelta(minutes=5)
             if due.date()!=now().date() or capacity<=0:break
+            validate_post_format(p,s)
             entry={'key':key,'service':s,'sticker_id':p['sticker_id'],'title':p['title'],'text':p['texts'][s],'image_url':p['image_url'],'image_sha256':p['image_sha256'],'pattern':p['patterns'][s],'opener':p['openers'][s],'scheduled_at':due.isoformat(),'state':'planned'}
             plan.append(entry);due+=timedelta(minutes=65);capacity-=1
     print('VALIDATED_PLAN='+json.dumps(plan,ensure_ascii=False),flush=True)

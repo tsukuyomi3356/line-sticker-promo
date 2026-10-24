@@ -238,7 +238,7 @@
       },
       "texts": {
         "x": "「今日ちょっといいことあった」「無事に終わったよ」。\n小さな達成を子ヤギが伝える16個です。\nhttps://line.me/S/sticker/37472071",
-        "threads": "うれしい出来事があったら、家族や友達に報告したくなりますよね。\n\n🐐「やっとできたよ」\n🐐「無事に終わったよ」\n🐐「ありがとう！」\n\n小さな達成や喜びを子ヤギがかわいく届ける、日常リアクション16個です。\n\nみなさんは最近、誰にうれしい報告をしましたか？\n\nhttps://line.me/S/sticker/37472071"
+        "threads": "うれしい出来事があると、誰かに話したくなりますよね。\n\n🐐「やっとできたよ！」\n🐐「無事に終わったよ」\n\n子ヤギが小さな達成を届ける、報告や日常返信用の16個です。\n\n最近どんないいことがありましたか？\n\nhttps://line.me/S/sticker/37472071"
       },
       "patterns": {
         "x": "共感・あるある型",
@@ -247,6 +247,16 @@
       "openers": {
         "x": "「今日ちょっといいことあった」「無事に終わったよ」。",
         "threads": "うれしい出来事があったら、家族や友達に報告したくなりますよね。"
+      },
+      "verified_examples": {
+        "words": [
+          "やっとできたよ！",
+          "無事に終わったよ"
+        ],
+        "image_sha256": "e7fc5e9ba57a0fa434397e067d5c0cec1cc69b28291ea1cb854a147a7076b590",
+        "source": "https://store.line.me/stickershop/product/37472071/ja",
+        "checked": "2026-10-24",
+        "method": "visual inspection of official-image contact sheet; live image checksum revalidated before write"
       }
     },
     {
@@ -265,7 +275,7 @@
       },
       "texts": {
         "x": "了解はクッキーのようにサクッと、休憩はビスケットのように。\nお菓子で例える日常返信16個です。\nhttps://line.me/S/sticker/37447258",
-        "threads": "いつもの「了解」や「おつかれ」に、ちょっとした遊び心があると会話が楽しくなりますよね。\n\n🍪「クッキーのようにサクッと了解」\n🍪「ビスケットのようにひと休み」\n\nお菓子にたとえたユニークな日常返信16個。気軽な返事や友達との雑談に使えます。\n\nみなさんなら、どんなお菓子に気持ちをたとえますか？\n\nhttps://line.me/S/sticker/37447258"
+        "threads": "いつもの返事に、少し遊び心を添えたい日もありますよね。\n\n🍪「クッキーのようにサクッと了解！」\n🍪「ビスケットのようにサクッと休憩！」\n\nお菓子キャラで友達への日常返信を楽しめる16個です。\n\nどのお菓子で気持ちを伝えたいですか？\n\nhttps://line.me/S/sticker/37447258"
       },
       "patterns": {
         "x": "面白さ・意外性型",
@@ -274,6 +284,16 @@
       "openers": {
         "x": "了解はクッキーのようにサクッと、休憩はビスケットのように。",
         "threads": "いつもの「了解」や「おつかれ」に、ちょっとした遊び心があると会話が楽しくなりますよね。"
+      },
+      "verified_examples": {
+        "words": [
+          "クッキーのようにサクッと了解！",
+          "ビスケットのようにサクッと休憩！"
+        ],
+        "image_sha256": "ee4c86f2e7917615d6353c02b34dcf970cd0c1ea755e20a884ef59c2bc5d7f98",
+        "source": "https://store.line.me/stickershop/product/37447258/ja",
+        "checked": "2026-10-24",
+        "method": "visual inspection of official-image contact sheet; live image checksum revalidated before write"
       }
     },
     {
@@ -292,7 +312,7 @@
       },
       "texts": {
         "x": "課題本は読了した？次回は会場参加、それともオンライン？\n読書会仲間の出欠・感想連絡に使える24個です。\nhttps://line.me/S/sticker/37447255",
-        "threads": "読書会の前後って、課題本の進み具合や参加予定など、意外と連絡することがありますよね。\n\n📚「読了しました」\n📚「ネタバレ注意！」\n📚「今回はオンライン参加」\n\n読書会仲間との出欠・感想・課題本の連絡に使える24個です。\n\nみなさんは紙の本と電子書籍、どちらで読むことが多いですか？\n\nhttps://line.me/S/sticker/37447255"
+        "threads": "読書会の前後は、課題本の進み具合や参加方法、感想など、意外と連絡することがありますよね。長く説明するほどではなくても、ひと言知らせておくと話が進めやすくなります。\n\n📚「読了しました！」\n📚「ネタバレ注意！」\n📚「オンラインで参加します」\n\nしおりのキャラクターが、課題本・出欠・感想の連絡をお手伝いする24個。読書会仲間とのやり取りに使えます。\n\nみなさんは紙の本と電子書籍、どちらで読むことが多いですか？\n\nhttps://line.me/S/sticker/37447255"
       },
       "patterns": {
         "x": "活動場面導入型",
@@ -301,6 +321,17 @@
       "openers": {
         "x": "課題本は読了した？次回は会場参加、それともオンライン？",
         "threads": "読書会の前後って、課題本の進み具合や参加予定など、意外と連絡することがありますよね。"
+      },
+      "verified_examples": {
+        "words": [
+          "読了しました！",
+          "ネタバレ注意！",
+          "オンラインで参加します"
+        ],
+        "image_sha256": "d6e8e366a5dc8991d559fab45ff8a643c9851828eaf71d3db0affa0cbc5e92d9",
+        "source": "https://store.line.me/stickershop/product/37447255/ja",
+        "checked": "2026-10-24",
+        "method": "visual inspection of official-image contact sheet; live image checksum revalidated before write"
       }
     }
   ]

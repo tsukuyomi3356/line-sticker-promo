@@ -1,5 +1,1 @@
-{
-  "date": "2026-10-24",
-  "write": false,
-  "note": "Disarmed: workflow push did not start live reservation. Retrying requires explicit workflow_dispatch after reconciling current Buffer state; never run with stale dueAt."
-}
+{"date":"2026-10-24","write":true,"note":"User-authorized recovery: reconcile all prior IDs, create only missing same-day posts, no mutation retries; new texts visually checked against official-image contact sheets."}
