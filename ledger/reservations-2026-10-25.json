@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-25",
+  "posts": [
+    {
+      "key": "2026-10-25:x:37397712",
+      "service": "x",
+      "sticker_id": "37397712",
+      "title": "返信ゆっくり｜あとで返す・既読の連絡",
+      "text": "朝の連絡を見たけれど、返事はあとで落ち着いて。返信予定を伝える16個です。\nhttps://line.me/S/sticker/37397712",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0c2a96d0334fcf6d4610510428f7c651c9e3f5f9/stamps/daily-20261025-37397712.jpg",
+      "image_sha256": "acb168c38277ca40069042d758bdcbf1a71c543e5129cf55e5038adc85af1e07",
+      "pattern": "悩み解決型",
+      "opener": "朝の連絡を見たけれど、返事はあとで落ち着いて。",
+      "scheduled_at": "2026-10-25T06:20:00+09:00",
+      "state": "attempting",
+      "time_reason": "朝の着信確認後、すぐ返せない旨を先に伝える場面。",
+      "timing_fallback": false
+    }
+  ]
+}
