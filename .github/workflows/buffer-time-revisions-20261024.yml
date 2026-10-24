@@ -14,7 +14,13 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - run: python -m py_compile scripts/reschedule_usage_times.py
+      - name: Verify time and retry safeguards
+        run: |
+          python -m py_compile scripts/reschedule_usage_times.py
+          PYTHONPATH=scripts python -m unittest discover -s tests -p test_rate_limits.py -v
+          PYTHONPATH=scripts python -m unittest discover -s tests -p test_daily_recovery.py -v
+          PYTHONPATH=scripts python -m unittest discover -s tests -p test_reservations_20261021.py -v
+          PYTHONPATH=scripts python -m unittest discover -s tests -p test_usage_times.py -v
       - name: Revise only approved existing future reservations
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}

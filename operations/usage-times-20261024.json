@@ -58,5 +58,6 @@
       "scheduled_at": "2026-10-24T12:08:00+09:00",
       "reason": "昼休みの休憩・友達への気軽な返信"
     }
-  ]
+  ],
+  "revision": "preserve-text-explicitly-after-original-state-reconciliation"
 }

@@ -92,7 +92,7 @@ def persist(j):
     if sha:data['sha']=sha
     http('https://api.github.com/repos/'+REPO+'/contents/'+JOURNAL,data,os.environ['GITHUB_TOKEN'],'PUT')
 def verify(p,entry,cid):
-    return p['channelId']==cid and p['text']==entry['text'] and stamp(p['dueAt'])==stamp(entry['scheduled_at']) and p['status']=='scheduled' and len(p.get('assets',[]))==1 and str(p['assets'][0].get('mimeType','')).startswith('image/')
+    return p['channelId']==cid and p['text']==entry['text'] and stamp(p['dueAt'])==stamp(entry['scheduled_at']) and p['status']=='scheduled' and len(p.get('assets',[]))==1 and str(p['assets'][0].get('mimeType','')).startswith('image/') and ('image_url' not in entry or p['assets'][0].get('source')==entry['image_url'])
 def lunch_pair(a,c):
     a,c=sorted([a,c])
     return a.date()==c.date() and a.hour==c.hour==12 and 0<=a.minute<=10 and 30<=c.minute<=40
