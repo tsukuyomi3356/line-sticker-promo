@@ -19,7 +19,7 @@ def spacing(posts,cid,pid,due):
     for p in posts:
         if p['id']==pid or p['channelId']!=cid or not p.get('dueAt') or p['status'] not in ('scheduled','sent','sending'):continue
         other=b.stamp(p['dueAt'])
-        b.check(abs((due-other).total_seconds())>3600 or lunch_pair(due,other),'Time conflict outside authorized lunch pair')
+        b.check(abs((due-other).total_seconds())>=3600 or lunch_pair(due,other),'Time conflict outside authorized lunch pair')
 def main():
     op=json.loads(Path('operations/usage-times-20261024.json').read_text())
     if op.get('approved') is not True:

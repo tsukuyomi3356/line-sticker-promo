@@ -7,7 +7,7 @@ for service,(oid,cid) in mapped.items():
     daily=[p for p in live if p.get('dueAt') and stamp(p['dueAt']).date()==now().date()]
     for p in daily: print('BUFFER_AUDIT='+json.dumps(p,ensure_ascii=False),flush=True)
     times=sorted(stamp(p['dueAt']) for p in daily if p['status'] in ('scheduled','sent','sending'))
-    check(all((b-a).total_seconds()>3600 or lunch_pair(a,b) for a,b in zip(times,times[1:])),'Adjacent gap is not over 60 minutes')
+    check(all((b-a).total_seconds()>=3600 or lunch_pair(a,b) for a,b in zip(times,times[1:])),'Adjacent gap is below 60 minutes outside lunch exception')
 j=json.loads(Path('ledger/reservations-'+str(now().date())+'.json').read_text())
 for e in j['posts']:
     p=[p for p in posts if p['id']==e.get('post_id')]

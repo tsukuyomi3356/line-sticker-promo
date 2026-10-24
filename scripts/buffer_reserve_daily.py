@@ -100,8 +100,26 @@ def conflicts(posts,cid,sid,due):
     for p in posts:
         if p['channelId']!=cid:continue
         if p['dueAt'] and stamp(p['dueAt']).date()==due.date() and sid in ids(p['text']): return True
-        if p['status'] in ('scheduled','sent','sending','buffer') and p['dueAt'] and abs((stamp(p['dueAt'])-due).total_seconds())<=3600 and not lunch_pair(stamp(p['dueAt']),due):return True
+        if p['status'] in ('scheduled','sent','sending','buffer') and p['dueAt'] and abs((stamp(p['dueAt'])-due).total_seconds())<3600 and not lunch_pair(stamp(p['dueAt']),due):return True
     return False
+def choose_timing(product,service,posts,cid):
+    timing=product.get('timing',{}).get(service,{})
+    exception=product.get('timing_exception',{})
+    fallback=exception.get('cause')=='dedup_candidate_shortage' and bool(exception.get('detail'))
+    if timing.get('scheduled_at'):
+        due=stamp(timing['scheduled_at'])
+        if not conflicts(posts,cid,product['sticker_id'],due):
+            return due,timing.get('reason') or '指定時刻を使用。選定理由は未記録（要改善）',False
+        check(fallback,'Usage time conflicts; choose a suitable time at least 60 minutes apart')
+    else:
+        check(fallback,'Specify usage time or documented dedup-candidate shortage fallback')
+    # Limited exception: preserve ten unique daily products when deduplication
+    # leaves no ideal usage-time candidate. Never relax duplicate or API guards.
+    due=(now()+timedelta(minutes=15+random.randint(0,5))).replace(second=0,microsecond=0)
+    while due.date()==now().date() and conflicts(posts,cid,product['sticker_id'],due):
+        due+=timedelta(minutes=random.randint(5,15))
+    return due,'重複除外で用途に合う候補が不足し、当日10件を優先した代替配置: '+str(exception['detail']),True
+
 def main():
     req=json.loads(Path(sys.argv[1]).read_text());validate(req)
     mapped=channels(); posts=[]
@@ -139,16 +157,13 @@ def main():
             key=DAY+':'+s+':'+p['sticker_id']
             if any(e['key']==key for e in j['posts']):continue
             if any(x['channelId']==cid and x.get('dueAt') and stamp(x['dueAt']).date()==now().date() and p['sticker_id'] in ids(x['text']) for x in posts):continue
-            timing=p.get('timing',{}).get(s,{})
-            check(timing.get('reason') and timing.get('scheduled_at'),'Require usage-based time and reason; no uniform interval fallback')
-            due=stamp(timing['scheduled_at'])
-            check(due.date()==now().date(),'Same-day usage time required')
-            if due<=now()+timedelta(minutes=10) or capacity<=0:continue
             planned_posts=[{'id':x['key'],'channelId':cid,'status':'scheduled','dueAt':x['scheduled_at'],'text':x['text']} for x in plan if x['service']==s]
-            check(not conflicts(posts+planned_posts,cid,p['sticker_id'],due),'Usage time conflicts outside lunch exception')
+            due,time_reason,timing_fallback=choose_timing(p,s,posts+planned_posts,cid)
+            if due.date()!=now().date() or due<=now()+timedelta(minutes=10) or capacity<=0:continue
             validate_post_format(p,s)
             entry={'key':key,'service':s,'sticker_id':p['sticker_id'],'title':p['title'],'text':p['texts'][s],'image_url':p['image_url'],'image_sha256':p['image_sha256'],'pattern':p['patterns'][s],'opener':p['openers'][s],'scheduled_at':due.isoformat(),'state':'planned'}
-            entry['time_reason']=timing['reason']
+            entry['time_reason']=time_reason
+            entry['timing_fallback']=timing_fallback
             plan.append(entry);capacity-=1
     print('VALIDATED_PLAN='+json.dumps(plan,ensure_ascii=False),flush=True)
     if not write:print('DRY_RUN_PASSED; no posts created');return

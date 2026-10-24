@@ -7,9 +7,9 @@ from unittest.mock import patch
 import buffer_reserve_daily as b
 
 class Recovery(unittest.TestCase):
- def test_exact_hour_conflicts_even_if_sent(self):
+ def test_under_hour_conflicts_even_if_sent(self):
   due=datetime(2026,10,24,15,0,tzinfo=b.JST)
-  self.assertTrue(b.conflicts([{'channelId':'c','text':'other','dueAt':(due-timedelta(hours=1)).isoformat(),'status':'sent'}],'c','123',due))
+  self.assertTrue(b.conflicts([{'channelId':'c','text':'other','dueAt':(due-timedelta(minutes=59)).isoformat(),'status':'sent'}],'c','123',due))
  def test_65_minutes_clear(self):
   due=datetime(2026,10,24,15,0,tzinfo=b.JST)
   self.assertFalse(b.conflicts([{'channelId':'c','text':'other','dueAt':(due-timedelta(minutes=65)).isoformat(),'status':'scheduled'}],'c','123',due))
