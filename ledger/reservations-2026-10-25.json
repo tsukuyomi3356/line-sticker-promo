@@ -126,9 +126,13 @@
       "pattern": "使用場面型",
       "opener": "「ほんまありがとう」「なんでやねん」。",
       "scheduled_at": "2026-10-25T14:00:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "午後の友達との雑談や軽いツッコミに合う時間帯。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6add10c7e4be8a4d867702cd",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
