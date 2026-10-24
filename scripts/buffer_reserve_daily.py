@@ -2,18 +2,20 @@
 """Same-day image reservations with durable write-ahead journal and reconciliation.
 A dispatched write requires a tested immutable request. Never retry ambiguous mutations.
 """
-import base64, hashlib, html, json, os, re, sys
+import base64, hashlib, html, json, os, re, sys, time, random
+from email.utils import parsedate_to_datetime
 from datetime import datetime,timedelta
 from pathlib import Path
 from urllib.request import Request,urlopen
 from urllib.error import HTTPError
 from zoneinfo import ZoneInfo
+from buffer_transport import call as buffer_call
 JST=ZoneInfo('Asia/Tokyo')
 EXPECTED={'x':'netasama5','threads':'tsukuyomi3356'}
 BRANCH='feature/safe-daily-promo-20261021'
 REPO='tsukuyomi3356/line-sticker-promo'
-DAY='2026-10-21'
-JOURNAL='ledger/reservations-2026-10-21.json'
+DAY=os.environ.get('PROMO_DATE',datetime.now(JST).date().isoformat())
+JOURNAL='ledger/reservations-'+DAY+'.json'
 def check(ok,msg):
     if not ok: raise RuntimeError(msg)
 def now(): return datetime.now(JST)
@@ -25,9 +27,11 @@ def http(url,payload=None,token=None,method=None):
     req=Request(url,data=None if payload is None else json.dumps(payload,ensure_ascii=False).encode(),headers=headers,method=method)
     with urlopen(req,timeout=35) as r: return json.load(r)
 def gql(q):
-    r=http('https://api.buffer.com',{'query':q},os.environ['BUFFER_API_KEY'])
+    r=buffer_call(q, lambda: http('https://api.buffer.com',{'query':q},os.environ['BUFFER_API_KEY']))
     check(not r.get('errors'),'Buffer GraphQL rejected request')
     return r['data']
+def get_post(post_id):
+    return gql('query {post(input:{id:'+json.dumps(post_id)+'}) {id text dueAt channelId status assets {id mimeType}}}')['post']
 def channels():
     found={s:[] for s in EXPECTED}
     for o in gql('query {account {organizations {id}}}')['account']['organizations']:
@@ -57,7 +61,7 @@ def validate(req):
             t=p['texts'][s]
             check('https://line.me/S/sticker/'+sid in t,'Missing product URL')
             check(len(t)<= (140 if s=='x' else 500),'Text too long')
-        check(re.fullmatch(r'https://raw\.githubusercontent\.com/tsukuyomi3356/line-sticker-promo-assets/[a-f0-9]{40}/stamps/daily-20261021-'+sid+r'\.jpg',p['image_url']),'Require immutable trusted image URL')
+        check(re.fullmatch(r'https://raw\.githubusercontent\.com/tsukuyomi3356/line-sticker-promo-assets/[a-f0-9]{40}/stamps/daily-'+DAY.replace('-','')+'-'+sid+r'\.jpg',p['image_url']),'Require immutable trusted image URL')
 def remote_journal():
     url='https://api.github.com/repos/'+REPO+'/contents/'+JOURNAL
     try:
@@ -77,7 +81,7 @@ def conflicts(posts,cid,sid,due):
     for p in posts:
         if p['channelId']!=cid:continue
         if p['dueAt'] and stamp(p['dueAt']).date()==due.date() and sid in ids(p['text']): return True
-        if p['status']=='scheduled' and p['dueAt'] and abs((stamp(p['dueAt'])-due).total_seconds())<3600:return True
+        if p['status'] in ('scheduled','sent','sending','buffer') and p['dueAt'] and abs((stamp(p['dueAt'])-due).total_seconds())<=3600:return True
     return False
 def main():
     req=json.loads(Path(sys.argv[1]).read_text());validate(req)
@@ -101,7 +105,7 @@ def main():
     j,_=remote_journal()
     # Unknown outcomes remain held across reruns, even if a read returns no match.
     for e in j['posts']:
-        matches=[p for p in posts if verify(p,e,mapped[e['service']][1])]
+        matches=[p for p in posts if p['id']==e.get('post_id') and p['channelId']==mapped[e['service']][1] and p['text']==e['text'] and (verify(p,e,mapped[e['service']][1]) or (p['status']=='sent' and e['state']=='verified'))]
         if len(matches)==1:
             e.update(state='verified',post_id=matches[0]['id'])
         elif e['state'] in ('attempting','unknown','created','verified'):
@@ -113,19 +117,20 @@ def main():
         daily=[p for p in posts if p['channelId']==cid and p.get('dueAt') and stamp(p['dueAt']).date()==now().date() and p['status'] in ('scheduled','sent')]
         capacity=min(max(0,10-len(waiting)),max(0,10-len(daily)))
         due=(now()+timedelta(minutes=15)).replace(second=0,microsecond=0)
-        due+=timedelta(minutes=(-due.minute)%5 + (7 if s=='threads' else 0))
+        due+=timedelta(minutes=(-due.minute)%5 + (22 if s=='threads' else 0))
         for p in req['products']:
             key=DAY+':'+s+':'+p['sticker_id']
             if any(e['key']==key for e in j['posts']):continue
             if any(x['channelId']==cid and x.get('dueAt') and stamp(x['dueAt']).date()==now().date() and p['sticker_id'] in ids(x['text']) for x in posts):continue
             while due.date()==now().date() and conflicts(posts,cid,p['sticker_id'],due):due+=timedelta(minutes=5)
             if due.date()!=now().date() or capacity<=0:break
-            entry={'key':key,'service':s,'sticker_id':p['sticker_id'],'title':p['title'],'text':p['texts'][s],'image_url':p['image_url'],'image_sha256':p['image_sha256'],'scheduled_at':due.isoformat(),'state':'planned'}
-            plan.append(entry);due+=timedelta(minutes=60);capacity-=1
+            entry={'key':key,'service':s,'sticker_id':p['sticker_id'],'title':p['title'],'text':p['texts'][s],'image_url':p['image_url'],'image_sha256':p['image_sha256'],'pattern':p['patterns'][s],'opener':p['openers'][s],'scheduled_at':due.isoformat(),'state':'planned'}
+            plan.append(entry);due+=timedelta(minutes=65);capacity-=1
     print('VALIDATED_PLAN='+json.dumps(plan,ensure_ascii=False),flush=True)
     if not write:print('DRY_RUN_PASSED; no posts created');return
     # One fixed Actions concurrency group serializes all writers; persist intent before POST.
     for e in plan:
+        time.sleep(5+random.uniform(0.5,2))
         check(stamp(e['scheduled_at'])>now()+timedelta(minutes=5),'Reservation time is no longer safely future')
         oid,cid=mapped[e['service']]
         fresh=history(oid)
@@ -140,7 +145,7 @@ def main():
         if not created:
             e['state']='rejected';persist(j);raise RuntimeError('Buffer rejected reservation')
         e.update(state='created',post_id=created['id'],asset_ids=[a['id'] for a in created.get('assets',[])]);persist(j)
-        matches=[p for p in history(oid) if p['id']==created['id']]
+        matches=[get_post(created['id'])]
         check(len(matches)==1 and verify(matches[0],e,cid) and [a['id'] for a in matches[0]['assets']]==e['asset_ids'],'Readback verification failed; hold for investigation')
         e['state']='verified';persist(j)
         print('RESERVATION_VERIFIED='+json.dumps(e,ensure_ascii=False),flush=True)
@@ -149,3 +154,4 @@ if __name__=='__main__':
     try:main()
     except Exception as e:
         print('STOPPED_SAFE: '+str(e)[:240],flush=True);sys.exit(1)
+

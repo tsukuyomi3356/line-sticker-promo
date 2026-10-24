@@ -1,0 +1,27 @@
+name: Buffer safety tests and read-only audit
+on:
+  push:
+    branches: [feature/safe-daily-promo-20261021]
+    paths: [.github/workflows/buffer-safety-audit.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: buffer-reservation-writer
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Tests and read-only reconciliation
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_CHANNEL_ID: ${{ secrets.BUFFER_CHANNEL_ID }}
+        run: |
+          PYTHONPATH=scripts python -m unittest discover -s tests -p test_rate_limits.py -v
+          python scripts/audit_buffer.py
