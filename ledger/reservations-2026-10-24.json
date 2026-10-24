@@ -335,7 +335,11 @@
       "pattern": "活動場面導入型",
       "opener": "読書会の前後って、課題本の進み具合や参加予定など、意外と連絡することがありますよね。",
       "scheduled_at": "2026-10-24T15:27:00+09:00",
-      "state": "attempting"
+      "state": "created",
+      "post_id": "6adc16d18b3d437ddc98dc7e",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
