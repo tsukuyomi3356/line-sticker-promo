@@ -16,5 +16,14 @@
     "reason": "夜の読書・読書会の感想や次回参加確認",
     "state": "verified",
     "old_scheduled_at": "2026-10-24T15:05:00+09:00"
+  },
+  {
+    "post_id": "6adbbddc3d5b27036b4dd723",
+    "service": "x",
+    "sticker_id": "37478017",
+    "scheduled_at": "2026-10-24T12:34:00+09:00",
+    "reason": "昼休みに午後の教室や作品受取予定を確認",
+    "state": "attempting",
+    "old_scheduled_at": "2026-10-24T11:50:00+09:00"
   }
 ]
