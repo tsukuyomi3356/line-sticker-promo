@@ -149,12 +149,13 @@
       "image_sha256": "ee4c86f2e7917615d6353c02b34dcf970cd0c1ea755e20a884ef59c2bc5d7f98",
       "pattern": "面白さ・意外性型",
       "opener": "了解はクッキーのようにサクッと、休憩はビスケットのように。",
-      "scheduled_at": "2026-10-24T14:00:00+09:00",
+      "scheduled_at": "2026-10-24T12:04:00+09:00",
       "state": "verified",
       "post_id": "6adbbdf29acae620d81741d9",
       "asset_ids": [
         null
-      ]
+      ],
+      "time_reason": "昼休みの休憩・友達への気軽な返信"
     },
     {
       "key": "2026-10-24:x:37447255",
