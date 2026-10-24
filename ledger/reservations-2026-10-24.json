@@ -339,12 +339,13 @@
       "image_sha256": "d6e8e366a5dc8991d559fab45ff8a643c9851828eaf71d3db0affa0cbc5e92d9",
       "pattern": "活動場面導入型",
       "opener": "読書会の前後って、課題本の進み具合や参加予定など、意外と連絡することがありますよね。",
-      "scheduled_at": "2026-10-24T15:27:00+09:00",
+      "scheduled_at": "2026-10-24T21:25:00+09:00",
       "state": "verified",
       "post_id": "6adc16d18b3d437ddc98dc7e",
       "asset_ids": [
         null
-      ]
+      ],
+      "time_reason": "夜の読書・読書会の感想や次回参加確認"
     }
   ]
 }
