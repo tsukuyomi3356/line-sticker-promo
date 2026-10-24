@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-25",
+  "rule": "実測1000閲覧以上の元投稿は公開日から3日後以降かつ72時間以上で1回のみ再宣伝",
+  "user_report": {
+    "reported_post_date_jst": "2026-10-22",
+    "sticker_id": "37431941",
+    "title": "吹奏楽部｜練習・合奏・本番の連絡",
+    "impressions": 1314,
+    "likes": 10
+  },
+  "candidates": [
+    {
+      "service": "x",
+      "buffer_post_id": "6ad84b38d894396f66c89ce3",
+      "published_at_jst": "2026-10-21T16:35:00+09:00"
+    },
+    {
+      "service": "threads",
+      "buffer_post_id": "6ad84b6150009d9e950cee4d",
+      "published_at_jst": "2026-10-21T16:42:00+09:00"
+    }
+  ],
+  "status": "held",
+  "due_decision": "not_scheduled",
+  "reason": "ユーザー報告の公開日と候補投稿の日付が一致せず、閲覧実測値をどちらのSNS投稿へ帰属させるか一意に確認できない。通常選定にも含めず、重複・連鎖再投稿を防止。",
+  "repost_id": null
+}
