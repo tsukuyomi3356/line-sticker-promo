@@ -202,9 +202,13 @@
       "pattern": "悩み解決型",
       "opener": "朝に届いた連絡を確認できても、すぐには落ち着いて返せない日があります。",
       "scheduled_at": "2026-10-25T06:40:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "朝の着信確認後、すぐ返せない旨を先に伝える場面。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6add11153d5b27036b9f7ca0",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
