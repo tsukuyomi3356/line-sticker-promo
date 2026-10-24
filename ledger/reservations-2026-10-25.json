@@ -164,9 +164,13 @@
       "pattern": "面白さ・意外性型",
       "opener": "「すぐ向かう」「一件落着」。",
       "scheduled_at": "2026-10-25T20:10:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "夜の待ち合わせ・用事の完了報告を楽しく返す場面。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6add10ee3d5b27036b9f751d",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
