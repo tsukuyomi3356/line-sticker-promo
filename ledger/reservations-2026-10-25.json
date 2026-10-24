@@ -31,7 +31,7 @@
       "pattern": "使用場面型",
       "opener": "「今、電話できる？」から音声確認まで。",
       "scheduled_at": "2026-10-25T07:30:00+09:00",
-      "state": "created",
+      "state": "verified",
       "time_reason": "朝の予定確認や通話前に相手の都合を尋ねる場面。",
       "timing_fallback": false,
       "post_id": "6add1066e4be8a4d8676f209",
