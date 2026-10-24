@@ -221,9 +221,13 @@
       "pattern": "使用場面型",
       "opener": "急ぎの相談でも、いきなり電話をかけるのは少し気になるもの。",
       "scheduled_at": "2026-10-25T07:50:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "朝の予定確認や通話前に相手の都合を尋ねる場面。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6add11278b3d437ddcd78c24",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
