@@ -323,6 +323,19 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-24:threads:37447255",
+      "service": "threads",
+      "sticker_id": "37447255",
+      "title": "読書会仲間｜課題本・感想・出欠の連絡",
+      "text": "読書会の前後は、課題本の進み具合や参加方法、感想など、意外と連絡することがありますよね。長く説明するほどではなくても、ひと言知らせておくと話が進めやすくなります。\n\n📚「読了しました！」\n📚「ネタバレ注意！」\n📚「オンラインで参加します」\n\nしおりのキャラクターが、課題本・出欠・感想の連絡をお手伝いする24個。読書会仲間とのやり取りに使えます。\n\nみなさんは紙の本と電子書籍、どちらで読むことが多いですか？\n\nhttps://line.me/S/sticker/37447255",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/83e9390fddcfc4907822035a94996bb8e641d375/stamps/daily-20261024-37447255.jpg",
+      "image_sha256": "d6e8e366a5dc8991d559fab45ff8a643c9851828eaf71d3db0affa0cbc5e92d9",
+      "pattern": "活動場面導入型",
+      "opener": "読書会の前後って、課題本の進み具合や参加予定など、意外と連絡することがありますよね。",
+      "scheduled_at": "2026-10-24T15:27:00+09:00",
+      "state": "attempting"
     }
   ]
 }
