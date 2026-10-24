@@ -1,0 +1,517 @@
+{
+  "date": "2026-10-25",
+  "timezone": "Asia/Tokyo",
+  "author": {
+    "id": "242076",
+    "name": "ネタさま",
+    "url": "https://store.line.me/stickershop/author/242076/ja"
+  },
+  "selection_summary": {
+    "latest": 4,
+    "existing_unpromoted": 4,
+    "sales_verified": 0,
+    "existing_unpromoted_fallback": 2,
+    "note": "販売実績を推測せず、確認済み実績枠は未宣伝販売中作品へ振替。各SNS同一10作品で履歴を別管理。"
+  },
+  "length_test": {
+    "threads": {
+      "medium": 5,
+      "long": 5
+    },
+    "x": {
+      "medium": 5,
+      "detailed": 5
+    },
+    "day": 3
+  },
+  "high_view_exception": {
+    "sticker_id": "37431941",
+    "reported_impressions": 1314,
+    "reported_likes": 10,
+    "status": "held_original_post_unresolved",
+    "decision": "2026-10-25は再宣伝しない",
+    "reason": "元投稿のSNS・投稿ID・実際の公開日時を一意照合できないため。候補は2026-10-21公開で、ユーザー報告日2026-10-22と一致しない。連鎖・重複を防止。"
+  },
+  "products": [
+    {
+      "sticker_id": "37397712",
+      "title": "返信ゆっくり｜あとで返す・既読の連絡",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37397712/ja",
+      "share_url": "https://line.me/S/sticker/37397712",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0c2a96d0334fcf6d4610510428f7c651c9e3f5f9/stamps/daily-20261025-37397712.jpg",
+      "image_sha256": "acb168c38277ca40069042d758bdcbf1a71c543e5129cf55e5038adc85af1e07",
+      "selection_type": "latest",
+      "length_class": {
+        "x": "medium",
+        "threads": "long"
+      },
+      "texts": {
+        "x": "朝の連絡を見たけれど、返事はあとで落ち着いて。返信予定を伝える16個です。\nhttps://line.me/S/sticker/37397712",
+        "threads": "朝に届いた連絡を確認できても、すぐには落ち着いて返せない日があります。既読のままにせず、返事の予定だけ先に伝えられると気持ちが少し楽になります。\n\n💬「見たよ」\n📣「あとで返すね」\n🌿「夜に返すね」\n\n連絡を見たことと、いつ返すかをやわらかく知らせる日常返信16個です。待たせる相手へのひと言や、おわびにも使えます。\n\nこんな返事を送りたい相手はいますか？\n\nhttps://line.me/S/sticker/37397712"
+      },
+      "patterns": {
+        "x": "悩み解決型",
+        "threads": "悩み解決型"
+      },
+      "openers": {
+        "x": "朝の連絡を見たけれど、返事はあとで落ち着いて。",
+        "threads": "朝に届いた連絡を確認できても、すぐには落ち着いて返せない日があります。"
+      },
+      "verified_examples": {
+        "words": [
+          "見たよ",
+          "あとで返すね",
+          "夜に返すね"
+        ],
+        "image_sha256": "acb168c38277ca40069042d758bdcbf1a71c543e5129cf55e5038adc85af1e07",
+        "source": "https://store.line.me/stickershop/product/37397712/ja",
+        "checked": "2026-10-25",
+        "method": "official LINE STORE description and authentic contact sheet visually cross-checked; SHA-256 recorded"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-25T06:20:00+09:00",
+          "reason": "朝の着信確認後、すぐ返せない旨を先に伝える場面。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-25T06:40:00+09:00",
+          "reason": "朝の着信確認後、すぐ返せない旨を先に伝える場面。"
+        }
+      }
+    },
+    {
+      "sticker_id": "37444789",
+      "title": "電話の前後に｜通話・折り返しの返信連絡",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37444789/ja",
+      "share_url": "https://line.me/S/sticker/37444789",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0c2a96d0334fcf6d4610510428f7c651c9e3f5f9/stamps/daily-20261025-37444789.jpg",
+      "image_sha256": "467f59bd9f8fdda407d2423b96c8d54b4800a4601e03ca316b21cef431473b4f",
+      "selection_type": "latest",
+      "length_class": {
+        "x": "detailed",
+        "threads": "long"
+      },
+      "texts": {
+        "x": "「今、電話できる？」から音声確認まで。通話前後のやり取りを短く伝える16個です。\nhttps://line.me/S/sticker/37444789",
+        "threads": "急ぎの相談でも、いきなり電話をかけるのは少し気になるもの。相手の都合を聞いてから話したい朝や、オンライン通話の前後に使えます。\n\n💬「今、電話できる？」\n📣「何時なら話せる？」\n🌿「音、聞こえる？」\n\n電話できる時間の確認、折り返し、通話中の音声確認などをまとめた16個です。家族や友達、仕事相手への短い連絡にも。\n\n電話の前に、どのひと言をよく使いますか？\n\nhttps://line.me/S/sticker/37444789"
+      },
+      "patterns": {
+        "x": "使用場面型",
+        "threads": "使用場面型"
+      },
+      "openers": {
+        "x": "「今、電話できる？」から音声確認まで。",
+        "threads": "急ぎの相談でも、いきなり電話をかけるのは少し気になるもの。"
+      },
+      "verified_examples": {
+        "words": [
+          "今、電話できる？",
+          "何時なら話せる？",
+          "音、聞こえる？"
+        ],
+        "image_sha256": "467f59bd9f8fdda407d2423b96c8d54b4800a4601e03ca316b21cef431473b4f",
+        "source": "https://store.line.me/stickershop/product/37444789/ja",
+        "checked": "2026-10-25",
+        "method": "official LINE STORE description and authentic contact sheet visually cross-checked; SHA-256 recorded"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-25T07:30:00+09:00",
+          "reason": "朝の予定確認や通話前に相手の都合を尋ねる場面。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-25T07:50:00+09:00",
+          "reason": "朝の予定確認や通話前に相手の都合を尋ねる場面。"
+        }
+      }
+    },
+    {
+      "sticker_id": "37431943",
+      "title": "消防団｜訓練・集合・点検の実用活動連絡",
+      "author_id": "242076",
+      "count": 24,
+      "product_url": "https://store.line.me/stickershop/product/37431943/ja",
+      "share_url": "https://line.me/S/sticker/37431943",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0c2a96d0334fcf6d4610510428f7c651c9e3f5f9/stamps/daily-20261025-37431943.jpg",
+      "image_sha256": "0523b285eca6b104aff2377054f85cbdaa9d92234063ebfa95abbd1e0af27777",
+      "selection_type": "latest",
+      "length_class": {
+        "x": "medium",
+        "threads": "long"
+      },
+      "texts": {
+        "x": "消防団の訓練案内、集合、点検、活動終了まで。実用連絡をまとめた24個です。\nhttps://line.me/S/sticker/37431943",
+        "threads": "休日の訓練日は、集合時刻や持ち物、車両・資機材の点検など連絡が続きます。短くても要点が伝わる言葉があると、活動前後の確認がしやすくなります。\n\n💬「訓練案内」\n📣「集合時間」\n🌿「活動終了」\n\n訓練案内、出欠、集合、到着、点検、放水訓練の準備や片付け、活動報告までをそろえた消防団向け24個です。\n\n活動連絡で、よく使う言葉はどれですか？\n\nhttps://line.me/S/sticker/37431943"
+      },
+      "patterns": {
+        "x": "活動場面導入型",
+        "threads": "活動場面導入型"
+      },
+      "openers": {
+        "x": "消防団の訓練案内、集合、点検、活動終了まで。",
+        "threads": "休日の訓練日は、集合時刻や持ち物、車両・資機材の点検など連絡が続きます。"
+      },
+      "verified_examples": {
+        "words": [
+          "訓練案内",
+          "集合時間",
+          "活動終了"
+        ],
+        "image_sha256": "0523b285eca6b104aff2377054f85cbdaa9d92234063ebfa95abbd1e0af27777",
+        "source": "https://store.line.me/stickershop/product/37431943/ja",
+        "checked": "2026-10-25",
+        "method": "official LINE STORE description and authentic contact sheet visually cross-checked; SHA-256 recorded"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-25T08:40:00+09:00",
+          "reason": "休日の消防団訓練・集合前後の連絡に合う午前帯。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-25T09:00:00+09:00",
+          "reason": "休日の消防団訓練・集合前後の連絡に合う午前帯。"
+        }
+      }
+    },
+    {
+      "sticker_id": "37447246",
+      "title": "褒められて照れる｜お礼の返事と照れ反応",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37447246/ja",
+      "share_url": "https://line.me/S/sticker/37447246",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0c2a96d0334fcf6d4610510428f7c651c9e3f5f9/stamps/daily-20261025-37447246.jpg",
+      "image_sha256": "a1871f7154b21bad742083b74382183b3115e846677cbd86dcfff713b3c27cc6",
+      "selection_type": "latest",
+      "length_class": {
+        "x": "detailed",
+        "threads": "long"
+      },
+      "texts": {
+        "x": "褒め言葉への返事に迷ったら。うれしさ、感謝、照れを自然に伝える16個です。\nhttps://line.me/S/sticker/37447246",
+        "threads": "褒めてもらったのはうれしいのに、正面から受け取ると少し照れてしまう。そんなとき、謙遜だけで終わらせず、感謝や喜びも一緒に返せます。\n\n💬「うれしいです」\n📣「励みになります」\n🌿「まだまだです」\n\nお礼、照れ、励みになった気持ちを伝える16個です。友達や同僚から温かい言葉をもらった場面で、自然な返事に使えます。\n\n褒められたとき、どんな返事を選びますか？\n\nhttps://line.me/S/sticker/37447246"
+      },
+      "patterns": {
+        "x": "共感・あるある型",
+        "threads": "共感・あるある型"
+      },
+      "openers": {
+        "x": "褒め言葉への返事に迷ったら。",
+        "threads": "褒めてもらったのはうれしいのに、正面から受け取ると少し照れてしまう。"
+      },
+      "verified_examples": {
+        "words": [
+          "うれしいです",
+          "励みになります",
+          "まだまだです"
+        ],
+        "image_sha256": "a1871f7154b21bad742083b74382183b3115e846677cbd86dcfff713b3c27cc6",
+        "source": "https://store.line.me/stickershop/product/37447246/ja",
+        "checked": "2026-10-25",
+        "method": "official LINE STORE description and authentic contact sheet visually cross-checked; SHA-256 recorded"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-25T10:00:00+09:00",
+          "reason": "午前の活動後、褒め言葉やねぎらいへ返事をする場面。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-25T10:20:00+09:00",
+          "reason": "午前の活動後、褒め言葉やねぎらいへ返事をする場面。"
+        }
+      }
+    },
+    {
+      "sticker_id": "37431926",
+      "title": "〇〇のように11｜植物の面白い例え・日常",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37431926/ja",
+      "share_url": "https://line.me/S/sticker/37431926",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0c2a96d0334fcf6d4610510428f7c651c9e3f5f9/stamps/daily-20261025-37431926.jpg",
+      "image_sha256": "c5776828c7c0ce12420dd8aa073bfe2277bed4b097bc6425f9a525d290bd6341",
+      "selection_type": "existing_unpromoted",
+      "length_class": {
+        "x": "medium",
+        "threads": "medium"
+      },
+      "texts": {
+        "x": "「トゲトゲしてごめん」「おめでとう満開」。植物の例えで日常返信を楽しむ16個です。\nhttps://line.me/S/sticker/37431926",
+        "threads": "昼の気軽な会話に、植物らしい例えをひとつ。謝るときも、お祝いするときも、少しユーモアを添えられます。\n\n💬「トゲトゲしてごめん」\n📣「笑顔全開」\n🌿「おめでとう満開」\n\n植物の表情で日常返信を楽しむ16個です。\n\nどの植物の例えが気になりますか？\n\nhttps://line.me/S/sticker/37431926"
+      },
+      "patterns": {
+        "x": "面白さ・意外性型",
+        "threads": "面白さ・意外性型"
+      },
+      "openers": {
+        "x": "「トゲトゲしてごめん」「おめでとう満開」。",
+        "threads": "昼の気軽な会話に、植物らしい例えをひとつ。"
+      },
+      "verified_examples": {
+        "words": [
+          "トゲトゲしてごめん",
+          "笑顔全開",
+          "おめでとう満開"
+        ],
+        "image_sha256": "c5776828c7c0ce12420dd8aa073bfe2277bed4b097bc6425f9a525d290bd6341",
+        "source": "https://store.line.me/stickershop/product/37431926/ja",
+        "checked": "2026-10-25",
+        "method": "official LINE STORE description and authentic contact sheet visually cross-checked; SHA-256 recorded"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-25T12:05:00+09:00",
+          "reason": "昼休みの気軽な日常会話で植物の例えを楽しむ場面。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-25T12:08:00+09:00",
+          "reason": "昼休みの気軽な日常会話で植物の例えを楽しむ場面。"
+        }
+      }
+    },
+    {
+      "sticker_id": "37431917",
+      "title": "忍者ことば｜ござる・御意の面白い日常返信",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37431917/ja",
+      "share_url": "https://line.me/S/sticker/37431917",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0c2a96d0334fcf6d4610510428f7c651c9e3f5f9/stamps/daily-20261025-37431917.jpg",
+      "image_sha256": "b8c52bbdf2da1364bde21eb98ce05cd0330e262faf584932cfbabf2b9093b913",
+      "selection_type": "existing_unpromoted",
+      "length_class": {
+        "x": "detailed",
+        "threads": "medium"
+      },
+      "texts": {
+        "x": "昼休みの短い返事に「御意！」。ござる口調で了解や完了を伝える16個です。\nhttps://line.me/S/sticker/37431917",
+        "threads": "昼休みの返事を、たまには忍者ことばで。了解やお礼、完了報告を軽やかに伝えられます。\n\n💬「御意！」\n📣「かたじけない！」\n🌿「任務完了でござる！」\n\nござる口調の日常返信16個です。\n\nどの忍者ことばを使ってみたいですか？\n\nhttps://line.me/S/sticker/37431917"
+      },
+      "patterns": {
+        "x": "面白さ・意外性型",
+        "threads": "面白さ・意外性型"
+      },
+      "openers": {
+        "x": "昼休みの短い返事に「御意！」。",
+        "threads": "昼休みの返事を、たまには忍者ことばで。"
+      },
+      "verified_examples": {
+        "words": [
+          "御意！",
+          "かたじけない！",
+          "任務完了でござる！"
+        ],
+        "image_sha256": "b8c52bbdf2da1364bde21eb98ce05cd0330e262faf584932cfbabf2b9093b913",
+        "source": "https://store.line.me/stickershop/product/37431917/ja",
+        "checked": "2026-10-25",
+        "method": "official LINE STORE description and authentic contact sheet visually cross-checked; SHA-256 recorded"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-25T12:35:00+09:00",
+          "reason": "昼休みの短い了解・お礼・完了返信に合う場面。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-25T12:38:00+09:00",
+          "reason": "昼休みの短い了解・お礼・完了返信に合う場面。"
+        }
+      }
+    },
+    {
+      "sticker_id": "37397742",
+      "title": "大阪弁・関西弁｜ヒョウの日常リアクション",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37397742/ja",
+      "share_url": "https://line.me/S/sticker/37397742",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0c2a96d0334fcf6d4610510428f7c651c9e3f5f9/stamps/daily-20261025-37397742.jpg",
+      "image_sha256": "c1077fbfc601d52d09160d35ad71f71652c687cbeca1be7d352f9461e97331f5",
+      "selection_type": "existing_unpromoted",
+      "length_class": {
+        "x": "medium",
+        "threads": "medium"
+      },
+      "texts": {
+        "x": "「ほんまありがとう」「なんでやねん」。ヒョウが大阪弁で返す日常リアクション16個です。\nhttps://line.me/S/sticker/37397742",
+        "threads": "気の合う相手との午後の雑談に、関西らしいテンポを添えて。\n\n💬「ほんまありがとう」\n📣「ええで〜」\n🌿「なんでやねん」\n\nヒョウが大阪弁で返す日常リアクション16個です。\n\n会話に入れたい大阪弁はどれですか？\n\nhttps://line.me/S/sticker/37397742"
+      },
+      "patterns": {
+        "x": "使用場面型",
+        "threads": "使用場面型"
+      },
+      "openers": {
+        "x": "「ほんまありがとう」「なんでやねん」。",
+        "threads": "気の合う相手との午後の雑談に、関西らしいテンポを添えて。"
+      },
+      "verified_examples": {
+        "words": [
+          "ほんまありがとう",
+          "ええで〜",
+          "なんでやねん"
+        ],
+        "image_sha256": "c1077fbfc601d52d09160d35ad71f71652c687cbeca1be7d352f9461e97331f5",
+        "source": "https://store.line.me/stickershop/product/37397742/ja",
+        "checked": "2026-10-25",
+        "method": "official LINE STORE description and authentic contact sheet visually cross-checked; SHA-256 recorded"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-25T14:00:00+09:00",
+          "reason": "午後の友達との雑談や軽いツッコミに合う時間帯。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-25T14:20:00+09:00",
+          "reason": "午後の友達との雑談や軽いツッコミに合う時間帯。"
+        }
+      }
+    },
+    {
+      "sticker_id": "37431918",
+      "title": "縁起物｜招き猫・だるまの幸運と応援",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37431918/ja",
+      "share_url": "https://line.me/S/sticker/37431918",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0c2a96d0334fcf6d4610510428f7c651c9e3f5f9/stamps/daily-20261025-37431918.jpg",
+      "image_sha256": "2b4f6d258e1417088b919f3ebe528d61d40af3f6303b48799e2210210d85ca75",
+      "selection_type": "existing_unpromoted",
+      "length_class": {
+        "x": "detailed",
+        "threads": "medium"
+      },
+      "texts": {
+        "x": "試験や挑戦の知らせに、縁起物で応援。励ましと幸運を届ける16個です。\nhttps://line.me/S/sticker/37431918",
+        "threads": "試験や挑戦の報告を待つ夕方、相手をそっと応援したいときに。\n\n💬「幸あれ！」\n📣「きっと大丈夫！」\n🌿「いい知らせ待ってます！」\n\n招き猫やだるまなど縁起物で励ます16個です。\n\n誰に応援のひと言を送りたいですか？\n\nhttps://line.me/S/sticker/37431918"
+      },
+      "patterns": {
+        "x": "シンプル紹介型",
+        "threads": "シンプル紹介型"
+      },
+      "openers": {
+        "x": "試験や挑戦の知らせに、縁起物で応援。",
+        "threads": "試験や挑戦の報告を待つ夕方、相手をそっと応援したいときに。"
+      },
+      "verified_examples": {
+        "words": [
+          "幸あれ！",
+          "きっと大丈夫！",
+          "いい知らせ待ってます！"
+        ],
+        "image_sha256": "2b4f6d258e1417088b919f3ebe528d61d40af3f6303b48799e2210210d85ca75",
+        "source": "https://store.line.me/stickershop/product/37431918/ja",
+        "checked": "2026-10-25",
+        "method": "official LINE STORE description and authentic contact sheet visually cross-checked; SHA-256 recorded"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-25T17:30:00+09:00",
+          "reason": "試験や挑戦の結果・近況を待つ夕方の応援場面。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-25T17:50:00+09:00",
+          "reason": "試験や挑戦の結果・近況を待つ夕方の応援場面。"
+        }
+      }
+    },
+    {
+      "sticker_id": "37431905",
+      "title": "〇〇のように10｜忍者・侍の面白い例え",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37431905/ja",
+      "share_url": "https://line.me/S/sticker/37431905",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0c2a96d0334fcf6d4610510428f7c651c9e3f5f9/stamps/daily-20261025-37431905.jpg",
+      "image_sha256": "f887758a29b92245e5eb39805f0a2d5d049ad00a76d05d331a79169c7bcad0bd",
+      "selection_type": "existing_unpromoted_fallback",
+      "length_class": {
+        "x": "medium",
+        "threads": "medium"
+      },
+      "texts": {
+        "x": "「すぐ向かう」「一件落着」。忍者や侍の例えで返す日常スタンプ16個です。\nhttps://line.me/S/sticker/37431905",
+        "threads": "夜の予定確認や完了報告を、忍者や侍の雰囲気で少し楽しく。\n\n💬「すぐ向かう」\n📣「ありがとう」\n🌿「一件落着」\n\n移動、お礼、解決の返事に使える16個です。\n\nどの場面を一件落着にしたいですか？\n\nhttps://line.me/S/sticker/37431905"
+      },
+      "patterns": {
+        "x": "面白さ・意外性型",
+        "threads": "面白さ・意外性型"
+      },
+      "openers": {
+        "x": "「すぐ向かう」「一件落着」。",
+        "threads": "夜の予定確認や完了報告を、忍者や侍の雰囲気で少し楽しく。"
+      },
+      "verified_examples": {
+        "words": [
+          "すぐ向かう",
+          "ありがとう",
+          "一件落着"
+        ],
+        "image_sha256": "f887758a29b92245e5eb39805f0a2d5d049ad00a76d05d331a79169c7bcad0bd",
+        "source": "https://store.line.me/stickershop/product/37431905/ja",
+        "checked": "2026-10-25",
+        "method": "official LINE STORE description and authentic contact sheet visually cross-checked; SHA-256 recorded"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-25T20:10:00+09:00",
+          "reason": "夜の待ち合わせ・用事の完了報告を楽しく返す場面。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-25T20:30:00+09:00",
+          "reason": "夜の待ち合わせ・用事の完了報告を楽しく返す場面。"
+        }
+      }
+    },
+    {
+      "sticker_id": "37431938",
+      "title": "会話をやさしく終える2｜またね・返信不要",
+      "author_id": "242076",
+      "count": 24,
+      "product_url": "https://store.line.me/stickershop/product/37431938/ja",
+      "share_url": "https://line.me/S/sticker/37431938",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0c2a96d0334fcf6d4610510428f7c651c9e3f5f9/stamps/daily-20261025-37431938.jpg",
+      "image_sha256": "b81b03bd46b4512a02437f50c883067d2c2fd3d294597613156a205095caad3b",
+      "selection_type": "existing_unpromoted_fallback",
+      "length_class": {
+        "x": "detailed",
+        "threads": "long"
+      },
+      "texts": {
+        "x": "そろそろ休みたい夜に、返信不要や「また明日」を穏やかに伝える24個です。\nhttps://line.me/S/sticker/37431938",
+        "threads": "夜のLINEが楽しく続いても、そろそろ休みたい時間があります。話を急に切るのではなく、感謝と次の約束を添えて会話をやさしく結べます。\n\n💬「ありがとう、またね」\n📣「お返事はお気になさらず」\n🌿「また明日」\n\nまたね、返信不要、帰宅や休憩など、会話の終わりを穏やかに伝える24個です。家族や友達への夜のひと言にも。\n\n夜の会話は、どんな言葉で結びますか？\n\nhttps://line.me/S/sticker/37431938"
+      },
+      "patterns": {
+        "x": "悩み解決型",
+        "threads": "悩み解決型"
+      },
+      "openers": {
+        "x": "そろそろ休みたい夜に、返信不要や「また明日」を穏やかに伝える24個です。",
+        "threads": "夜のLINEが楽しく続いても、そろそろ休みたい時間があります。"
+      },
+      "verified_examples": {
+        "words": [
+          "ありがとう、またね",
+          "お返事はお気になさらず",
+          "また明日"
+        ],
+        "image_sha256": "b81b03bd46b4512a02437f50c883067d2c2fd3d294597613156a205095caad3b",
+        "source": "https://store.line.me/stickershop/product/37431938/ja",
+        "checked": "2026-10-25",
+        "method": "official LINE STORE description and authentic contact sheet visually cross-checked; SHA-256 recorded"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-25T22:00:00+09:00",
+          "reason": "夜の会話を感謝と次の約束で穏やかに終える場面。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-25T22:20:00+09:00",
+          "reason": "夜の会話を感謝と次の約束で穏やかに終える場面。"
+        }
+      }
+    }
+  ]
+}
