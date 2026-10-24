@@ -171,6 +171,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-25:x:37431938",
+      "service": "x",
+      "sticker_id": "37431938",
+      "title": "会話をやさしく終える2｜またね・返信不要",
+      "text": "そろそろ休みたい夜に、返信不要や「また明日」を穏やかに伝える24個です。\nhttps://line.me/S/sticker/37431938",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0c2a96d0334fcf6d4610510428f7c651c9e3f5f9/stamps/daily-20261025-37431938.jpg",
+      "image_sha256": "b81b03bd46b4512a02437f50c883067d2c2fd3d294597613156a205095caad3b",
+      "pattern": "悩み解決型",
+      "opener": "そろそろ休みたい夜に、返信不要や「また明日」を穏やかに伝える24個です。",
+      "scheduled_at": "2026-10-25T22:00:00+09:00",
+      "state": "attempting",
+      "time_reason": "夜の会話を感謝と次の約束で穏やかに終える場面。",
+      "timing_fallback": false
     }
   ]
 }
