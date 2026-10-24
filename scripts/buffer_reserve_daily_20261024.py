@@ -28,13 +28,13 @@ def http(url,payload=None,token=None,method=None):
 def gql(q):
     # Reads may be retried; ambiguous mutations must never be sent again.
     is_read=q.lstrip().startswith('query')
-    for attempt in range(4):
+    for attempt in range(5):
         try:
             r=http('https://api.buffer.com',{'query':q},os.environ['BUFFER_API_KEY'])
             check(not r.get('errors'),'Buffer GraphQL rejected request')
             return r['data']
         except HTTPError as exc:
-            if not is_read or exc.code!=429 or attempt==3:
+            if not is_read or exc.code!=429 or attempt==4:
                 raise
             retry_after=exc.headers.get('Retry-After','')
             try:
@@ -45,8 +45,8 @@ def gql(q):
                 except (ValueError, TypeError, OverflowError):
                     delay=5*(2**attempt)
             delay=max(delay,5*(2**attempt))+random.uniform(0.5,2)
-            if delay>60:
-                raise RuntimeError('Rate limit requires longer cooldown; stop without writes')
+            if delay>180:
+                raise RuntimeError('Rate limit exceeds 180-second safe cooldown; stop without writes')
             print('READ_RATE_LIMIT_BACKOFF seconds='+str(round(delay,1)),flush=True)
             time.sleep(delay)
 def channels():
