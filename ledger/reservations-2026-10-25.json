@@ -69,9 +69,13 @@
       "pattern": "共感・あるある型",
       "opener": "褒め言葉への返事に迷ったら。",
       "scheduled_at": "2026-10-25T10:00:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "午前の活動後、褒め言葉やねぎらいへ返事をする場面。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6add108c8b3d437ddcd76ec7",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
