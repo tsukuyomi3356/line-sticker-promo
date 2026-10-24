@@ -130,12 +130,13 @@
       "image_sha256": "e7fc5e9ba57a0fa434397e067d5c0cec1cc69b28291ea1cb854a147a7076b590",
       "pattern": "共感・あるある型",
       "opener": "「今日ちょっといいことあった」「無事に終わったよ」。",
-      "scheduled_at": "2026-10-24T12:55:00+09:00",
+      "scheduled_at": "2026-10-24T19:50:00+09:00",
       "state": "verified",
       "post_id": "6adbbde60b5343d0704b0683",
       "asset_ids": [
         null
-      ]
+      ],
+      "time_reason": "仕事後の小さな達成・近況報告"
     },
     {
       "key": "2026-10-24:x:37447258",
