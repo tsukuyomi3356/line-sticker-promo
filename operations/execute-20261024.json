@@ -1,5 +1,5 @@
 {
   "date": "2026-10-24",
-  "write": false,
-  "note": "Disarmed after X10 and Threads7 verified; remaining Threads3 held after long cooldown rate limit before mutation."
+  "write": true,
+  "note": "Explicit retry on 2026-10-24 for only missing Threads3; X10 and Threads7 must remain unchanged. Bounded 429 read retries, no mutation retry."
 }
