@@ -43,3 +43,10 @@ class RateLimitTests(unittest.TestCase):
         self.assertGreater(b.retry_delay(v,0),98)
     def test_nonfinite_stops(self):
         with self.assertRaises(RuntimeError): b.retry_delay('inf',0)
+
+    def test_maximum_wait_includes_jitter(self):
+        from unittest.mock import Mock
+        send=Mock(side_effect=[self.err('180'),{}])
+        with patch.object(b.time,'sleep') as sleep,patch.object(b.random,'uniform',return_value=2):
+            b.call('query {account{id}}',send)
+        self.assertEqual(sleep.call_args_list[0].args[0],180)

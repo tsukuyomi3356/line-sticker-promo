@@ -22,7 +22,9 @@ def spacing(posts,cid,pid,due):
         b.check(abs((due-other).total_seconds())>3600 or lunch_pair(due,other),'Time conflict outside authorized lunch pair')
 def main():
     op=json.loads(Path('operations/usage-times-20261024.json').read_text())
-    b.check(op['date']==str(b.now().date()) and op['approved'] is True,'Wrong day or missing approval')
+    if op.get('approved') is not True:
+        print('TIME_REVISION_DISARMED_NO_BUFFER_CALLS');return
+    b.check(op['date']==str(b.now().date()),'Wrong day')
     mapped=b.channels();posts=[]
     for oid in set(x[0] for x in mapped.values()):posts.extend(b.history(oid))
     journal,_=b.remote_journal();byid={e['post_id']:e for e in journal['posts']}

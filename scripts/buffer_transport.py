@@ -47,4 +47,4 @@ def call(query, send):
             if not read or attempt == MAX_ATTEMPTS-1 or delay > MAX_WAIT:
                 raise RuntimeError('BUFFER_RATE_LIMIT_SAFE_STOP_NO_WRITE_RETRY') from None
             # Never clamp a server wait. Sleep only after proving it is bounded.
-            time.sleep(delay + random.uniform(.5, 2))
+            time.sleep(delay + min(random.uniform(.5, 2), MAX_WAIT-delay))
