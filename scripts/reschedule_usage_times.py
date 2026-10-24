@@ -14,8 +14,7 @@ def persist_transactions(rows):
     data={'message':'Persist authorized reservation time revision','branch':b.BRANCH,'content':base64.b64encode(json.dumps(rows,ensure_ascii=False,indent=2).encode()).decode()}
     if sha:data['sha']=sha
     b.http(url,data,os.environ['GITHUB_TOKEN'],'PUT')
-def lunch_pair(a,c):
-    a,c=sorted([a,c]);return a.hour==c.hour==12 and 0<=a.minute<=10 and 30<=c.minute<=40 and a.date()==c.date()
+lunch_pair=b.lunch_pair
 def spacing(posts,cid,pid,due):
     for p in posts:
         if p['id']==pid or p['channelId']!=cid or not p.get('dueAt') or p['status'] not in ('scheduled','sent','sending'):continue
@@ -47,7 +46,7 @@ def main():
             if prior:prior['state']='verified';persist_transactions(tx)
             e['scheduled_at']=r['scheduled_at'];b.persist(journal)
             print('TIME_ALREADY_VERIFIED='+json.dumps(r,ensure_ascii=False),flush=True);continue
-        b.check(prior is None,'Prior time mutation uncertain; do not resend')
+        b.check(prior is None or prior['state']=='rejected_response','Prior time mutation uncertain; do not resend')
         b.check(b.verify(current,e,cid),'Original post changed or already published; stop')
         b.check(due>b.now()+timedelta(minutes=10) and due.date()==b.now().date(),'No safe same-day future slot')
         oid=mapped[e['service']][0]
@@ -56,10 +55,21 @@ def main():
         # Include sent posts from initial complete history and live future queue.
         fresh=[p for p in posts if p['status']=='sent']+[x['node'] for x in live['edges']]
         spacing(fresh,cid,pid,due)
-        row=dict(r,state='attempting',old_scheduled_at=e['scheduled_at']);tx.append(row);persist_transactions(tx)
-        edit={'id':pid,'mode':'customScheduled','dueAt':due.isoformat(),'saveToDraft':False,'schedulingType':'automatic'}
-        result=b.gql('mutation {editPost(input:'+json.dumps(edit).replace('"id":','id:').replace('"mode": "customScheduled"','mode:customScheduled').replace('"dueAt":','dueAt:').replace('"saveToDraft":','saveToDraft:').replace('"schedulingType": "automatic"','schedulingType:automatic')+') {... on PostActionSuccess {post {id}} ... on MutationError {message}}}')['editPost']
-        b.check(result.get('post',{}).get('id')==pid,'Time edit rejected or uncertain; hold')
+        row=dict(r,state='attempting',old_scheduled_at=e['scheduled_at'])
+        if prior: tx.remove(prior)
+        tx.append(row);persist_transactions(tx)
+        # Preserve original text explicitly; omission can be interpreted as empty content.
+        q='mutation {editPost(input:{id:'+json.dumps(pid)+',text:'+json.dumps(current['text'],ensure_ascii=False)+',mode:customScheduled,dueAt:'+json.dumps(due.isoformat())+',saveToDraft:false,schedulingType:automatic}) {__typename ... on PostActionSuccess {post {id}} ... on MutationError {message}}}'
+        result=b.gql(q)['editPost']
+        if result.get('post',{}).get('id')!=pid:
+            row['state']='rejected_response' if result.get('message') else 'unknown'
+            row['error_type']=result.get('__typename','unknown')
+            message=str(result.get('message',''))
+            for secret_name in ('BUFFER_API_KEY','GITHUB_TOKEN'):
+                secret=os.environ.get(secret_name,'')
+                if secret:message=message.replace(secret,'[REDACTED]')
+            row['message']=message[:300];persist_transactions(tx)
+            raise RuntimeError('Time edit returned '+row['error_type']+': '+message[:150])
         after=b.get_post(pid);b.check(b.verify(after,desired,cid),'Time readback mismatch; hold')
         e['scheduled_at']=r['scheduled_at'];e['time_reason']=r['reason'];b.persist(journal)
         row['state']='verified';persist_transactions(tx)

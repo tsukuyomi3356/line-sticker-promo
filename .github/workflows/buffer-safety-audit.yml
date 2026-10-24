@@ -27,3 +27,7 @@ jobs:
           python scripts/audit_buffer.py
 
 # Revalidate the optimized channel/date filter and final reservation ledger.
+
+# Remove unverified combined date/status filter; retain complete paginated channel scope.
+
+# Audit before investigating the explicitly returned time-edit rejection.

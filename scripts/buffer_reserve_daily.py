@@ -93,11 +93,14 @@ def persist(j):
     http('https://api.github.com/repos/'+REPO+'/contents/'+JOURNAL,data,os.environ['GITHUB_TOKEN'],'PUT')
 def verify(p,entry,cid):
     return p['channelId']==cid and p['text']==entry['text'] and stamp(p['dueAt'])==stamp(entry['scheduled_at']) and p['status']=='scheduled' and len(p.get('assets',[]))==1 and str(p['assets'][0].get('mimeType','')).startswith('image/')
+def lunch_pair(a,c):
+    a,c=sorted([a,c])
+    return a.date()==c.date() and a.hour==c.hour==12 and 0<=a.minute<=10 and 30<=c.minute<=40
 def conflicts(posts,cid,sid,due):
     for p in posts:
         if p['channelId']!=cid:continue
         if p['dueAt'] and stamp(p['dueAt']).date()==due.date() and sid in ids(p['text']): return True
-        if p['status'] in ('scheduled','sent','sending','buffer') and p['dueAt'] and abs((stamp(p['dueAt'])-due).total_seconds())<=3600:return True
+        if p['status'] in ('scheduled','sent','sending','buffer') and p['dueAt'] and abs((stamp(p['dueAt'])-due).total_seconds())<=3600 and not lunch_pair(stamp(p['dueAt']),due):return True
     return False
 def main():
     req=json.loads(Path(sys.argv[1]).read_text());validate(req)
@@ -132,17 +135,21 @@ def main():
         waiting=[p for p in posts if p['channelId']==cid and p['status']=='scheduled']
         daily=[p for p in posts if p['channelId']==cid and p.get('dueAt') and stamp(p['dueAt']).date()==now().date() and p['status'] in ('scheduled','sent')]
         capacity=min(max(0,10-len(waiting)),max(0,10-len(daily)))
-        due=(now()+timedelta(minutes=15)).replace(second=0,microsecond=0)
-        due+=timedelta(minutes=(-due.minute)%5 + (22 if s=='threads' else 0))
         for p in req['products']:
             key=DAY+':'+s+':'+p['sticker_id']
             if any(e['key']==key for e in j['posts']):continue
             if any(x['channelId']==cid and x.get('dueAt') and stamp(x['dueAt']).date()==now().date() and p['sticker_id'] in ids(x['text']) for x in posts):continue
-            while due.date()==now().date() and conflicts(posts,cid,p['sticker_id'],due):due+=timedelta(minutes=5)
-            if due.date()!=now().date() or capacity<=0:break
+            timing=p.get('timing',{}).get(s,{})
+            check(timing.get('reason') and timing.get('scheduled_at'),'Require usage-based time and reason; no uniform interval fallback')
+            due=stamp(timing['scheduled_at'])
+            check(due.date()==now().date(),'Same-day usage time required')
+            if due<=now()+timedelta(minutes=10) or capacity<=0:continue
+            planned_posts=[{'id':x['key'],'channelId':cid,'status':'scheduled','dueAt':x['scheduled_at'],'text':x['text']} for x in plan if x['service']==s]
+            check(not conflicts(posts+planned_posts,cid,p['sticker_id'],due),'Usage time conflicts outside lunch exception')
             validate_post_format(p,s)
             entry={'key':key,'service':s,'sticker_id':p['sticker_id'],'title':p['title'],'text':p['texts'][s],'image_url':p['image_url'],'image_sha256':p['image_sha256'],'pattern':p['patterns'][s],'opener':p['openers'][s],'scheduled_at':due.isoformat(),'state':'planned'}
-            plan.append(entry);due+=timedelta(minutes=65);capacity-=1
+            entry['time_reason']=timing['reason']
+            plan.append(entry);capacity-=1
     print('VALIDATED_PLAN='+json.dumps(plan,ensure_ascii=False),flush=True)
     if not write:print('DRY_RUN_PASSED; no posts created');return
     # One fixed Actions concurrency group serializes all writers; persist intent before POST.

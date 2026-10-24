@@ -1,6 +1,7 @@
 import importlib.util,unittest
 from datetime import datetime
-s=importlib.util.spec_from_file_location('writer','scripts/buffer_reserve_daily.py');m=importlib.util.module_from_spec(s);s.loader.exec_module(m)
+from pathlib import Path
+s=importlib.util.spec_from_file_location('writer',Path(__file__).resolve().parents[1]/'scripts/buffer_reserve_daily.py');m=importlib.util.module_from_spec(s);s.loader.exec_module(m)
 class Safety(unittest.TestCase):
  def setUp(self):
   self.e={'text':'hello https://line.me/S/sticker/12345678','scheduled_at':'2026-10-21T18:00:00+09:00'}
