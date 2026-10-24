@@ -1,0 +1,30 @@
+name: Common same-day Buffer reservations
+on:
+  push:
+    branches: [feature/safe-daily-promo-20261021]
+    paths: [operations/execute-daily.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: buffer-reservation-writer
+  cancel-in-progress: false
+jobs:
+  reserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify bounded retries and spacing
+        run: |
+          PYTHONPATH=scripts python -m unittest discover -s tests -p test_rate_limits.py -v
+          PYTHONPATH=scripts python -m unittest discover -s tests -p test_daily_recovery.py -v
+          PYTHONPATH=scripts python -m unittest discover -s tests -p test_reservations_20261021.py -v
+      - name: Execute current-day operation only
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/run_daily_operation.py

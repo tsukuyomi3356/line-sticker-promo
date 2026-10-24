@@ -31,7 +31,7 @@ def gql(q):
     check(not r.get('errors'),'Buffer GraphQL rejected request')
     return r['data']
 def get_post(post_id):
-    return gql('query {post(input:{id:'+json.dumps(post_id)+'}) {id text dueAt channelId status assets {id mimeType}}}')['post']
+    return gql('query {post(input:{id:'+json.dumps(post_id)+'}) {id text dueAt channelId status assets {id mimeType source}}}')['post']
 def channels():
     found={s:[] for s in EXPECTED}
     for o in gql('query {account {organizations {id}}}')['account']['organizations']:
@@ -40,11 +40,15 @@ def channels():
             if s in EXPECTED and c['name'].lstrip('@').lower()==EXPECTED[s]: found[s].append((o['id'],c['id']))
     check(all(len(v)==1 for v in found.values()),'Ambiguous channel mapping')
     return {s:v[0] for s,v in found.items()}
-def history(oid):
+def history(oid, live_channel=None):
     posts=[]; cursor=None; seen=set()
     while True:
         args='first:100,'+('after:'+json.dumps(cursor)+',' if cursor else '')
-        q='query {posts('+args+'input:{organizationId:'+json.dumps(oid)+'}) {edges {node {id text dueAt channelId status assets {id mimeType}}} pageInfo {hasNextPage endCursor}}}'
+        filters=''
+        if live_channel:
+            since=(now()-timedelta(days=1)).replace(hour=0,minute=0,second=0,microsecond=0).isoformat()
+            filters=',filter:{channelIds:['+json.dumps(live_channel)+'],status:[scheduled,sending,sent],startDate:'+json.dumps(since)+'}'
+        q='query {posts('+args+'input:{organizationId:'+json.dumps(oid)+filters+'}) {edges {node {id text dueAt channelId status assets {id mimeType source}}} pageInfo {hasNextPage endCursor}}}'
         r=gql(q)['posts']; posts.extend(e['node'] for e in r['edges'])
         if not r['pageInfo']['hasNextPage']: return posts
         cursor=r['pageInfo']['endCursor']
@@ -147,11 +151,11 @@ def main():
         time.sleep(5+random.uniform(0.5,2))
         check(stamp(e['scheduled_at'])>now()+timedelta(minutes=5),'Reservation time is no longer safely future')
         oid,cid=mapped[e['service']]
-        fresh=history(oid)
+        fresh=history(oid,live_channel=cid)
         check(not conflicts(fresh,cid,e['sticker_id'],stamp(e['scheduled_at'])),'Live duplicate/time conflict')
         check(sum(p['channelId']==cid and p['status']=='scheduled' for p in fresh)<10,'Queue became full')
         e['state']='attempting';j['posts'].append(e);persist(j)
-        q='mutation {createPost(input:{text:'+json.dumps(e['text'],ensure_ascii=False)+',channelId:'+json.dumps(cid)+',schedulingType:automatic,mode:customScheduled,dueAt:'+json.dumps(e['scheduled_at'])+',assets:[{image:{url:'+json.dumps(e['image_url'])+'}}]}) {... on PostActionSuccess {post {id text dueAt channelId assets {id mimeType}}} ... on MutationError {message}}}'
+        q='mutation {createPost(input:{text:'+json.dumps(e['text'],ensure_ascii=False)+',channelId:'+json.dumps(cid)+',schedulingType:automatic,mode:customScheduled,dueAt:'+json.dumps(e['scheduled_at'])+',assets:[{image:{url:'+json.dumps(e['image_url'])+'}}]}) {... on PostActionSuccess {post {id text dueAt channelId assets {id mimeType source}}} ... on MutationError {message}}}'
         try:
             result=gql(q)['createPost'];created=result.get('post')
         except Exception:

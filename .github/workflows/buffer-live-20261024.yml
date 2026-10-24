@@ -25,5 +25,6 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           export POSTS_WRITE_ENABLED="$(python -c 'import json; print(str(json.load(open("operations/execute-20261024.json"))["write"]).lower())')"
+          if [ "$POSTS_WRITE_ENABLED" != "true" ]; then echo "DISARMED_NO_BUFFER_CALLS"; exit 0; fi
           python scripts/buffer_reserve_daily_20261024.py requests/daily-2026-10-24.json
 

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Buffer read-only production preflight. Never creates or edits posts."""
+from buffer_transport import call as buffer_call
 import json, os, sys
 from datetime import datetime
 from urllib.request import Request, urlopen
@@ -18,8 +19,12 @@ def graphql(query):
     if not TOKEN:
         fail("BUFFER_API_KEY secret not configured")
     request=Request(API,data=json.dumps({"query":query}).encode(),headers={"Authorization":"Bearer "+TOKEN,"Content-Type":"application/json"},method="POST")
+    def send():
+        with urlopen(request,timeout=30) as response: return json.load(response)
     try:
-        with urlopen(request,timeout=30) as response: result=json.load(response)
+        result=buffer_call(query,send)
+    except RuntimeError as err:
+        fail(str(err))
     except HTTPError as err:
         fail("Buffer HTTP "+str(err.code))
     except (URLError,ValueError,TimeoutError):
@@ -77,6 +82,8 @@ def main():
         print(service.upper()+"_ESTIMATED_WAITING_ROOM="+str(max(0,10-len(edges))))
     print("READ_ONLY_SUCCESS: no posts created, edited or deleted")
     print("NOT_VERIFIED: ledger, image integrity, 20-post writer")
+    if os.environ.get("INCLUDE_FULL_HISTORY")!="true":
+        return
     for organization in organizations:
         oid=str(organization["id"])
         cursor=None
@@ -100,3 +107,4 @@ if __name__=="__main__":
     main()
 
 # Read-only snapshot requested at 2026-10-24 05:00 JST.
+
