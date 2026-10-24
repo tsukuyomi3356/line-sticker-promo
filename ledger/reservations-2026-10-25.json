@@ -152,6 +152,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-25:x:37431905",
+      "service": "x",
+      "sticker_id": "37431905",
+      "title": "〇〇のように10｜忍者・侍の面白い例え",
+      "text": "「すぐ向かう」「一件落着」。忍者や侍の例えで返す日常スタンプ16個です。\nhttps://line.me/S/sticker/37431905",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0c2a96d0334fcf6d4610510428f7c651c9e3f5f9/stamps/daily-20261025-37431905.jpg",
+      "image_sha256": "f887758a29b92245e5eb39805f0a2d5d049ad00a76d05d331a79169c7bcad0bd",
+      "pattern": "面白さ・意外性型",
+      "opener": "「すぐ向かう」「一件落着」。",
+      "scheduled_at": "2026-10-25T20:10:00+09:00",
+      "state": "attempting",
+      "time_reason": "夜の待ち合わせ・用事の完了報告を楽しく返す場面。",
+      "timing_fallback": false
     }
   ]
 }
