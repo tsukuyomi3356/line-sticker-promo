@@ -285,6 +285,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-25:threads:37431917",
+      "service": "threads",
+      "sticker_id": "37431917",
+      "title": "忍者ことば｜ござる・御意の面白い日常返信",
+      "text": "昼休みの返事を、たまには忍者ことばで。了解やお礼、完了報告を軽やかに伝えられます。\n\n💬「御意！」\n📣「かたじけない！」\n🌿「任務完了でござる！」\n\nござる口調の日常返信16個です。\n\nどの忍者ことばを使ってみたいですか？\n\nhttps://line.me/S/sticker/37431917",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0c2a96d0334fcf6d4610510428f7c651c9e3f5f9/stamps/daily-20261025-37431917.jpg",
+      "image_sha256": "b8c52bbdf2da1364bde21eb98ce05cd0330e262faf584932cfbabf2b9093b913",
+      "pattern": "面白さ・意外性型",
+      "opener": "昼休みの返事を、たまには忍者ことばで。",
+      "scheduled_at": "2026-10-25T12:38:00+09:00",
+      "state": "attempting",
+      "time_reason": "昼休みの短い了解・お礼・完了返信に合う場面。",
+      "timing_fallback": false
     }
   ]
 }
