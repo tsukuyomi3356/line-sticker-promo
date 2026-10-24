@@ -7,5 +7,14 @@
     "reason": "仕事後の小さな達成・近況報告",
     "state": "verified",
     "old_scheduled_at": "2026-10-24T12:55:00+09:00"
+  },
+  {
+    "post_id": "6adbbdfe0b5343d0704b0cad",
+    "service": "x",
+    "sticker_id": "37447255",
+    "scheduled_at": "2026-10-24T21:10:00+09:00",
+    "reason": "夜の読書・読書会の感想や次回参加確認",
+    "state": "attempting",
+    "old_scheduled_at": "2026-10-24T15:05:00+09:00"
   }
 ]
