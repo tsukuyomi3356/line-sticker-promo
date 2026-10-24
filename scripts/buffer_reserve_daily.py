@@ -46,8 +46,7 @@ def history(oid, live_channel=None):
         args='first:100,'+('after:'+json.dumps(cursor)+',' if cursor else '')
         filters=''
         if live_channel:
-            since=(now()-timedelta(days=1)).replace(hour=0,minute=0,second=0,microsecond=0).isoformat()
-            filters=',filter:{channelIds:['+json.dumps(live_channel)+'],status:[scheduled,sending,sent],startDate:'+json.dumps(since)+'}'
+            filters=',filter:{channelIds:['+json.dumps(live_channel)+']}'
         q='query {posts('+args+'input:{organizationId:'+json.dumps(oid)+filters+'}) {edges {node {id text dueAt channelId status assets {id mimeType source}}} pageInfo {hasNextPage endCursor}}}'
         r=gql(q)['posts']; posts.extend(e['node'] for e in r['edges'])
         if not r['pageInfo']['hasNextPage']: return posts
