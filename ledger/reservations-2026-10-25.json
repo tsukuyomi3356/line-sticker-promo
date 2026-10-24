@@ -12,7 +12,7 @@
       "pattern": "悩み解決型",
       "opener": "朝の連絡を見たけれど、返事はあとで落ち着いて。",
       "scheduled_at": "2026-10-25T06:20:00+09:00",
-      "state": "created",
+      "state": "verified",
       "time_reason": "朝の着信確認後、すぐ返せない旨を先に伝える場面。",
       "timing_fallback": false,
       "post_id": "6add1052bd33ce99c33dfc20",
