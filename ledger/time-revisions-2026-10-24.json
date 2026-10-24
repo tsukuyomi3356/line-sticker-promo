@@ -34,5 +34,14 @@
     "reason": "昼休みの休憩・友達への気軽な返信",
     "state": "verified",
     "old_scheduled_at": "2026-10-24T14:00:00+09:00"
+  },
+  {
+    "post_id": "6adc169c8b3d437ddc98befe",
+    "service": "threads",
+    "sticker_id": "37472071",
+    "scheduled_at": "2026-10-24T20:05:00+09:00",
+    "reason": "仕事後の小さな達成・近況報告",
+    "state": "attempting",
+    "old_scheduled_at": "2026-10-24T13:17:00+09:00"
   }
 ]
