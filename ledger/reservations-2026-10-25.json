@@ -361,6 +361,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-25:threads:37431938",
+      "service": "threads",
+      "sticker_id": "37431938",
+      "title": "会話をやさしく終える2｜またね・返信不要",
+      "text": "夜のLINEが楽しく続いても、そろそろ休みたい時間があります。話を急に切るのではなく、感謝と次の約束を添えて会話をやさしく結べます。\n\n💬「ありがとう、またね」\n📣「お返事はお気になさらず」\n🌿「また明日」\n\nまたね、返信不要、帰宅や休憩など、会話の終わりを穏やかに伝える24個です。家族や友達への夜のひと言にも。\n\n夜の会話は、どんな言葉で結びますか？\n\nhttps://line.me/S/sticker/37431938",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0c2a96d0334fcf6d4610510428f7c651c9e3f5f9/stamps/daily-20261025-37431938.jpg",
+      "image_sha256": "b81b03bd46b4512a02437f50c883067d2c2fd3d294597613156a205095caad3b",
+      "pattern": "悩み解決型",
+      "opener": "夜のLINEが楽しく続いても、そろそろ休みたい時間があります。",
+      "scheduled_at": "2026-10-25T22:20:00+09:00",
+      "state": "attempting",
+      "time_reason": "夜の会話を感謝と次の約束で穏やかに終える場面。",
+      "timing_fallback": false
     }
   ]
 }
