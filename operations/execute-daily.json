@@ -1,1 +1,1 @@
-{"date":"2026-10-24","write":false,"verify_only":false,"note":"Verify latest minimum-60-minutes usage-first timing and documented dedup-shortage fallback; existing reservations unchanged."}
+{"date":"2026-10-25","write":true,"verify_only":false,"note":"Execute validated same-day request; preserve existing reservations; unresolved high-view repost held."}
