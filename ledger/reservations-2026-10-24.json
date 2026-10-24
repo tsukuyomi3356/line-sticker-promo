@@ -113,12 +113,13 @@
       "image_sha256": "9024d1f3804982024b4f9d8d250cc86d68e8fd50e55109c9db2169d133f9fe7b",
       "pattern": "活動場面導入型",
       "opener": "次の稽古を休む連絡から、素焼き・釉薬・本焼きの確認まで。",
-      "scheduled_at": "2026-10-24T11:50:00+09:00",
+      "scheduled_at": "2026-10-24T12:34:00+09:00",
       "state": "verified",
       "post_id": "6adbbddc3d5b27036b4dd723",
       "asset_ids": [
         null
-      ]
+      ],
+      "time_reason": "昼休みに午後の教室や作品受取予定を確認"
     },
     {
       "key": "2026-10-24:x:37472071",
