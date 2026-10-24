@@ -335,9 +335,13 @@
       "pattern": "シンプル紹介型",
       "opener": "試験や挑戦の報告を待つ夕方、相手をそっと応援したいときに。",
       "scheduled_at": "2026-10-25T17:50:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "試験や挑戦の結果・近況を待つ夕方の応援場面。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6add11b68b3d437ddcd79bca",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
