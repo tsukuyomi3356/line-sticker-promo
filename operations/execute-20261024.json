@@ -1,5 +1,5 @@
 {
   "date": "2026-10-24",
-  "write": true,
-  "note": "Explicit retry on 2026-10-24 for only missing Threads3; X10 and Threads7 must remain unchanged. Bounded 429 read retries, no mutation retry."
+  "write": false,
+  "note": "Disarmed: workflow push did not start live reservation. Retrying requires explicit workflow_dispatch after reconciling current Buffer state; never run with stale dueAt."
 }
