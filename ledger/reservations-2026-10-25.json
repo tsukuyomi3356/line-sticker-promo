@@ -209,6 +209,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-25:threads:37444789",
+      "service": "threads",
+      "sticker_id": "37444789",
+      "title": "電話の前後に｜通話・折り返しの返信連絡",
+      "text": "急ぎの相談でも、いきなり電話をかけるのは少し気になるもの。相手の都合を聞いてから話したい朝や、オンライン通話の前後に使えます。\n\n💬「今、電話できる？」\n📣「何時なら話せる？」\n🌿「音、聞こえる？」\n\n電話できる時間の確認、折り返し、通話中の音声確認などをまとめた16個です。家族や友達、仕事相手への短い連絡にも。\n\n電話の前に、どのひと言をよく使いますか？\n\nhttps://line.me/S/sticker/37444789",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0c2a96d0334fcf6d4610510428f7c651c9e3f5f9/stamps/daily-20261025-37444789.jpg",
+      "image_sha256": "467f59bd9f8fdda407d2423b96c8d54b4800a4601e03ca316b21cef431473b4f",
+      "pattern": "使用場面型",
+      "opener": "急ぎの相談でも、いきなり電話をかけるのは少し気になるもの。",
+      "scheduled_at": "2026-10-25T07:50:00+09:00",
+      "state": "attempting",
+      "time_reason": "朝の予定確認や通話前に相手の都合を尋ねる場面。",
+      "timing_fallback": false
     }
   ]
 }
