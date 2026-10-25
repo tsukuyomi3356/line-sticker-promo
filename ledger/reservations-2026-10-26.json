@@ -88,9 +88,13 @@
       "pattern": "使用場面型",
       "opener": "コンペ幹事さんの出欠確認から結果発表まで。参加者への案内や会費確認に使える24個です。",
       "scheduled_at": "2026-10-26T14:06:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "午後のコンペ準備、参加者確認や結果共有に合う場面。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ade94cde4be8a4d86d2c6e3",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
