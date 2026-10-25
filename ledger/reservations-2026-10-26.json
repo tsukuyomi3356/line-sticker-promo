@@ -95,6 +95,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-26:x:37281057",
+      "service": "x",
+      "sticker_id": "37281057",
+      "title": "家庭菜園仲間｜水やり・収穫・園芸連絡",
+      "text": "水やりのお願いや収穫報告を、トマトのキャラで。家庭菜園の家族・仲間に送れる16個です。\nhttps://line.me/S/sticker/37281057",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37281057.jpg",
+      "image_sha256": "5a70d26b095d6b19adba8f6aa3a7430f47a7d912c414dfb4c1f20fc0ac95fd5d",
+      "pattern": "使用場面型",
+      "opener": "水やりのお願いや収穫報告を、トマトのキャラで。家庭菜園の家族・仲間に送れる16個です。",
+      "scheduled_at": "2026-10-26T15:22:00+09:00",
+      "state": "attempting",
+      "time_reason": "日中の畑の様子や夕方前の水やりを共有する時間。",
+      "timing_fallback": false
     }
   ]
 }
