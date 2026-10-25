@@ -209,6 +209,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-26:threads:37255459",
+      "service": "threads",
+      "sticker_id": "37255459",
+      "title": "在宅勤務の家族連絡｜会議・昼食・家事",
+      "text": "家で仕事をしていると、会議の始まりと家族の用事が重なることがあります。声をかけていい時間や昼食の予定を先に伝えられると、お互い少し動きやすくなります。\n\n💬「今から会議だよ！」\n🌿「お昼は家で食べるね」\n✨「宅配便お願い！」\n\nパソコンに向かうキャラが、会議・昼食・家事の予定を伝える24個です。在宅勤務中の家族への連絡に。\n\n在宅勤務中、家族に先に伝えたいことは何ですか？\n\nhttps://line.me/S/sticker/37255459",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37255459.jpg",
+      "image_sha256": "fda0af4a41a2e158b4fd4452d69acc79c7a2c83408cf0320093bb6e173bf7ca4",
+      "pattern": "共感・使用場面型",
+      "opener": "家で仕事をしていると、会議の始まりと家族の用事が重なることがあります。声をかけていい時間や昼食の予定を先に伝えられると、お互い少し動きやすくなります。",
+      "scheduled_at": "2026-10-26T11:03:00+09:00",
+      "state": "attempting",
+      "time_reason": "昼食前に会議や家族の用事を共有する時間。",
+      "timing_fallback": false
     }
   ]
 }
