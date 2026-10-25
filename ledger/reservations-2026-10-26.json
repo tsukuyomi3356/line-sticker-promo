@@ -285,6 +285,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-26:threads:37281057",
+      "service": "threads",
+      "sticker_id": "37281057",
+      "title": "家庭菜園仲間｜水やり・収穫・園芸連絡",
+      "text": "育ち具合を知らせたり、水やりを頼んだり。家庭菜園の小さな連絡を家族と共有しませんか？\n\n💬「水やりお願い」\n🌿「収穫したよ！」\n\nトマトのキャラが、苗・収穫・おすそ分けを伝える16個です。\n\n今、何を育てていますか？\n\nhttps://line.me/S/sticker/37281057",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37281057.jpg",
+      "image_sha256": "5a70d26b095d6b19adba8f6aa3a7430f47a7d912c414dfb4c1f20fc0ac95fd5d",
+      "pattern": "共感・使用場面型",
+      "opener": "育ち具合を知らせたり、水やりを頼んだり。家庭菜園の小さな連絡を家族と共有しませんか？",
+      "scheduled_at": "2026-10-26T15:22:00+09:00",
+      "state": "attempting",
+      "time_reason": "日中の畑の様子や夕方前の水やりを共有する時間。",
+      "timing_fallback": false
     }
   ]
 }
