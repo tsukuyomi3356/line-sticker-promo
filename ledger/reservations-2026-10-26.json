@@ -323,6 +323,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-26:threads:37167924",
+      "service": "threads",
+      "sticker_id": "37167924",
+      "title": "編み物・ニッター｜毛糸の進捗・相談連絡",
+      "text": "編みかけを見せたいけれど、途中でもいいかな。そんな進捗報告や、編み方の相談に。\n\n💬「ここまで編めた！」\n🌿「ここ教えて〜」\n\nピンクの毛糸キャラが、制作途中の相談から完成まで伝える24個です。\n\n今、何を編んでいますか？\n\nhttps://line.me/S/sticker/37167924",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37167924.jpg",
+      "image_sha256": "dd8d9b730add5a40ba972845eb8eeeb1c4924502826aad1cb033e12c5bbcd4d9",
+      "pattern": "共感・使用場面型",
+      "opener": "編みかけを見せたいけれど、途中でもいいかな。そんな進捗報告や、編み方の相談に。",
+      "scheduled_at": "2026-10-26T18:46:00+09:00",
+      "state": "attempting",
+      "time_reason": "夕方からの編み物時間に進捗や相談を送る場面。",
+      "timing_fallback": false
     }
   ]
 }
