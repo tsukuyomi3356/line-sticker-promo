@@ -221,7 +221,7 @@
       "pattern": "共感・使用場面型",
       "opener": "家で仕事をしていると、会議の始まりと家族の用事が重なることがあります。声をかけていい時間や昼食の予定を先に伝えられると、お互い少し動きやすくなります。",
       "scheduled_at": "2026-10-26T11:03:00+09:00",
-      "state": "created",
+      "state": "verified",
       "time_reason": "昼食前に会議や家族の用事を共有する時間。",
       "timing_fallback": false,
       "post_id": "6ade9565e4be8a4d86d2e580",
