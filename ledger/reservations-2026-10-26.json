@@ -373,9 +373,13 @@
       "pattern": "共感・使用場面型",
       "opener": "一日が終わるころ、頑張った相手にひと言。休んでほしい気持ちを、やさしく伝えたい夜に。",
       "scheduled_at": "2026-10-26T21:44:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "夜の仕事終わりや就寝前に休息をすすめる場面。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ade96340b5343d070fb5f90",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
