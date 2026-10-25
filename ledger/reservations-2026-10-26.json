@@ -335,9 +335,13 @@
       "pattern": "共感・使用場面型",
       "opener": "編みかけを見せたいけれど、途中でもいいかな。そんな進捗報告や、編み方の相談に。",
       "scheduled_at": "2026-10-26T18:46:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "夕方からの編み物時間に進捗や相談を送る場面。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ade96018b3d437ddc34e7e5",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
