@@ -164,7 +164,7 @@
       "pattern": "使用場面型",
       "opener": "勉強仲間に「一問進めた！」。過去問・復習の進捗から休憩や応援まで、気持ちを共有する24個です。",
       "scheduled_at": "2026-10-26T20:12:00+09:00",
-      "state": "created",
+      "state": "verified",
       "time_reason": "夜の資格勉強の開始と進捗共有に合う時間。",
       "timing_fallback": false,
       "post_id": "6ade951d8b3d437ddc34b53b",
