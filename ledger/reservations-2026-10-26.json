@@ -190,6 +190,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-26:threads:37300196",
+      "service": "threads",
+      "sticker_id": "37300196",
+      "title": "美容師・美容室の連絡｜予約・施術・店内",
+      "text": "予約の確認やヘルプのお願い。忙しい美容室では、声をかけたい相手が施術中ということもあります。短い連絡を共有できると、次に何をするかが伝わりやすくなります。\n\n💬「今日の予約確認します」\n🌿「カラーのヘルプお願い」\n✨「タオル補充お願いします」\n\nハサミのキャラが、予約・施術・補充・閉店作業を伝える24個です。スタッフ同士の店内連絡に使えます。\n\nお店で特によく使う連絡はどれですか？\n\nhttps://line.me/S/sticker/37300196",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37300196.jpg",
+      "image_sha256": "08178d11ebf951db9e088e8ec3a16251d8dbb1d0adf670afd98de9f73f86a126",
+      "pattern": "共感・使用場面型",
+      "opener": "予約の確認やヘルプのお願い。忙しい美容室では、声をかけたい相手が施術中ということもあります。短い連絡を共有できると、次に何をするかが伝わりやすくなります。",
+      "scheduled_at": "2026-10-26T09:52:00+09:00",
+      "state": "attempting",
+      "time_reason": "営業中の予約確認とスタッフ間の応援依頼。",
+      "timing_fallback": false
     }
   ]
 }
