@@ -31,9 +31,13 @@
       "pattern": "使用場面型",
       "opener": "会議が始まる前に、家族へひと言。在宅勤務中の会議・昼食・宅配便・家事の連絡を伝える24個です。",
       "scheduled_at": "2026-10-26T11:03:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "昼食前に会議や家族の用事を共有する時間。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ade94906887a2efc12fce97",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
