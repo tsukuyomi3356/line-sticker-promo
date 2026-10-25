@@ -316,7 +316,7 @@
       "pattern": "共感・使用場面型",
       "opener": "仕事や学校のあとにスタジオへ集まる日は、到着時刻や機材の準備を共有したくなります。演奏の前後に短く連絡できると、音合わせの相談も始めやすくなります。",
       "scheduled_at": "2026-10-26T17:24:00+09:00",
-      "state": "created",
+      "state": "verified",
       "time_reason": "仕事・学校後のスタジオ集合や機材準備を想定。",
       "timing_fallback": false,
       "post_id": "6ade95e70b5343d070fb502d",
