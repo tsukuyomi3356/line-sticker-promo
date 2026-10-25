@@ -228,6 +228,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-26:threads:37281072",
+      "service": "threads",
+      "sticker_id": "37281072",
+      "title": "ありがとう｜うさぎの感謝・お礼・返信",
+      "text": "手伝ってもらったお礼、あと回しにしていませんか？ひと言でも感謝を返したいときに。\n\n💬「手伝ってくれてありがとう」\n🌿「早い対応ありがとう」\n\nうさぎが感謝を届ける24個。家族や同僚へのお礼に使えます。\n\n今日、誰にありがとうを伝えたいですか？\n\nhttps://line.me/S/sticker/37281072",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37281072.jpg",
+      "image_sha256": "e120e889e705b65549f9367c8c050507bab46290fa9128e5f62973673854437d",
+      "pattern": "共感・使用場面型",
+      "opener": "手伝ってもらったお礼、あと回しにしていませんか？ひと言でも感謝を返したいときに。",
+      "scheduled_at": "2026-10-26T12:03:00+09:00",
+      "state": "attempting",
+      "time_reason": "午前中に助けてもらった相手へ昼休みに感謝を返す場面。",
+      "timing_fallback": false
     }
   ]
 }
