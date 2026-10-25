@@ -171,6 +171,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-26:x:37281056",
+      "service": "x",
+      "sticker_id": "37281056",
+      "title": "おつかれさま｜ねぎらい・休息・気づかい",
+      "text": "一日の終わりに、ねぎらいをひと言。やさしい湯のみが「ゆっくり休んでね」を届ける24個です。\nhttps://line.me/S/sticker/37281056",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37281056.jpg",
+      "image_sha256": "60238e78151e18214d816cced94395c8b022801b10195921de2b41fe72d90ad2",
+      "pattern": "使用場面型",
+      "opener": "一日の終わりに、ねぎらいをひと言。やさしい湯のみが「ゆっくり休んでね」を届ける24個です。",
+      "scheduled_at": "2026-10-26T21:44:00+09:00",
+      "state": "attempting",
+      "time_reason": "夜の仕事終わりや就寝前に休息をすすめる場面。",
+      "timing_fallback": false
     }
   ]
 }
