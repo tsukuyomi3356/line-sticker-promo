@@ -266,6 +266,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-26:threads:37344350",
+      "service": "threads",
+      "sticker_id": "37344350",
+      "title": "ゴルフコンペ｜幹事・受付・結果連絡・出欠",
+      "text": "ゴルフコンペの幹事をすると、出欠やスタート時間、当日の結果まで連絡が続きます。参加者にもひと目で伝わる言葉がそろっていると、確認のやり取りに使いやすくなります。\n\n💬「参加受付中です！」\n🌿「スタート時間確認！」\n✨「結果発表します！」\n\nゴルフ道具のイラストで、募集から表彰式・会費確認まで伝える24個。幹事と参加者の連絡に。\n\nコンペの準備で、連絡が一番増えるのはいつですか？\n\nhttps://line.me/S/sticker/37344350",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37344350.jpg",
+      "image_sha256": "471fa994194f8c5fae454229f9c4134864bb7d13d85d5594961daa4ff8367d07",
+      "pattern": "共感・使用場面型",
+      "opener": "ゴルフコンペの幹事をすると、出欠やスタート時間、当日の結果まで連絡が続きます。参加者にもひと目で伝わる言葉がそろっていると、確認のやり取りに使いやすくなります。",
+      "scheduled_at": "2026-10-26T14:06:00+09:00",
+      "state": "attempting",
+      "time_reason": "午後のコンペ準備、参加者確認や結果共有に合う場面。",
+      "timing_fallback": false
     }
   ]
 }
