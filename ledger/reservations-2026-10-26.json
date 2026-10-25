@@ -278,9 +278,13 @@
       "pattern": "共感・使用場面型",
       "opener": "ゴルフコンペの幹事をすると、出欠やスタート時間、当日の結果まで連絡が続きます。参加者にもひと目で伝わる言葉がそろっていると、確認のやり取りに使いやすくなります。",
       "scheduled_at": "2026-10-26T14:06:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "午後のコンペ準備、参加者確認や結果共有に合う場面。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ade95b30b5343d070fb435b",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
