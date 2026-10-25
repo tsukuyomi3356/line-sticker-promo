@@ -240,9 +240,13 @@
       "pattern": "共感・使用場面型",
       "opener": "手伝ってもらったお礼、あと回しにしていませんか？ひと言でも感謝を返したいときに。",
       "scheduled_at": "2026-10-26T12:03:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "午前中に助けてもらった相手へ昼休みに感謝を返す場面。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ade957f3d5b27036bfbecd8",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
