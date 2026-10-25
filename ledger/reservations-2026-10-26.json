@@ -126,9 +126,13 @@
       "pattern": "使用場面型",
       "opener": "スタジオ集合から音合わせ、録音共有まで。小さなバンドメンバーが練習前後の連絡を伝える24個です。",
       "scheduled_at": "2026-10-26T17:24:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "仕事・学校後のスタジオ集合や機材準備を想定。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ade94f6e4be8a4d86d2d18d",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
