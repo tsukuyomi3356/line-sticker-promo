@@ -76,6 +76,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-26:x:37344350",
+      "service": "x",
+      "sticker_id": "37344350",
+      "title": "ゴルフコンペ｜幹事・受付・結果連絡・出欠",
+      "text": "コンペ幹事さんの出欠確認から結果発表まで。参加者への案内や会費確認に使える24個です。\nhttps://line.me/S/sticker/37344350",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37344350.jpg",
+      "image_sha256": "471fa994194f8c5fae454229f9c4134864bb7d13d85d5594961daa4ff8367d07",
+      "pattern": "使用場面型",
+      "opener": "コンペ幹事さんの出欠確認から結果発表まで。参加者への案内や会費確認に使える24個です。",
+      "scheduled_at": "2026-10-26T14:06:00+09:00",
+      "state": "attempting",
+      "time_reason": "午後のコンペ準備、参加者確認や結果共有に合う場面。",
+      "timing_fallback": false
     }
   ]
 }
