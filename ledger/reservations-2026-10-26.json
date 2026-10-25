@@ -57,6 +57,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-26:x:37167906",
+      "service": "x",
+      "sticker_id": "37167906",
+      "title": "よかったね・おめでとう｜返信リアクション",
+      "text": "うれしい知らせにも、無事の報告にも。「よかったね！」の気持ちを明るい文字と星で伝える16個です。\nhttps://line.me/S/sticker/37167906",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37167906.jpg",
+      "image_sha256": "0120e47fcdcde209cd40bc072c2ffd7f0f4ba25638a8815071a4249eee3c4948",
+      "pattern": "使用場面型",
+      "opener": "うれしい知らせにも、無事の報告にも。「よかったね！」の気持ちを明るい文字と星で伝える16個です。",
+      "scheduled_at": "2026-10-26T12:35:00+09:00",
+      "state": "attempting",
+      "time_reason": "昼休みに届いた報告や近況へ喜びと安心を返す場面。",
+      "timing_fallback": false
     }
   ]
 }
