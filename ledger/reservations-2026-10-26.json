@@ -202,7 +202,7 @@
       "pattern": "共感・使用場面型",
       "opener": "予約の確認やヘルプのお願い。忙しい美容室では、声をかけたい相手が施術中ということもあります。短い連絡を共有できると、次に何をするかが伝わりやすくなります。",
       "scheduled_at": "2026-10-26T09:52:00+09:00",
-      "state": "created",
+      "state": "verified",
       "time_reason": "営業中の予約確認とスタッフ間の応援依頼。",
       "timing_fallback": false,
       "post_id": "6ade954ce4be8a4d86d2decc",
