@@ -152,6 +152,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-26:x:37239953",
+      "service": "x",
+      "sticker_id": "37239953",
+      "title": "資格試験・勉強仲間｜過去問・進捗・応援",
+      "text": "勉強仲間に「一問進めた！」。過去問・復習の進捗から休憩や応援まで、気持ちを共有する24個です。\nhttps://line.me/S/sticker/37239953",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37239953.jpg",
+      "image_sha256": "994b0e8f3de9b7342a879ef384f5569a635156d87cf31e3020db5beaa67d2581",
+      "pattern": "使用場面型",
+      "opener": "勉強仲間に「一問進めた！」。過去問・復習の進捗から休憩や応援まで、気持ちを共有する24個です。",
+      "scheduled_at": "2026-10-26T20:12:00+09:00",
+      "state": "attempting",
+      "time_reason": "夜の資格勉強の開始と進捗共有に合う時間。",
+      "timing_fallback": false
     }
   ]
 }
