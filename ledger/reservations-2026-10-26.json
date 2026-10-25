@@ -50,9 +50,13 @@
       "pattern": "使用場面型",
       "opener": "手伝ってもらったら、昼休みにひと言お礼を。うさぎが対応や気遣いへの感謝を伝える24個です。",
       "scheduled_at": "2026-10-26T12:03:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "午前中に助けてもらった相手へ昼休みに感謝を返す場面。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ade94a48b3d437ddc349256",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
