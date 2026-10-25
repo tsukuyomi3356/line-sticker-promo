@@ -247,6 +247,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-26:threads:37167906",
+      "service": "threads",
+      "sticker_id": "37167906",
+      "title": "よかったね・おめでとう｜返信リアクション",
+      "text": "うれしい報告には、一緒に喜ぶ返事を。短い返信でも「よかった」の気持ちを届けたいときに。\n\n💬「よかったね！」\n🌿「無事でよかった！」\n\n明るい文字と星で喜びや安心を伝える16個です。\n\n最近、一緒に喜んだ出来事はありますか？\n\nhttps://line.me/S/sticker/37167906",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37167906.jpg",
+      "image_sha256": "0120e47fcdcde209cd40bc072c2ffd7f0f4ba25638a8815071a4249eee3c4948",
+      "pattern": "共感・使用場面型",
+      "opener": "うれしい報告には、一緒に喜ぶ返事を。短い返信でも「よかった」の気持ちを届けたいときに。",
+      "scheduled_at": "2026-10-26T12:35:00+09:00",
+      "state": "attempting",
+      "time_reason": "昼休みに届いた報告や近況へ喜びと安心を返す場面。",
+      "timing_fallback": false
     }
   ]
 }
