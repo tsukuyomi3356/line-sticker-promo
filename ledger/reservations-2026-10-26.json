@@ -342,6 +342,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-26:threads:37239953",
+      "service": "threads",
+      "sticker_id": "37239953",
+      "title": "資格試験・勉強仲間｜過去問・進捗・応援",
+      "text": "仕事のあとに机へ向かっても、思うほど進まない夜があります。勉強仲間と小さな進捗や分からない所を伝え合えると、次の一問に取りかかるきっかけになるかもしれません。\n\n💬「今から勉強します」\n🌿「一問進めた！」\n✨「一緒にがんばろう」\n\n机に向かうキャラが、過去問・復習・休憩・応援を伝える24個です。資格試験や勉強仲間との連絡に。\n\n今夜の勉強、まず何から始めますか？\n\nhttps://line.me/S/sticker/37239953",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37239953.jpg",
+      "image_sha256": "994b0e8f3de9b7342a879ef384f5569a635156d87cf31e3020db5beaa67d2581",
+      "pattern": "共感・使用場面型",
+      "opener": "仕事のあとに机へ向かっても、思うほど進まない夜があります。勉強仲間と小さな進捗や分からない所を伝え合えると、次の一問に取りかかるきっかけになるかもしれません。",
+      "scheduled_at": "2026-10-26T20:12:00+09:00",
+      "state": "attempting",
+      "time_reason": "夜の資格勉強の開始と進捗共有に合う時間。",
+      "timing_fallback": false
     }
   ]
 }
