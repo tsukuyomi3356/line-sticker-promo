@@ -1,1 +1,1 @@
-{"date":"2026-10-26","write":true,"verify_only":false,"note":"User requested production recovery. Verified ten unpromoted official sets; compare live queue and journal before any write. No dummy or test posts."}
+{"date":"2026-10-26","write":true,"verify_only":false,"note":"Production recovery attempt 2; previous execution stopped before Buffer mutations at image checksum validation. Two complete JPEGs replaced truncated transfers. Reconcile live queue and ledger before new writes."}
