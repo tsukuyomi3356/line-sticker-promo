@@ -21,4 +21,4 @@ jobs:
       - name: Verify actual Buffer channels and scheduled queue without creating posts
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-        run: python3 scripts/buffer_daily_preflight.py
+        run: INCLUDE_FULL_HISTORY=true python3 scripts/buffer_daily_preflight.py
