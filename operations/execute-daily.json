@@ -1,1 +1,1 @@
-{"date":"2026-10-25","write":false,"verify_only":false,"note":"Chat-mode trigger connectivity test 2026-10-25; disarmed; no Buffer writes."}
+{"date":"2026-10-26","write":true,"verify_only":false,"note":"User requested production recovery. Verified ten unpromoted official sets; compare live queue and journal before any write. No dummy or test posts."}
