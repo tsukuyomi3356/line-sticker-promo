@@ -297,9 +297,13 @@
       "pattern": "共感・使用場面型",
       "opener": "育ち具合を知らせたり、水やりを頼んだり。家庭菜園の小さな連絡を家族と共有しませんか？",
       "scheduled_at": "2026-10-26T15:22:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "日中の畑の様子や夕方前の水やりを共有する時間。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ade95ce0b5343d070fb45dc",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
