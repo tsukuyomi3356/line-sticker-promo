@@ -354,9 +354,13 @@
       "pattern": "共感・使用場面型",
       "opener": "仕事のあとに机へ向かっても、思うほど進まない夜があります。勉強仲間と小さな進捗や分からない所を伝え合えると、次の一問に取りかかるきっかけになるかもしれません。",
       "scheduled_at": "2026-10-26T20:12:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "夜の資格勉強の開始と進捗共有に合う時間。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ade961b8b3d437ddc34ec12",
+      "asset_ids": [
+        null
+      ]
     }
   ]
 }
