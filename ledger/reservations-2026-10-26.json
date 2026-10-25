@@ -38,6 +38,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-26:x:37281072",
+      "service": "x",
+      "sticker_id": "37281072",
+      "title": "ありがとう｜うさぎの感謝・お礼・返信",
+      "text": "手伝ってもらったら、昼休みにひと言お礼を。うさぎが対応や気遣いへの感謝を伝える24個です。\nhttps://line.me/S/sticker/37281072",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37281072.jpg",
+      "image_sha256": "e120e889e705b65549f9367c8c050507bab46290fa9128e5f62973673854437d",
+      "pattern": "使用場面型",
+      "opener": "手伝ってもらったら、昼休みにひと言お礼を。うさぎが対応や気遣いへの感謝を伝える24個です。",
+      "scheduled_at": "2026-10-26T12:03:00+09:00",
+      "state": "attempting",
+      "time_reason": "午前中に助けてもらった相手へ昼休みに感謝を返す場面。",
+      "timing_fallback": false
     }
   ]
 }
