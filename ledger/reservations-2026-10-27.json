@@ -228,6 +228,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-27:threads:37545584",
+      "service": "threads",
+      "sticker_id": "37545584",
+      "title": "〇〇のように17｜海の生き物の面白い例え",
+      "text": "返事を考えているうちに、気分までふわふわ。今日はうまく言葉が出ない、という日もありますよね。海の生き物にたとえた返事なら、今の気分を少し軽く伝えられそうです。\n\n💬「クラゲのようにふわふわしてる」\n🌿「貝のようにだんまり中」\n\nクラゲや貝など、海の生き物が日常の気分を表す16個。「〇〇のように」シリーズの第17弾です。\n\n今の気分を海の生き物にたとえるなら？\n\nhttps://line.me/S/sticker/37545584",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37545584.jpg",
+      "image_sha256": "6ec8fa79e60dfbd680bfd2c8a534a165c986422d9ef09550a4242aa9d0f88af0",
+      "pattern": "共感・使用場面型",
+      "opener": "返事を考えているうちに、気分までふわふわ。今日はうまく言葉が出ない、という日もありますよね。海の生き物にたとえた返事なら、今の気分を少し軽く伝えられそうです。",
+      "scheduled_at": "2026-10-27T12:05:00+09:00",
+      "state": "attempting",
+      "time_reason": "用途と生活時間帯に合わせた当日復旧配置。昼2枠のみ既存の間隔例外を適用。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
