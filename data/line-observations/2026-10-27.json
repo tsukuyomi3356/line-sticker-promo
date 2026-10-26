@@ -24,8 +24,14 @@
     {
       "service": "x",
       "account": "netasama5",
-      "status": "not_collected",
-      "reason": "本人アカウントでの閲覧数取得は未確認"
+      "status": "available",
+      "method": "authenticated_browser",
+      "identity_verified": true,
+      "source_url": "https://x.com/netasama5",
+      "followers": 868,
+      "following": 2226,
+      "followers_change": null,
+      "limitations": "詳細アナリティクスは未確認。投稿一覧の表示数と反応を取得。"
     }
   ],
   "line_items": [
@@ -162,7 +168,68 @@
       "attribution_to_sns": null
     }
   ],
-  "posts": [],
+  "posts": [
+    {
+      "service": "x",
+      "account": "netasama5",
+      "post_url": "https://x.com/netasama5/status/2114699577420882059",
+      "source_url": "https://x.com/netasama5",
+      "published_at": "2026-10-26T12:44:03Z",
+      "observed_at": "2026-10-27T02:00:00+09:00",
+      "observation_time_precision": "minute_collection_window",
+      "sticker_id": "37281056",
+      "title": "おつかれ湯のみ",
+      "views": 3,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "bookmarks": null,
+      "genre": "ねぎらい",
+      "copy_pattern": "短い使用場面紹介",
+      "time_bucket": "night",
+      "attribution_to_sales": null
+    },
+    {
+      "service": "x",
+      "account": "netasama5",
+      "post_url": "https://x.com/netasama5/status/2114676418604920960",
+      "source_url": "https://x.com/netasama5",
+      "published_at": "2026-10-26T11:12:01Z",
+      "observed_at": "2026-10-27T02:00:00+09:00",
+      "observation_time_precision": "minute_collection_window",
+      "sticker_id": "37239953",
+      "title": "資格試験",
+      "views": 2,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "bookmarks": null,
+      "genre": "勉強仲間",
+      "copy_pattern": "短い使用場面紹介",
+      "time_bucket": "night",
+      "attribution_to_sales": null
+    },
+    {
+      "service": "x",
+      "account": "netasama5",
+      "post_url": "https://x.com/netasama5/status/2114654781348196677",
+      "source_url": "https://x.com/netasama5",
+      "published_at": "2026-10-26T09:46:02Z",
+      "observed_at": "2026-10-27T02:00:00+09:00",
+      "observation_time_precision": "minute_collection_window",
+      "sticker_id": "37167924",
+      "title": "編み物",
+      "views": 17,
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "bookmarks": null,
+      "genre": "趣味仲間",
+      "copy_pattern": "短い使用場面紹介",
+      "time_bucket": "commute",
+      "attribution_to_sales": null
+    }
+  ],
   "external_posts": [],
   "limitations": [
     "商品別は画面に表示された上位20行のうち分配額のある11件を収録。未表示作品をゼロと扱わない。",
