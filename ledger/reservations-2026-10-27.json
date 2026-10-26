@@ -190,6 +190,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-27:threads:37554995",
+      "service": "threads",
+      "sticker_id": "37554995",
+      "title": "農家の収穫・選果・出荷｜作業連絡",
+      "text": "収穫の開始から出荷完了まで、作業の区切りを仲間に知らせたい。畑では長い文章を打ちにくいこともありますよね。選果や箱詰めの状況も、ひと目で伝えられると助かります。\n\n💬「これから収穫始めます！」\n🌿「本日の出荷完了です！」\n\n緑の収穫コンテナくんが、収穫・選果・箱詰め・出荷の連絡を伝える24個です。農家の家族や作業仲間との共有に。\n\n収穫作業で、いちばんよく送る連絡は何ですか？\n\nhttps://line.me/S/sticker/37554995",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37554995.jpg",
+      "image_sha256": "f588055b6a2048945fd51e09d59097dd4b3fdf9900579c233038f5f9db7bf13b",
+      "pattern": "共感・使用場面型",
+      "opener": "収穫の開始から出荷完了まで、作業の区切りを仲間に知らせたい。畑では長い文章を打ちにくいこともありますよね。選果や箱詰めの状況も、ひと目で伝えられると助かります。",
+      "scheduled_at": "2026-10-27T09:47:00+09:00",
+      "state": "attempting",
+      "time_reason": "用途と生活時間帯に合わせた当日復旧配置。昼2枠のみ既存の間隔例外を適用。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
