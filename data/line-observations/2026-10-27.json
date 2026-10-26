@@ -18,8 +18,16 @@
     {
       "service": "threads",
       "account": "tsukuyomi3356",
-      "status": "not_collected",
-      "reason": "LINE宣伝用アカウントの本人実績はまだ未確認。楽天用アカウントの実績を流用しない。"
+      "status": "partial",
+      "identity_verified": true,
+      "method": "authenticated_browser",
+      "source_url": "https://www.threads.com/@tsukuyomi3356",
+      "followers": 44,
+      "followers_change": null,
+      "recent_views_raw": "1.4万回",
+      "recent_views": null,
+      "recent_views_period": null,
+      "reason": "本人ログインとプロフィールを確認。インサイト読み込みが進まず取得打切り。個別閲覧数/反応数は未取得。"
     },
     {
       "service": "x",
