@@ -87,10 +87,24 @@ def remote_journal():
         if e.code!=404: raise
         return {'date':DAY,'posts':[]},None
 def persist(j):
-    old,sha=remote_journal()
-    data={'message':'Persist Buffer reservation transaction state','branch':BRANCH,'content':base64.b64encode(json.dumps(j,ensure_ascii=False,indent=2).encode()).decode()}
-    if sha:data['sha']=sha
-    http('https://api.github.com/repos/'+REPO+'/contents/'+JOURNAL,data,os.environ['GITHUB_TOKEN'],'PUT')
+    # Retry only the durable journal write, never the Buffer mutation.
+    for attempt in range(4):
+        old,sha=remote_journal()
+        if old==j:
+            return
+        current={e['key']:e for e in j['posts']}
+        check(all(e['key'] in current for e in old.get('posts',[])),
+              'Journal changed concurrently; refusing to remove reservations')
+        data={'message':'Persist Buffer reservation transaction state','branch':BRANCH,'content':base64.b64encode(json.dumps(j,ensure_ascii=False,indent=2).encode()).decode()}
+        if sha:data['sha']=sha
+        try:
+            http('https://api.github.com/repos/'+REPO+'/contents/'+JOURNAL,data,os.environ['GITHUB_TOKEN'],'PUT')
+            return
+        except HTTPError as exc:
+            if exc.code not in (409,429,500,502,503,504) or attempt==3:
+                raise
+            time.sleep(2**attempt)
+
 def verify(p,entry,cid):
     return p['channelId']==cid and p['text']==entry['text'] and stamp(p['dueAt'])==stamp(entry['scheduled_at']) and p['status']=='scheduled' and len(p.get('assets',[]))==1 and str(p['assets'][0].get('mimeType','')).startswith('image/') and ('image_url' not in entry or p['assets'][0].get('source')==entry['image_url'])
 def lunch_pair(a,c):
@@ -154,9 +168,12 @@ def main():
         if not previous or not j['posts']: j['analysis_context']=context
     # Unknown outcomes remain held across reruns, even if a read returns no match.
     for e in j['posts']:
-        matches=[p for p in posts if p['id']==e.get('post_id') and p['channelId']==mapped[e['service']][1] and p['text']==e['text'] and (verify(p,e,mapped[e['service']][1]) or (p['status']=='sent' and e['state']=='verified' and len(p.get('assets',[]))==1 and str(p['assets'][0].get('mimeType','')).startswith('image/')))]
+        matches=[p for p in posts if (p['id']==e.get('post_id') or
+                 (not e.get('post_id') and e['state'] in ('attempting','unknown') and verify(p,e,mapped[e['service']][1])))
+                 and p['channelId']==mapped[e['service']][1] and p['text']==e['text'] and (verify(p,e,mapped[e['service']][1]) or (p['status']=='sent' and e['state']=='verified' and len(p.get('assets',[]))==1 and str(p['assets'][0].get('mimeType','')).startswith('image/')))]
         if len(matches)==1:
             e.update(state='verified',post_id=matches[0]['id'])
+            persist(j)
         elif e['state'] in ('attempting','unknown','created','verified'):
             raise RuntimeError('Unresolved prior mutation; no retry: '+e['key'])
     write=os.environ.get('POSTS_WRITE_ENABLED')=='true'
