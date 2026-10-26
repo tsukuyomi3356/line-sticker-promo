@@ -18,16 +18,27 @@
     {
       "service": "threads",
       "account": "tsukuyomi3356",
-      "status": "partial",
-      "identity_verified": true,
+      "status": "available",
       "method": "authenticated_browser",
-      "source_url": "https://www.threads.com/@tsukuyomi3356",
+      "identity_verified": true,
+      "source_url": "https://www.threads.com/insights/",
+      "observed_at": "2026-10-26T17:18:15Z",
       "followers": 44,
-      "followers_change": null,
-      "recent_views_raw": "1.4万回",
-      "recent_views": null,
-      "recent_views_period": null,
-      "reason": "本人ログインとプロフィールを確認。インサイト読み込みが進まず取得打切り。個別閲覧数/反応数は未取得。"
+      "overview": {
+        "scope": "account_all_posts_not_sticker_only",
+        "period_label": "過去30日間",
+        "chart_start": "2026-09-26",
+        "chart_end": "2026-10-25",
+        "views": 14718,
+        "viewers": 10252,
+        "net_followers": 9,
+        "interactions": 233
+      },
+      "limitations": [
+        "一覧10件の閲覧数と代表1件の詳細のみ取得。全投稿の反応内訳は未取得。",
+        "30日概要はアカウント全体。スタンプ宣伝だけの実績とは扱わない。",
+        "投稿後の経過時間と商品ジャンルの差があるので、閲覧数だけで優劣を断定しない。"
+      ]
     },
     {
       "service": "x",
@@ -236,6 +247,40 @@
       "copy_pattern": "短い使用場面紹介",
       "time_bucket": "commute",
       "attribution_to_sales": null
+    },
+    {
+      "account": "tsukuyomi3356",
+      "post_url": "https://www.threads.com/@tsukuyomi3356/post/De9T5dxFDCI",
+      "title": "おつかれ湯のみ",
+      "views": 27,
+      "observed_at": "2026-10-26T17:18:15Z",
+      "source_url": "https://www.threads.com/insights/",
+      "published_at": "2026-10-26T12:44:07Z",
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "service": "threads",
+      "genre": "ねぎらい",
+      "copy_pattern": "中文共感と使用例",
+      "time_bucket": "night",
+      "sticker_id": null
+    },
+    {
+      "account": "tsukuyomi3356",
+      "post_url": "https://www.threads.com/@tsukuyomi3356/post/De9JXa0IHGP",
+      "title": "資格試験",
+      "views": 80,
+      "observed_at": "2026-10-26T17:18:15Z",
+      "source_url": "https://www.threads.com/insights/",
+      "published_at": "2026-10-26T11:12:07Z",
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "service": "threads",
+      "genre": "勉強仲間",
+      "copy_pattern": "長文共感と使用例",
+      "time_bucket": "night",
+      "sticker_id": "37239953"
     }
   ],
   "external_posts": [],
@@ -244,5 +289,143 @@
     "日別推移はグラフから正確な値を取得できていない。",
     "Creators内部IDとLINE STORE商品IDは別。照合未完了。",
     "未確定の分配額を注文数や確定報酬に換算しない。"
-  ]
+  ],
+  "threads_post_views": [
+    {
+      "account": "tsukuyomi3356",
+      "post_url": "https://www.threads.com/@tsukuyomi3356/post/De9T5dxFDCI",
+      "title": "おつかれ湯のみ",
+      "views": 27,
+      "observed_at": "2026-10-26T17:18:15Z",
+      "source_url": "https://www.threads.com/insights/",
+      "published_at": "2026-10-26T12:44:07Z",
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "account": "tsukuyomi3356",
+      "post_url": "https://www.threads.com/@tsukuyomi3356/post/De9JXa0IHGP",
+      "title": "資格試験",
+      "views": 80,
+      "observed_at": "2026-10-26T17:18:15Z",
+      "source_url": "https://www.threads.com/insights/",
+      "published_at": "2026-10-26T11:12:07Z",
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "account": "tsukuyomi3356",
+      "post_url": "https://www.threads.com/@tsukuyomi3356/post/De8_hkyFeTy",
+      "title": "編み物",
+      "views": 16,
+      "observed_at": "2026-10-26T17:18:15Z",
+      "source_url": "https://www.threads.com/insights/",
+      "published_at": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "account": "tsukuyomi3356",
+      "post_url": "https://www.threads.com/@tsukuyomi3356/post/De82I08FfgG",
+      "title": "バンド",
+      "views": 3,
+      "observed_at": "2026-10-26T17:18:15Z",
+      "source_url": "https://www.threads.com/insights/",
+      "published_at": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "account": "tsukuyomi3356",
+      "post_url": "https://www.threads.com/@tsukuyomi3356/post/De8oLU7lhPu",
+      "title": "家庭菜園",
+      "views": 54,
+      "observed_at": "2026-10-26T17:18:15Z",
+      "source_url": "https://www.threads.com/insights/",
+      "published_at": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "account": "tsukuyomi3356",
+      "post_url": "https://www.threads.com/@tsukuyomi3356/post/De8fesqDqml",
+      "title": "ゴルフコンペ",
+      "views": 14,
+      "observed_at": "2026-10-26T17:18:15Z",
+      "source_url": "https://www.threads.com/insights/",
+      "published_at": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "account": "tsukuyomi3356",
+      "post_url": "https://www.threads.com/@tsukuyomi3356/post/De8VERmFrFx",
+      "title": "よかったね",
+      "views": 3,
+      "observed_at": "2026-10-26T17:18:15Z",
+      "source_url": "https://www.threads.com/insights/",
+      "published_at": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "account": "tsukuyomi3356",
+      "post_url": "https://www.threads.com/@tsukuyomi3356/post/De8RaTCjo5K",
+      "title": "ありがとううさぎ",
+      "views": 30,
+      "observed_at": "2026-10-26T17:18:15Z",
+      "source_url": "https://www.threads.com/insights/",
+      "published_at": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "account": "tsukuyomi3356",
+      "post_url": "https://www.threads.com/@tsukuyomi3356/post/De8KilaDRXi",
+      "title": "在宅勤務家族",
+      "views": 42,
+      "observed_at": "2026-10-26T17:18:15Z",
+      "source_url": "https://www.threads.com/insights/",
+      "published_at": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "account": "tsukuyomi3356",
+      "post_url": "https://www.threads.com/@tsukuyomi3356/post/De8CahJIF6W",
+      "title": "美容室スタッフ",
+      "views": 13,
+      "observed_at": "2026-10-26T17:18:15Z",
+      "source_url": "https://www.threads.com/insights/",
+      "published_at": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    }
+  ],
+  "threads_post_details": {
+    "post_url": "https://www.threads.com/@tsukuyomi3356/post/De9JXa0IHGP",
+    "source_url": "https://www.threads.com/insights/post/De9JXa0IHGP?without_navigation=false",
+    "observed_at": "2026-10-26T17:18:15Z",
+    "views": 80,
+    "viewers": 79,
+    "profile_visits": 0,
+    "follows": 0,
+    "likes_rate_raw": "0%",
+    "reply_rate_raw": "0%",
+    "share_rate_raw": "0%",
+    "quote_rate_raw": "0%",
+    "repost_rate_raw": "0%",
+    "home_source_raw": "100%",
+    "note": "丸められた率から件数へ換算しない。"
+  }
 }
