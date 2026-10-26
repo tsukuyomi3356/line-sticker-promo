@@ -140,6 +140,18 @@ def main():
             blob=r.read(4000001);check(r.status==200 and 'image/jpeg' in r.headers.get('Content-Type','') and 5000<len(blob)<4000000 and blob[:2]==b'\xff\xd8','Invalid public image')
         check(hashlib.sha256(blob).hexdigest()==p['image_sha256'],'Image checksum mismatch')
     j,_=remote_journal()
+    # Persist the exact evidence/decision alongside the real reservation journal.
+    analysis_path=Path('data/line-optimization')/(DAY+'.json')
+    if analysis_path.exists():
+        analysis=json.loads(analysis_path.read_text())
+        check(analysis.get('date')==DAY,'Analysis date mismatch')
+        previous=j.get('analysis_context')
+        context={'reference':str(analysis_path),'decision':analysis['decision'],
+                 'sources':analysis['sources'],'missing_sources':analysis['missing_sources'],
+                 'experiments':analysis['experiments'],
+                 'applied_changes':req.get('analysis_applied_changes',[])}
+        # Preserve the context originally used when any reservation already exists.
+        if not previous or not j['posts']: j['analysis_context']=context
     # Unknown outcomes remain held across reruns, even if a read returns no match.
     for e in j['posts']:
         matches=[p for p in posts if p['id']==e.get('post_id') and p['channelId']==mapped[e['service']][1] and p['text']==e['text'] and (verify(p,e,mapped[e['service']][1]) or (p['status']=='sent' and e['state']=='verified' and len(p.get('assets',[]))==1 and str(p['assets'][0].get('mimeType','')).startswith('image/')))]
