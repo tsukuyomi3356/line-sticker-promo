@@ -133,6 +133,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-27:x:37554938",
+      "service": "x",
+      "sticker_id": "37554938",
+      "title": "今夜のごはん相談｜家族・夫婦の夕食連絡",
+      "text": "「今夜なに食べたい？」だけでなく、片付けを少なくしたい日も相談したい。ごはんのキャラが家族や夫婦の夕食連絡を伝えます。献立を決めるところから準備や食後のやり取りまで。帰宅前のひとことに、今日の気力も添えて。\nhttps://line.me/S/sticker/37554938",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37554938.jpg",
+      "image_sha256": "b50dba862c102b089f9eafab91cdbc87f3d88ee78b3117b73c1c56167086c57c",
+      "pattern": "使用場面型",
+      "opener": "「今夜なに食べたい？」だけでなく、片付けを少なくしたい日も相談したい。",
+      "scheduled_at": "2026-10-27T18:13:00+09:00",
+      "state": "attempting",
+      "time_reason": "用途と生活時間帯に合わせた当日復旧配置。昼2枠のみ既存の間隔例外を適用。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
