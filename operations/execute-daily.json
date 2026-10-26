@@ -1,1 +1,1 @@
-{"date":"2026-10-26","write":true,"verify_only":false,"note":"Production recovery attempt 2; previous execution stopped before Buffer mutations at image checksum validation. Two complete JPEGs replaced truncated transfers. Reconcile live queue and ledger before new writes."}
+{"date":"2026-10-27","write":true,"verify_only":false,"note":"Authorized recovery: prepare missing daily request, immutable full collages checked by SHA256, new copy, live dedup/readback required. Reuse completed analysis."}
