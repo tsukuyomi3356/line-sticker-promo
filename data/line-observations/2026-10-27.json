@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-27",
+  "observed_at": "2026-10-27T01:33:00+09:00",
+  "sources": [
+    {
+      "service": "line_creators_market",
+      "status": "available",
+      "method": "authenticated_browser",
+      "period": "2026-10",
+      "area": "all",
+      "metric": "provisional_distribution_revenue",
+      "reported_as_of": "2026-10-26T00:00:00+09:00",
+      "total_jpy": 728,
+      "excludes_subscription": true,
+      "source": "LINE Creators Market > 売上・統計情報 > ダッシュボード"
+    },
+    {
+      "service": "threads",
+      "account": "tsukuyomi3356",
+      "status": "not_collected",
+      "reason": "LINE宣伝用アカウントの本人実績はまだ未確認。楽天用アカウントの実績を流用しない。"
+    },
+    {
+      "service": "x",
+      "account": "netasama5",
+      "status": "not_collected",
+      "reason": "本人アカウントでの閲覧数取得は未確認"
+    }
+  ],
+  "line_items": [
+    {
+      "creators_item_id": "48071336",
+      "store_sticker_id": null,
+      "title": "会話をやさしく終える｜またね・返信不要",
+      "period": "2026-10",
+      "distribution_revenue_jpy": 208,
+      "provisional": true,
+      "sales_count": null,
+      "displayed_sales_count": 0,
+      "sales_count_note": "少数の場合表示されない旨の注意あり。0表示を実売0件とは扱わない。",
+      "attribution_to_sns": null
+    },
+    {
+      "creators_item_id": "48455074",
+      "store_sticker_id": null,
+      "title": "電話の前後に｜通話・折り返しの返信連絡",
+      "period": "2026-10",
+      "distribution_revenue_jpy": 52,
+      "provisional": true,
+      "sales_count": null,
+      "displayed_sales_count": 0,
+      "sales_count_note": "少数の場合表示されない旨の注意あり。0表示を実売0件とは扱わない。",
+      "attribution_to_sns": null
+    },
+    {
+      "creators_item_id": "48429754",
+      "store_sticker_id": null,
+      "title": "吹奏楽部・楽団｜合奏・パート練・連絡用",
+      "period": "2026-10",
+      "distribution_revenue_jpy": 52,
+      "provisional": true,
+      "sales_count": null,
+      "displayed_sales_count": 0,
+      "sales_count_note": "少数の場合表示されない旨の注意あり。0表示を実売0件とは扱わない。",
+      "attribution_to_sns": null
+    },
+    {
+      "creators_item_id": "48130038",
+      "store_sticker_id": null,
+      "title": "よかったね・おめでとう｜返信リアクション",
+      "period": "2026-10",
+      "distribution_revenue_jpy": 52,
+      "provisional": true,
+      "sales_count": null,
+      "displayed_sales_count": 0,
+      "sales_count_note": "少数の場合表示されない旨の注意あり。0表示を実売0件とは扱わない。",
+      "attribution_to_sns": null
+    },
+    {
+      "creators_item_id": "48107841",
+      "store_sticker_id": null,
+      "title": "待ち合わせ・遅刻・到着｜急ぎ移動連絡",
+      "period": "2026-10",
+      "distribution_revenue_jpy": 52,
+      "provisional": true,
+      "sales_count": null,
+      "displayed_sales_count": 0,
+      "sales_count_note": "少数の場合表示されない旨の注意あり。0表示を実売0件とは扱わない。",
+      "attribution_to_sns": null
+    },
+    {
+      "creators_item_id": "48071289",
+      "store_sticker_id": null,
+      "title": "ぶち上げ｜応援・お祝いリアクション",
+      "period": "2026-10",
+      "distribution_revenue_jpy": 52,
+      "provisional": true,
+      "sales_count": null,
+      "displayed_sales_count": 0,
+      "sales_count_note": "少数の場合表示されない旨の注意あり。0表示を実売0件とは扱わない。",
+      "attribution_to_sns": null
+    },
+    {
+      "creators_item_id": "48036564",
+      "store_sticker_id": null,
+      "title": "筋トレ仲間・ジム連絡｜毎日使える会話",
+      "period": "2026-10",
+      "distribution_revenue_jpy": 52,
+      "provisional": true,
+      "sales_count": null,
+      "displayed_sales_count": 0,
+      "sales_count_note": "少数の場合表示されない旨の注意あり。0表示を実売0件とは扱わない。",
+      "attribution_to_sns": null
+    },
+    {
+      "creators_item_id": "48008949",
+      "store_sticker_id": null,
+      "title": "津軽弁・青森方言｜りんごの日常スタンプ",
+      "period": "2026-10",
+      "distribution_revenue_jpy": 52,
+      "provisional": true,
+      "sales_count": null,
+      "displayed_sales_count": 0,
+      "sales_count_note": "少数の場合表示されない旨の注意あり。0表示を実売0件とは扱わない。",
+      "attribution_to_sns": null
+    },
+    {
+      "creators_item_id": "47955532",
+      "store_sticker_id": null,
+      "title": "犬の散歩当番｜家族連絡・ペットのお世話",
+      "period": "2026-10",
+      "distribution_revenue_jpy": 52,
+      "provisional": true,
+      "sales_count": null,
+      "displayed_sales_count": 0,
+      "sales_count_note": "少数の場合表示されない旨の注意あり。0表示を実売0件とは扱わない。",
+      "attribution_to_sns": null
+    },
+    {
+      "creators_item_id": "47939240",
+      "store_sticker_id": null,
+      "title": "サウナ仲間｜水風呂・外気浴",
+      "period": "2026-10",
+      "distribution_revenue_jpy": 52,
+      "provisional": true,
+      "sales_count": null,
+      "displayed_sales_count": 0,
+      "sales_count_note": "少数の場合表示されない旨の注意あり。0表示を実売0件とは扱わない。",
+      "attribution_to_sns": null
+    },
+    {
+      "creators_item_id": "47938924",
+      "store_sticker_id": null,
+      "title": "御朱印巡りのシカ｜神社・お寺めぐり",
+      "period": "2026-10",
+      "distribution_revenue_jpy": 52,
+      "provisional": true,
+      "sales_count": null,
+      "displayed_sales_count": 0,
+      "sales_count_note": "少数の場合表示されない旨の注意あり。0表示を実売0件とは扱わない。",
+      "attribution_to_sns": null
+    }
+  ],
+  "posts": [],
+  "external_posts": [],
+  "limitations": [
+    "商品別は画面に表示された上位20行のうち分配額のある11件を収録。未表示作品をゼロと扱わない。",
+    "日別推移はグラフから正確な値を取得できていない。",
+    "Creators内部IDとLINE STORE商品IDは別。照合未完了。",
+    "未確定の分配額を注文数や確定報酬に換算しない。"
+  ]
+}
