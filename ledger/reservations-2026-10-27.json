@@ -107,7 +107,7 @@
       "pattern": "使用場面型",
       "opener": "いきなり長文を送る前に「ちょっと相談いい？」。",
       "scheduled_at": "2026-10-27T15:23:00+09:00",
-      "state": "created",
+      "state": "verified",
       "time_reason": "用途と生活時間帯に合わせた当日復旧配置。昼2枠のみ既存の間隔例外を適用。",
       "timing_fallback": false,
       "post_id": "6adfe2b89a87effac42cd035",
