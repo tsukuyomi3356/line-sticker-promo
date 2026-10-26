@@ -285,6 +285,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-27:threads:37545580",
+      "service": "threads",
+      "sticker_id": "37545580",
+      "title": "こっそり相談｜内緒の話・聞いてほしい",
+      "text": "大勢のトークでは話しにくいこと。まずは一人に、そっと聞いてほしい日も。\n\n💬「ちょっと相談いい？」\n🌿「内緒で聞いて」\n\n小人が相談の切り出しやお礼を伝える16個。身近な人との内緒話や、少し迷っているときに。\n\n相談を始めるとき、最初に何と送りますか？\n\nhttps://line.me/S/sticker/37545580",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37545580.jpg",
+      "image_sha256": "5e5269c2d46adc6085a246ff01df5a0767a99470bdfe3a1689a81994a6b48258",
+      "pattern": "共感・使用場面型",
+      "opener": "大勢のトークでは話しにくいこと。まずは一人に、そっと聞いてほしい日も。",
+      "scheduled_at": "2026-10-27T15:23:00+09:00",
+      "state": "attempting",
+      "time_reason": "用途と生活時間帯に合わせた当日復旧配置。昼2枠のみ既存の間隔例外を適用。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
