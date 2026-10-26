@@ -19,6 +19,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-27:x:37554947",
+      "service": "x",
+      "sticker_id": "37554947",
+      "title": "じわじわ笑う返事｜面白い日常リアクション",
+      "text": "大笑いするほどじゃないのに、何度も思い出す。そんな友達の一言に「じわじわ来た…笑」。表情で笑いを返せる日常リアクションです。写真や動画を見たあと、文字だけだと伝わりにくい笑いも、いつものトークにひとつ添えて。\nhttps://line.me/S/sticker/37554947",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37554947.jpg",
+      "image_sha256": "99d79f10e92abe74f7283229139c11248ad8a28c4e17952cb1e4c150d78e09f4",
+      "pattern": "使用場面型",
+      "opener": "大笑いするほどじゃないのに、何度も思い出す。",
+      "scheduled_at": "2026-10-27T11:03:00+09:00",
+      "state": "attempting",
+      "time_reason": "用途と生活時間帯に合わせた当日復旧配置。昼2枠のみ既存の間隔例外を適用。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
