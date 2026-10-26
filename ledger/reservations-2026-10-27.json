@@ -152,6 +152,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-27:x:37480543",
+      "service": "x",
+      "sticker_id": "37480543",
+      "title": "ハロウィン｜仮装・お菓子と集合の連絡",
+      "text": "ハロウィンまであと4日。「仮装どうする？」と相談を始めて、当日は「写真撮ろう！」。かぼちゃやおばけと、集合やお菓子のやり取りを楽しめます。友達との約束や家族への連絡に。準備から当日のお礼まで、季節のひとことに。\nhttps://line.me/S/sticker/37480543",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37480543.jpg",
+      "image_sha256": "f1f7a1f29e426e72f933faa01786fe0a94ae8a9829eb568a68687e9ea98a300f",
+      "pattern": "使用場面型",
+      "opener": "ハロウィンまであと4日。",
+      "scheduled_at": "2026-10-27T20:19:00+09:00",
+      "state": "attempting",
+      "time_reason": "用途と生活時間帯に合わせた当日復旧配置。昼2枠のみ既存の間隔例外を適用。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
