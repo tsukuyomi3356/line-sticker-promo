@@ -4,15 +4,8 @@
   "sources": [
     "data/line-observations/2026-10-27.json"
   ],
-  "missing_sources": [
-    {
-      "service": "threads",
-      "account": "tsukuyomi3356",
-      "status": "not_collected",
-      "reason": "LINE宣伝用アカウントの本人実績はまだ未確認。楽天用アカウントの実績を流用しない。"
-    }
-  ],
-  "measured_posts": 3,
+  "missing_sources": [],
+  "measured_posts": 5,
   "groups": [],
   "decision": "keep_baseline_insufficient_evidence",
   "experiments": [],
