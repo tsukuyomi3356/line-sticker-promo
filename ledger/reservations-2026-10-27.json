@@ -69,9 +69,13 @@
       "pattern": "使用場面型",
       "opener": "「あれ何だっけ？」と考え込んで、相手の一言で「それだ！」。",
       "scheduled_at": "2026-10-27T12:36:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "用途と生活時間帯に合わせた当日復旧配置。昼2枠のみ既存の間隔例外を適用。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6adfe291786a2b5ea425e93d",
+      "asset_ids": [
+        null
+      ]
     }
   ],
   "analysis_context": {
