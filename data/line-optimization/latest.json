@@ -10,15 +10,9 @@
       "account": "tsukuyomi3356",
       "status": "not_collected",
       "reason": "LINE宣伝用アカウントの本人実績はまだ未確認。楽天用アカウントの実績を流用しない。"
-    },
-    {
-      "service": "x",
-      "account": "netasama5",
-      "status": "not_collected",
-      "reason": "本人アカウントでの閲覧数取得は未確認"
     }
   ],
-  "measured_posts": 0,
+  "measured_posts": 3,
   "groups": [],
   "decision": "keep_baseline_insufficient_evidence",
   "experiments": [],
