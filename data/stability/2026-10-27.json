@@ -1,0 +1,36 @@
+{
+  "date": "2026-10-27",
+  "observed_at": "2026-10-27T05:00:21+09:00",
+  "analysis": {
+    "status": "reused_saved_complete",
+    "observation": "data/line-observations/2026-10-27.json",
+    "optimization": "data/line-optimization/2026-10-27.json",
+    "decision": "keep_baseline_insufficient_evidence",
+    "reanalysis_skipped": true
+  },
+  "github": {
+    "workflow_run_url": null,
+    "result": "not_started_missing_complete_daily_request"
+  },
+  "buffer": {
+    "x": {
+      "new_reserved": 0,
+      "readback": "not_run"
+    },
+    "threads": {
+      "new_reserved": 0,
+      "readback": "not_run"
+    }
+  },
+  "missing": {
+    "x": 10,
+    "threads": 10
+  },
+  "duplicate_created": false,
+  "existing_reservations_modified": false,
+  "errors": [
+    "requests/daily-2026-10-27.json absent",
+    "validated contact sheets and complete unique product set unavailable"
+  ],
+  "stable_day_complete": false
+}
