@@ -38,6 +38,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-27:x:37545584",
+      "service": "x",
+      "sticker_id": "37545584",
+      "title": "〇〇のように17｜海の生き物の面白い例え",
+      "text": "今日はクラゲみたいにふわふわ。考え中は、貝みたいにだんまり。海の生き物にたとえた返事で、気分を軽く伝えてみませんか。友達との雑談や家族への返信に。言葉がまとまらない日も、キャラの表情がひとことを助けてくれます。\nhttps://line.me/S/sticker/37545584",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37545584.jpg",
+      "image_sha256": "6ec8fa79e60dfbd680bfd2c8a534a165c986422d9ef09550a4242aa9d0f88af0",
+      "pattern": "使用場面型",
+      "opener": "今日はクラゲみたいにふわふわ。",
+      "scheduled_at": "2026-10-27T12:05:00+09:00",
+      "state": "attempting",
+      "time_reason": "用途と生活時間帯に合わせた当日復旧配置。昼2枠のみ既存の間隔例外を適用。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
