@@ -339,6 +339,21 @@
       "time_reason": "用途と生活時間帯に合わせた当日復旧配置。昼2枠のみ既存の間隔例外を適用。",
       "timing_fallback": false,
       "post_id": "6adfe3d6786a2b5ea4263716"
+    },
+    {
+      "key": "2026-10-27:threads:37480543",
+      "service": "threads",
+      "sticker_id": "37480543",
+      "title": "ハロウィン｜仮装・お菓子と集合の連絡",
+      "text": "ハロウィンまであと4日。仮装の相談も、集まる約束も、そろそろ決めておきたいころですよね。当日は写真を撮る声かけやお菓子のお礼まで、会話のあちこちで季節を楽しめそうです。\n\n💬「仮装どうする？」\n🌿「写真撮ろう！」\n\nかぼちゃやおばけが、仮装・集合・お菓子のやり取りを伝える16個。友達や家族とのハロウィン連絡に。\n\n今年のハロウィン、仮装はどうしますか？\n\nhttps://line.me/S/sticker/37480543",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37480543.jpg",
+      "image_sha256": "f1f7a1f29e426e72f933faa01786fe0a94ae8a9829eb568a68687e9ea98a300f",
+      "pattern": "共感・使用場面型",
+      "opener": "ハロウィンまであと4日。仮装の相談も、集まる約束も、そろそろ決めておきたいころですよね。当日は写真を撮る声かけやお菓子のお礼まで、会話のあちこちで季節を楽しめそうです。",
+      "scheduled_at": "2026-10-27T20:19:00+09:00",
+      "state": "attempting",
+      "time_reason": "用途と生活時間帯に合わせた当日復旧配置。昼2枠のみ既存の間隔例外を適用。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
