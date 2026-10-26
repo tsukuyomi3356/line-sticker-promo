@@ -209,6 +209,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-27:threads:37554947",
+      "service": "threads",
+      "sticker_id": "37554947",
+      "title": "じわじわ笑う返事｜面白い日常リアクション",
+      "text": "友達から届いた一言、あとになって笑えてくることってありませんか。\n\n💬「じわじわ来た…笑」\n🌿「ちょっと待って笑う！」\n\n表情と動きで笑いを返す、灰色のキャラの16個。友達との雑談や写真へのリアクションに。\n\nじわじわ笑うとき、どんな返事を送りますか？\n\nhttps://line.me/S/sticker/37554947",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37554947.jpg",
+      "image_sha256": "99d79f10e92abe74f7283229139c11248ad8a28c4e17952cb1e4c150d78e09f4",
+      "pattern": "共感・使用場面型",
+      "opener": "友達から届いた一言、あとになって笑えてくることってありませんか。",
+      "scheduled_at": "2026-10-27T11:03:00+09:00",
+      "state": "attempting",
+      "time_reason": "用途と生活時間帯に合わせた当日復旧配置。昼2枠のみ既存の間隔例外を適用。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
