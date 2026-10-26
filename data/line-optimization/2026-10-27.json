@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-27",
+  "sources": [
+    "data/line-observations/2026-10-27.json"
+  ],
+  "missing_sources": [
+    {
+      "service": "threads",
+      "account": "tsukuyomi3356",
+      "status": "not_collected",
+      "reason": "LINE宣伝用アカウントの本人実績はまだ未確認。楽天用アカウントの実績を流用しない。"
+    },
+    {
+      "service": "x",
+      "account": "netasama5",
+      "status": "not_collected",
+      "reason": "本人アカウントでの閲覧数取得は未確認"
+    }
+  ],
+  "measured_posts": 0,
+  "groups": [],
+  "decision": "keep_baseline_insufficient_evidence",
+  "experiments": [],
+  "daily_counts": {
+    "threads": 10,
+    "x": 10
+  },
+  "sales_policy": "Use observed LINE item revenue separately; never infer sales from revenue/52 or assign to an SNS post.",
+  "external_policy": "Optional structural inspiration only; no fabricated views, copied text/images, or assumed sales.",
+  "applied_changes": []
+}
