@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-27",
+  "posts": [
+    {
+      "key": "2026-10-27:x:37554995",
+      "service": "x",
+      "sticker_id": "37554995",
+      "title": "農家の収穫・選果・出荷｜作業連絡",
+      "text": "収穫を始めるときも、出荷が終わったときも。畑で長文を打てない日の作業連絡を、緑の収穫コンテナくんで。選果や箱詰めの共有にも使えます。家族や作業仲間への報告を、いつものトークから手早く。\nhttps://line.me/S/sticker/37554995",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37554995.jpg",
+      "image_sha256": "f588055b6a2048945fd51e09d59097dd4b3fdf9900579c233038f5f9db7bf13b",
+      "pattern": "使用場面型",
+      "opener": "収穫を始めるときも、出荷が終わったときも。",
+      "scheduled_at": "2026-10-27T09:47:00+09:00",
+      "state": "attempting",
+      "time_reason": "用途と生活時間帯に合わせた当日復旧配置。昼2枠のみ既存の間隔例外を適用。",
+      "timing_fallback": false
+    }
+  ],
+  "analysis_context": {
+    "reference": "data/line-optimization/2026-10-27.json",
+    "decision": "keep_baseline_insufficient_evidence",
+    "sources": [
+      "data/line-observations/2026-10-27.json"
+    ],
+    "missing_sources": [],
+    "experiments": [],
+    "applied_changes": []
+  }
+}
