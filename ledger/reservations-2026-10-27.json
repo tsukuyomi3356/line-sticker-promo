@@ -247,6 +247,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-27:threads:37545575",
+      "service": "threads",
+      "sticker_id": "37545575",
+      "title": "ど忘れ・ひらめき｜電球くんの面白い反応",
+      "text": "名前が出てこないとき、相手の一言で急に思い出すこと、ありますよね。\n\n💬「あれ何だっけ？」\n🌿「それだ！」\n\n電球くんが、ど忘れからひらめきまで表情豊かに伝える16個。思い出す途中のやり取りに。\n\n最近「それだ！」となったことはありますか？\n\nhttps://line.me/S/sticker/37545575",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37545575.jpg",
+      "image_sha256": "4033bbec5338b578f898b7ff54c3aedc79b3dc9a882948aefcd1df884a57b8bd",
+      "pattern": "共感・使用場面型",
+      "opener": "名前が出てこないとき、相手の一言で急に思い出すこと、ありますよね。",
+      "scheduled_at": "2026-10-27T12:36:00+09:00",
+      "state": "attempting",
+      "time_reason": "用途と生活時間帯に合わせた当日復旧配置。昼2枠のみ既存の間隔例外を適用。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
