@@ -145,9 +145,13 @@
       "pattern": "使用場面型",
       "opener": "一日が終わった相手へ「おつかれさま！」「ひと休みして〜」。ハシビロコウがケーキやお茶、ごほうびを雑だけど憎めない動きで届けます。かしこまりすぎない、笑えるねぎらいに。",
       "scheduled_at": "2026-10-28T18:08:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae0b3be30edb436ffc9cf60",
+      "asset_ids": [
+        null
+      ]
     }
   ],
   "analysis_context": {
