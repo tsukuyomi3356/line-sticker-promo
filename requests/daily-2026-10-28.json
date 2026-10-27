@@ -1,0 +1,689 @@
+{
+  "date": "2026-10-28",
+  "author_id": "242076",
+  "products": [
+    {
+      "sticker_id": "37582437",
+      "title": "忘れ物チェック・持ち物確認・外出前の連絡",
+      "count": 16,
+      "author_id": "242076",
+      "product_url": "https://store.line.me/stickershop/product/37582437/ja",
+      "share_url": "https://line.me/S/sticker/37582437",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853329/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853330/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853331/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853332/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853333/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853334/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853335/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853336/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853337/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853338/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853339/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853340/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853341/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853342/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853343/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853344/android/sticker.png?v=1"
+      ],
+      "image_sha256": "042dba5d2f019f512296d72d798f91410b6aa08afd44f75943953d4e79afa7b5",
+      "image_file": "line-prepared/37582437.jpg",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/768e53b5a92446e496cd2d36349d3054ed69a361/stamps/daily-20261028-37582437.jpg",
+      "selection_type": "latest_unpromoted",
+      "length_class": {
+        "threads": "long",
+        "x": "detailed"
+      },
+      "texts": {
+        "threads": "玄関を出た瞬間に「あ、忘れた」。朝の往復を減らしたい日は、家族と持ち物を声かけしませんか。\n\n🔑「鍵、持った？」\n📱「スマホ、忘れてない？」\n\n鍵・財布・定期・お弁当など、外出前の確認を伝える16個。忘れ物チェックを、責めずに短く送れます。\n\n出発前、最後に確認するものは何ですか？\n\nhttps://line.me/S/sticker/37582437",
+        "x": "玄関で靴を履いてから思い出す忘れ物。「鍵、持った？」「スマホ、忘れてない？」を家族へひとこと。財布や定期、お弁当も外出前に確認できます。朝の往復を減らしたい日に。\nhttps://line.me/S/sticker/37582437"
+      },
+      "patterns": {
+        "threads": "共感・使用場面型",
+        "x": "使用場面型"
+      },
+      "openers": {
+        "threads": "玄関を出た瞬間に「あ、忘れた」。朝の往復を減らしたい日は、家族と持ち物を声かけしませんか。",
+        "x": "玄関で靴を履いてから思い出す忘れ物。「鍵、持った？」「スマホ、忘れてない？」を家族へひとこと。財布や定期、お弁当も外出前に確認できます。朝の往復を減らしたい日に。"
+      },
+      "verified_examples": {
+        "words": [
+          "鍵、持った？",
+          "スマホ、忘れてない？"
+        ],
+        "source": "https://store.line.me/stickershop/product/37582437/ja",
+        "image_sha256": "042dba5d2f019f512296d72d798f91410b6aa08afd44f75943953d4e79afa7b5",
+        "checked": "2026-10-27",
+        "method": "公式全画像を収録順に一覧化し目視照合"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-28T07:18:00+09:00",
+          "reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-28T07:18:00+09:00",
+          "reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。"
+        }
+      }
+    },
+    {
+      "sticker_id": "37582443",
+      "title": "スーパーの品出し・発注・在庫確認の連絡",
+      "count": 24,
+      "author_id": "242076",
+      "product_url": "https://store.line.me/stickershop/product/37582443/ja",
+      "share_url": "https://line.me/S/sticker/37582443",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853481/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853482/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853483/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853484/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853485/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853486/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853487/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853488/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853489/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853490/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853491/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853492/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853493/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853494/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853495/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853496/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853497/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853498/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853499/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853500/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853501/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853502/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853503/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853504/android/sticker.png?v=1"
+      ],
+      "image_sha256": "1a39acdcfbd8da1b6b03b7f092cf32a68febb478dbf337009a051c781e3a87ee",
+      "image_file": "line-prepared/37582443.jpg",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/768e53b5a92446e496cd2d36349d3054ed69a361/stamps/daily-20261028-37582443.jpg",
+      "selection_type": "latest_unpromoted",
+      "length_class": {
+        "threads": "medium",
+        "x": "detailed"
+      },
+      "texts": {
+        "threads": "開店準備や売場の補充は、誰がどこまで進めたかを手早く共有したいですよね。\n\n📦「品出し始めます！」\n📝「在庫を確認します」\n\n品出し・追加発注・値札・レジ応援まで、スーパーの業務連絡を伝える24個です。\n\n売場でいちばん共有したい連絡は何ですか？\n\nhttps://line.me/S/sticker/37582443",
+        "x": "開店前の「品出し始めます！」から「在庫を確認します」まで。補充、追加発注、値札変更、レジ応援などスーパーの業務連絡を黄色いキャラで共有。忙しい売場で短く伝えたいときに。\nhttps://line.me/S/sticker/37582443"
+      },
+      "patterns": {
+        "threads": "共感・使用場面型",
+        "x": "使用場面型"
+      },
+      "openers": {
+        "threads": "開店準備や売場の補充は、誰がどこまで進めたかを手早く共有したいですよね。",
+        "x": "開店前の「品出し始めます！」から「在庫を確認します」まで。補充、追加発注、値札変更、レジ応援などスーパーの業務連絡を黄色いキャラで共有。忙しい売場で短く伝えたいときに。"
+      },
+      "verified_examples": {
+        "words": [
+          "品出し始めます！",
+          "在庫を確認します"
+        ],
+        "source": "https://store.line.me/stickershop/product/37582443/ja",
+        "image_sha256": "1a39acdcfbd8da1b6b03b7f092cf32a68febb478dbf337009a051c781e3a87ee",
+        "checked": "2026-10-27",
+        "method": "公式全画像を収録順に一覧化し目視照合"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-28T09:24:00+09:00",
+          "reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-28T09:24:00+09:00",
+          "reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。"
+        }
+      }
+    },
+    {
+      "sticker_id": "37582442",
+      "title": "宅配便の受け取り・再配達・置き配の連絡",
+      "count": 16,
+      "author_id": "242076",
+      "product_url": "https://store.line.me/stickershop/product/37582442/ja",
+      "share_url": "https://line.me/S/sticker/37582442",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853465/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853466/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853467/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853468/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853469/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853470/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853471/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853472/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853473/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853474/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853475/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853476/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853477/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853478/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853479/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853480/android/sticker.png?v=1"
+      ],
+      "image_sha256": "700cec65244e8c8c1b07ff78162c3c87e9896d24c16ba8e448fb896e68e71727",
+      "image_file": "line-prepared/37582442.jpg",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/768e53b5a92446e496cd2d36349d3054ed69a361/stamps/daily-20261028-37582442.jpg",
+      "selection_type": "latest_unpromoted",
+      "length_class": {
+        "threads": "medium",
+        "x": "detailed"
+      },
+      "texts": {
+        "threads": "家族宛ての荷物、受け取れる人が分かるだけで安心。外出前に配達予定を共有しておきたいときに。\n\n📦「荷物、今日届くよ」\n🏠「置き配にしてあるよ」\n\n再配達・宅配ボックス・代理受取まで伝える16個。\n\n荷物の連絡、家族とはどう共有していますか？\n\nhttps://line.me/S/sticker/37582442",
+        "x": "家族宛ての荷物を「荷物、今日届くよ」「置き配にしてあるよ」と先回りで共有。宅配ボックス、不在票、再配達、代理受取のお礼まで、受け取り連絡を短く伝えられます。\nhttps://line.me/S/sticker/37582442"
+      },
+      "patterns": {
+        "threads": "共感・使用場面型",
+        "x": "使用場面型"
+      },
+      "openers": {
+        "threads": "家族宛ての荷物、受け取れる人が分かるだけで安心。外出前に配達予定を共有しておきたいときに。",
+        "x": "家族宛ての荷物を「荷物、今日届くよ」「置き配にしてあるよ」と先回りで共有。宅配ボックス、不在票、再配達、代理受取のお礼まで、受け取り連絡を短く伝えられます。"
+      },
+      "verified_examples": {
+        "words": [
+          "荷物、今日届くよ",
+          "置き配にしてあるよ"
+        ],
+        "source": "https://store.line.me/stickershop/product/37582442/ja",
+        "image_sha256": "700cec65244e8c8c1b07ff78162c3c87e9896d24c16ba8e448fb896e68e71727",
+        "checked": "2026-10-27",
+        "method": "公式全画像を収録順に一覧化し目視照合"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-28T11:02:00+09:00",
+          "reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-28T11:02:00+09:00",
+          "reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。"
+        }
+      }
+    },
+    {
+      "sticker_id": "37570828",
+      "title": "褒められた時の返事・照れるハリネズミ",
+      "count": 16,
+      "author_id": "242076",
+      "product_url": "https://store.line.me/stickershop/product/37570828/ja",
+      "share_url": "https://line.me/S/sticker/37570828",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921552649/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921552650/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921552651/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921552652/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921552653/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921552654/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921552655/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921552656/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921552657/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921552658/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921552659/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921552660/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921552661/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921552662/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921552663/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921552664/android/sticker.png?v=1"
+      ],
+      "image_sha256": "182eb68076fbcd5284bcaefe8d20fae2f53879fb42d99ca5fc49b5465517c185",
+      "image_file": "line-prepared/37570828.jpg",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/768e53b5a92446e496cd2d36349d3054ed69a361/stamps/daily-20261028-37570828.jpg",
+      "selection_type": "latest_unpromoted",
+      "length_class": {
+        "threads": "medium",
+        "x": "detailed"
+      },
+      "texts": {
+        "threads": "褒めてもらったのに、照れて「いやいや」で終わるのは少し惜しい。\n\n🦔「うれしい！」\n🌷「気づいてくれてありがとう！」\n\n感謝・照れ・謙遜を、ハリネズミがやわらかく返す16個です。\n\n褒められたとき、素直に喜べるタイプですか？\n\nhttps://line.me/S/sticker/37570828",
+        "x": "褒められると、つい「そんなそんな」で終わらせがち。「うれしい！」「気づいてくれてありがとう！」を照れるハリネズミで返せます。感謝も謙遜も、やわらかく届けたい日に。\nhttps://line.me/S/sticker/37570828"
+      },
+      "patterns": {
+        "threads": "共感・使用場面型",
+        "x": "使用場面型"
+      },
+      "openers": {
+        "threads": "褒めてもらったのに、照れて「いやいや」で終わるのは少し惜しい。",
+        "x": "褒められると、つい「そんなそんな」で終わらせがち。「うれしい！」「気づいてくれてありがとう！」を照れるハリネズミで返せます。感謝も謙遜も、やわらかく届けたい日に。"
+      },
+      "verified_examples": {
+        "words": [
+          "うれしい！",
+          "気づいてくれてありがとう！"
+        ],
+        "source": "https://store.line.me/stickershop/product/37570828/ja",
+        "image_sha256": "182eb68076fbcd5284bcaefe8d20fae2f53879fb42d99ca5fc49b5465517c185",
+        "checked": "2026-10-27",
+        "method": "公式全画像を収録順に一覧化し目視照合"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-28T12:06:00+09:00",
+          "reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-28T12:06:00+09:00",
+          "reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。"
+        }
+      }
+    },
+    {
+      "sticker_id": "37570858",
+      "title": "写真・動画への返事とリアクション猫",
+      "count": 16,
+      "author_id": "242076",
+      "product_url": "https://store.line.me/stickershop/product/37570858/ja",
+      "share_url": "https://line.me/S/sticker/37570858",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921553329/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921553330/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921553331/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921553332/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921553333/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921553334/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921553335/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921553336/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921553337/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921553338/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921553339/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921553340/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921553341/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921553342/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921553343/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921553344/android/sticker.png?v=1"
+      ],
+      "image_sha256": "b33821d139a92ce30620f97c33410f0e5539bc8fadeedf9e1d863a60aa39fb5d",
+      "image_file": "line-prepared/37570858.jpg",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/768e53b5a92446e496cd2d36349d3054ed69a361/stamps/daily-20261028-37570858.jpg",
+      "selection_type": "latest_unpromoted",
+      "length_class": {
+        "threads": "medium",
+        "x": "detailed"
+      },
+      "texts": {
+        "threads": "家族や友達から写真が届いたら、見た瞬間の気持ちをそのまま返したい。\n\n📷「写真ありがとう！」\n🐱「かわいすぎる！」\n\n写真・動画への感想やお礼を、カメラを持つ猫が伝える16個。\n\n最近、思わず保存した写真はありますか？\n\nhttps://line.me/S/sticker/37570858",
+        "x": "届いた写真に「写真ありがとう！」「かわいすぎる！」。ベストショット、いい表情、動画も見たい、保存したよまで、カメラを持つ猫で反応できます。家族や友達の一枚に、すぐ感想を返したい日に。\nhttps://line.me/S/sticker/37570858"
+      },
+      "patterns": {
+        "threads": "共感・使用場面型",
+        "x": "使用場面型"
+      },
+      "openers": {
+        "threads": "家族や友達から写真が届いたら、見た瞬間の気持ちをそのまま返したい。",
+        "x": "届いた写真に「写真ありがとう！」「かわいすぎる！」。ベストショット、いい表情、動画も見たい、保存したよまで、カメラを持つ猫で反応できます。家族や友達の一枚に、すぐ感想を返したい日に。"
+      },
+      "verified_examples": {
+        "words": [
+          "写真ありがとう！",
+          "かわいすぎる！"
+        ],
+        "source": "https://store.line.me/stickershop/product/37570858/ja",
+        "image_sha256": "b33821d139a92ce30620f97c33410f0e5539bc8fadeedf9e1d863a60aa39fb5d",
+        "checked": "2026-10-27",
+        "method": "公式全画像を収録順に一覧化し目視照合"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-28T12:36:00+09:00",
+          "reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-28T12:36:00+09:00",
+          "reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。"
+        }
+      }
+    },
+    {
+      "sticker_id": "37582430",
+      "title": "予想外の返事・びっくりリアクション集",
+      "count": 16,
+      "author_id": "242076",
+      "product_url": "https://store.line.me/stickershop/product/37582430/ja",
+      "share_url": "https://line.me/S/sticker/37582430",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853113/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853114/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853115/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853116/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853117/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853118/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853119/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853120/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853121/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853122/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853123/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853124/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853125/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853126/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853127/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853128/android/sticker.png?v=1"
+      ],
+      "image_sha256": "989637b0bf4165c0c86f40558b94da15c5e66ac729c6ccf8ecfd386d9c8aa02f",
+      "image_file": "line-prepared/37582430.jpg",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/768e53b5a92446e496cd2d36349d3054ed69a361/stamps/daily-20261028-37582430.jpg",
+      "selection_type": "latest_unpromoted",
+      "length_class": {
+        "threads": "medium",
+        "x": "detailed"
+      },
+      "texts": {
+        "threads": "雑談で予想外の答えが返ってくると、一瞬言葉が止まりますよね。\n\n🎁「えっ、そう来た!?」\n⭐「それは想定外！」\n\n急展開やびっくりを、びっくり箱のキャラで返す16個。\n\n最近「その展開!?」となったこと、ありましたか？\n\nhttps://line.me/S/sticker/37582430",
+        "x": "友達の返事が予想の斜め上。「えっ、そう来た!?」「それは想定外！」を、びっくり箱のキャラで。急展開、意外なオチ、続きが気になるときまで、驚きを面白く返せます。\nhttps://line.me/S/sticker/37582430"
+      },
+      "patterns": {
+        "threads": "共感・使用場面型",
+        "x": "使用場面型"
+      },
+      "openers": {
+        "threads": "雑談で予想外の答えが返ってくると、一瞬言葉が止まりますよね。",
+        "x": "友達の返事が予想の斜め上。「えっ、そう来た!?」「それは想定外！」を、びっくり箱のキャラで。急展開、意外なオチ、続きが気になるときまで、驚きを面白く返せます。"
+      },
+      "verified_examples": {
+        "words": [
+          "えっ、そう来た!?",
+          "それは想定外！"
+        ],
+        "source": "https://store.line.me/stickershop/product/37582430/ja",
+        "image_sha256": "989637b0bf4165c0c86f40558b94da15c5e66ac729c6ccf8ecfd386d9c8aa02f",
+        "checked": "2026-10-27",
+        "method": "公式全画像を収録順に一覧化し目視照合"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-28T14:12:00+09:00",
+          "reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-28T14:12:00+09:00",
+          "reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。"
+        }
+      }
+    },
+    {
+      "sticker_id": "37582445",
+      "title": "家電のように例える面白い返事・日常会話",
+      "count": 16,
+      "author_id": "242076",
+      "product_url": "https://store.line.me/stickershop/product/37582445/ja",
+      "share_url": "https://line.me/S/sticker/37582445",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853537/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853538/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853539/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853540/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853541/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853542/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853543/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853544/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853545/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853546/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853547/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853548/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853549/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853550/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853551/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853552/android/sticker.png?v=1"
+      ],
+      "image_sha256": "ceaa5881aa5a326fb2cc31fdbc78ad7859843cbe0ea1b792e1225142eb0dd8bc",
+      "image_file": "line-prepared/37582445.jpg",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/768e53b5a92446e496cd2d36349d3054ed69a361/stamps/daily-20261028-37582445.jpg",
+      "selection_type": "latest_unpromoted",
+      "length_class": {
+        "threads": "medium",
+        "x": "detailed"
+      },
+      "texts": {
+        "threads": "考えごとが重なる夕方、頭の中が家電みたいに忙しい日も。\n\n🌀「洗濯機のように頭がぐるぐる…」\n🧊「冷蔵庫のように一旦クールダウン！」\n\n家電の動きで気分を例える16個です。\n\n今日の自分を家電に例えるなら何ですか？\n\nhttps://line.me/S/sticker/37582445",
+        "x": "頭が忙しい日は「洗濯機のように頭がぐるぐる…」。落ち着きたいときは「冷蔵庫のように一旦クールダウン！」。家電の動きで疲れや応援を面白く返せます。今の自分は何家電？\nhttps://line.me/S/sticker/37582445"
+      },
+      "patterns": {
+        "threads": "共感・使用場面型",
+        "x": "使用場面型"
+      },
+      "openers": {
+        "threads": "考えごとが重なる夕方、頭の中が家電みたいに忙しい日も。",
+        "x": "頭が忙しい日は「洗濯機のように頭がぐるぐる…」。落ち着きたいときは「冷蔵庫のように一旦クールダウン！」。家電の動きで疲れや応援を面白く返せます。今の自分は何家電？"
+      },
+      "verified_examples": {
+        "words": [
+          "洗濯機のように頭がぐるぐる…",
+          "冷蔵庫のように一旦クールダウン！"
+        ],
+        "source": "https://store.line.me/stickershop/product/37582445/ja",
+        "image_sha256": "ceaa5881aa5a326fb2cc31fdbc78ad7859843cbe0ea1b792e1225142eb0dd8bc",
+        "checked": "2026-10-27",
+        "method": "公式全画像を収録順に一覧化し目視照合"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-28T16:05:00+09:00",
+          "reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-28T16:05:00+09:00",
+          "reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。"
+        }
+      }
+    },
+    {
+      "sticker_id": "37582450",
+      "title": "雑なお疲れ様・笑えるねぎらいと返事",
+      "count": 16,
+      "author_id": "242076",
+      "product_url": "https://store.line.me/stickershop/product/37582450/ja",
+      "share_url": "https://line.me/S/sticker/37582450",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853617/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853618/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853619/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853620/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853621/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853622/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853623/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853624/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853625/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853626/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853627/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853628/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853629/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853630/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853631/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853632/android/sticker.png?v=1"
+      ],
+      "image_sha256": "407a0c39f7a37e731e29b54b8b748f8c55535157cafbdebcf67d22260f097421",
+      "image_file": "line-prepared/37582450.jpg",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/768e53b5a92446e496cd2d36349d3054ed69a361/stamps/daily-20261028-37582450.jpg",
+      "selection_type": "latest_unpromoted",
+      "length_class": {
+        "threads": "medium",
+        "x": "detailed"
+      },
+      "texts": {
+        "threads": "一日を終えた相手に、かしこまりすぎず「おつかれ」を届けたい夜。\n\n🐦「おつかれさま！」\n☕「ひと休みして〜」\n\nハシビロコウが、ごほうびやお茶を雑だけど憎めない動きで渡す16個です。\n\nねぎらわれるなら、お茶と甘いもののどちらがうれしいですか？\n\nhttps://line.me/S/sticker/37582450",
+        "x": "一日が終わった相手へ「おつかれさま！」「ひと休みして〜」。ハシビロコウがケーキやお茶、ごほうびを雑だけど憎めない動きで届けます。かしこまりすぎない、笑えるねぎらいに。\nhttps://line.me/S/sticker/37582450"
+      },
+      "patterns": {
+        "threads": "共感・使用場面型",
+        "x": "使用場面型"
+      },
+      "openers": {
+        "threads": "一日を終えた相手に、かしこまりすぎず「おつかれ」を届けたい夜。",
+        "x": "一日が終わった相手へ「おつかれさま！」「ひと休みして〜」。ハシビロコウがケーキやお茶、ごほうびを雑だけど憎めない動きで届けます。かしこまりすぎない、笑えるねぎらいに。"
+      },
+      "verified_examples": {
+        "words": [
+          "おつかれさま！",
+          "ひと休みして〜"
+        ],
+        "source": "https://store.line.me/stickershop/product/37582450/ja",
+        "image_sha256": "407a0c39f7a37e731e29b54b8b748f8c55535157cafbdebcf67d22260f097421",
+        "checked": "2026-10-27",
+        "method": "公式全画像を収録順に一覧化し目視照合"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-28T18:08:00+09:00",
+          "reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-28T18:08:00+09:00",
+          "reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。"
+        }
+      }
+    },
+    {
+      "sticker_id": "37480543",
+      "title": "ハロウィン｜仮装・お菓子と集合の連絡",
+      "count": 16,
+      "author_id": "242076",
+      "product_url": "https://store.line.me/stickershop/product/37480543/ja",
+      "share_url": "https://line.me/S/sticker/37480543",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368505/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368506/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368507/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368508/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368509/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368510/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368511/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368512/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368513/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368514/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368515/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368516/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368517/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368518/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368519/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368520/android/sticker.png?v=1"
+      ],
+      "image_sha256": "f1f7a1f29e426e72f933faa01786fe0a94ae8a9829eb568a68687e9ea98a300f",
+      "image_file": "line-prepared/37480543.jpg",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37480543.jpg",
+      "length_class": {
+        "threads": "long",
+        "x": "detailed"
+      },
+      "patterns": {
+        "threads": "季節・使用場面型",
+        "x": "季節・使用場面型"
+      },
+      "verified_examples": {
+        "words": [
+          "お菓子用意したよ",
+          "集合は何時？"
+        ],
+        "source": "https://store.line.me/stickershop/product/37480543/ja",
+        "image_sha256": "f1f7a1f29e426e72f933faa01786fe0a94ae8a9829eb568a68687e9ea98a300f",
+        "method": "公式全画像を収録順に一覧化し目視照合",
+        "checked": "2026-10-27"
+      },
+      "selection_type": "seasonal_repromotion",
+      "texts": {
+        "threads": "ハロウィンの約束、当日の集合だけでなく「お菓子用意したよ」まで決めておくと会話も弾みます。\n\n🎃「お菓子用意したよ」\n👻「集合は何時？」\n\n仮装・集合・お菓子の連絡を伝える16個。前日の準備を、かぼちゃやおばけで楽しめます。\n\n今年は配る派、もらう派、どちらですか？\n\nhttps://line.me/S/sticker/37480543",
+        "x": "ハロウィン前日の連絡に「お菓子用意したよ」「集合は何時？」。仮装の相談から当日の写真、お礼まで、かぼちゃやおばけで季節の会話を楽しめます。今年は配る派、もらう派？\nhttps://line.me/S/sticker/37480543"
+      },
+      "openers": {
+        "threads": "ハロウィンの約束、当日の集合だけでなく「お菓子用意したよ」まで決めておくと会話も弾みます。",
+        "x": "ハロウィン前日の連絡に「お菓子用意したよ」「集合は何時？」。仮装の相談から当日の写真、お礼まで、かぼちゃやおばけで季節の会話を楽しめます。今年は配る派、もらう派？"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-28T20:16:00+09:00",
+          "reason": "10/31までの承認済み季節施策。前日と異なる利用場面・文面。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-28T20:16:00+09:00",
+          "reason": "10/31までの承認済み季節施策。前日と異なる利用場面・文面。"
+        }
+      }
+    },
+    {
+      "sticker_id": "37480559",
+      "title": "〇〇のように14｜ホラーな面白い日常返信",
+      "count": 24,
+      "author_id": "242076",
+      "product_url": "https://store.line.me/stickershop/product/37480559/ja",
+      "share_url": "https://line.me/S/sticker/37480559",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368897/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368898/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368899/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368900/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368901/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368902/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368903/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368904/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368905/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368906/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368907/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368908/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368909/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368910/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368911/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368912/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368913/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368914/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368915/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368916/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368917/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368918/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368919/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368920/android/sticker.png?v=1"
+      ],
+      "image_sha256": "a7b8e715c5008bd95f064a48aa39bd447682aad452262b0fc7254cf31219476b",
+      "image_file": "line-prepared/37480559.jpg",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37480559.jpg",
+      "length_class": {
+        "threads": "medium",
+        "x": "detailed"
+      },
+      "patterns": {
+        "threads": "ユーモア・使用場面型",
+        "x": "ユーモア・使用場面型"
+      },
+      "verified_examples": {
+        "words": [
+          "幽霊のようにそっと見守り中",
+          "がいこつのように骨身にしみる…"
+        ],
+        "source": "https://store.line.me/stickershop/product/37480559/ja",
+        "image_sha256": "a7b8e715c5008bd95f064a48aa39bd447682aad452262b0fc7254cf31219476b",
+        "method": "公式全画像を収録順に一覧化し目視照合",
+        "checked": "2026-10-27"
+      },
+      "selection_type": "seasonal_repromotion",
+      "texts": {
+        "threads": "夜の雑談に、少しだけホラーな例えを混ぜると返事がいつもと違う表情に。\n\n👻「幽霊のようにそっと見守り中」\n💀「がいこつのように骨身にしみる…」\n\n「〇〇のように」第14弾、ホラー編24個です。\n\n今夜の気分、どんなホラーキャラに例えますか？\n\nhttps://line.me/S/sticker/37480559",
+        "x": "夜の雑談を少しホラーに。「幽霊のようにそっと見守り中」「がいこつのように骨身にしみる…」。こわい話だけでなく、いつもの気分を面白く例える第14弾です。今夜は何のような気分？\nhttps://line.me/S/sticker/37480559"
+      },
+      "openers": {
+        "threads": "夜の雑談に、少しだけホラーな例えを混ぜると返事がいつもと違う表情に。",
+        "x": "夜の雑談を少しホラーに。「幽霊のようにそっと見守り中」「がいこつのように骨身にしみる…」。こわい話だけでなく、いつもの気分を面白く例える第14弾です。今夜は何のような気分？"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-28T21:28:00+09:00",
+          "reason": "10/31までの承認済み季節施策。前日と異なる利用場面・文面。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-28T21:28:00+09:00",
+          "reason": "10/31までの承認済み季節施策。前日と異なる利用場面・文面。"
+        }
+      }
+    }
+  ],
+  "approval_basis": "毎日22:40の翌日予約。新作8作品と10/31までの承認済み季節2作品。",
+  "analysis_applied_changes": [],
+  "selection_summary": {
+    "latest": 8,
+    "seasonal": 2,
+    "note": "10/27台帳20件verifiedと照合。10/27未使用の販売中新作8＋承認済み季節2。全点一覧JPEGとSHA256をimmutable assets commitで照合。保存済み分析はkeep_baseline。"
+  }
+}
