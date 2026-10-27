@@ -183,9 +183,13 @@
       "pattern": "ユーモア・使用場面型",
       "opener": "夜の雑談を少しホラーに。「幽霊のようにそっと見守り中」「がいこつのように骨身にしみる…」。こわい話だけでなく、いつもの気分を面白く例える第14弾です。今夜は何のような気分？",
       "scheduled_at": "2026-10-28T21:28:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "10/31までの承認済み季節施策。前日と異なる利用場面・文面。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae0b3e66cbcfdba0281e0f8",
+      "asset_ids": [
+        null
+      ]
     }
   ],
   "analysis_context": {
