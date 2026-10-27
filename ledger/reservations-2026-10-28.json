@@ -133,6 +133,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-28:x:37582450",
+      "service": "x",
+      "sticker_id": "37582450",
+      "title": "雑なお疲れ様・笑えるねぎらいと返事",
+      "text": "一日が終わった相手へ「おつかれさま！」「ひと休みして〜」。ハシビロコウがケーキやお茶、ごほうびを雑だけど憎めない動きで届けます。かしこまりすぎない、笑えるねぎらいに。\nhttps://line.me/S/sticker/37582450",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/768e53b5a92446e496cd2d36349d3054ed69a361/stamps/daily-20261028-37582450.jpg",
+      "image_sha256": "407a0c39f7a37e731e29b54b8b748f8c55535157cafbdebcf67d22260f097421",
+      "pattern": "使用場面型",
+      "opener": "一日が終わった相手へ「おつかれさま！」「ひと休みして〜」。ハシビロコウがケーキやお茶、ごほうびを雑だけど憎めない動きで届けます。かしこまりすぎない、笑えるねぎらいに。",
+      "scheduled_at": "2026-10-28T18:08:00+09:00",
+      "state": "attempting",
+      "time_reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
