@@ -164,9 +164,13 @@
       "pattern": "季節・使用場面型",
       "opener": "ハロウィン前日の連絡に「お菓子用意したよ」「集合は何時？」。仮装の相談から当日の写真、お礼まで、かぼちゃやおばけで季節の会話を楽しめます。今年は配る派、もらう派？",
       "scheduled_at": "2026-10-28T20:16:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "10/31までの承認済み季節施策。前日と異なる利用場面・文面。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae0b3d23f5015fb43bd41cc",
+      "asset_ids": [
+        null
+      ]
     }
   ],
   "analysis_context": {
