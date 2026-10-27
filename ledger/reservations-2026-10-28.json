@@ -221,9 +221,13 @@
       "pattern": "共感・使用場面型",
       "opener": "開店準備や売場の補充は、誰がどこまで進めたかを手早く共有したいですよね。",
       "scheduled_at": "2026-10-28T09:24:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae0b41a7d2301ca995b7262",
+      "asset_ids": [
+        null
+      ]
     }
   ],
   "analysis_context": {
