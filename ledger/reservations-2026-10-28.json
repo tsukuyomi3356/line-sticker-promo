@@ -323,6 +323,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-28:threads:37582450",
+      "service": "threads",
+      "sticker_id": "37582450",
+      "title": "雑なお疲れ様・笑えるねぎらいと返事",
+      "text": "一日を終えた相手に、かしこまりすぎず「おつかれ」を届けたい夜。\n\n🐦「おつかれさま！」\n☕「ひと休みして〜」\n\nハシビロコウが、ごほうびやお茶を雑だけど憎めない動きで渡す16個です。\n\nねぎらわれるなら、お茶と甘いもののどちらがうれしいですか？\n\nhttps://line.me/S/sticker/37582450",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/768e53b5a92446e496cd2d36349d3054ed69a361/stamps/daily-20261028-37582450.jpg",
+      "image_sha256": "407a0c39f7a37e731e29b54b8b748f8c55535157cafbdebcf67d22260f097421",
+      "pattern": "共感・使用場面型",
+      "opener": "一日を終えた相手に、かしこまりすぎず「おつかれ」を届けたい夜。",
+      "scheduled_at": "2026-10-28T18:08:00+09:00",
+      "state": "attempting",
+      "time_reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
