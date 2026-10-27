@@ -107,9 +107,13 @@
       "pattern": "使用場面型",
       "opener": "友達の返事が予想の斜め上。「えっ、そう来た!?」「それは想定外！」を、びっくり箱のキャラで。急展開、意外なオチ、続きが気になるときまで、驚きを面白く返せます。",
       "scheduled_at": "2026-10-28T14:12:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae0b397cbba2af26a98a6f8",
+      "asset_ids": [
+        null
+      ]
     }
   ],
   "analysis_context": {
