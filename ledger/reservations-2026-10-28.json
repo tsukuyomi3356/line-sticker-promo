@@ -126,9 +126,13 @@
       "pattern": "使用場面型",
       "opener": "頭が忙しい日は「洗濯機のように頭がぐるぐる…」。落ち着きたいときは「冷蔵庫のように一旦クールダウン！」。家電の動きで疲れや応援を面白く返せます。今の自分は何家電？",
       "scheduled_at": "2026-10-28T16:05:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae0b3aacbba2af26a98abda",
+      "asset_ids": [
+        null
+      ]
     }
   ],
   "analysis_context": {
