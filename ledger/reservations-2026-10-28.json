@@ -354,9 +354,13 @@
       "pattern": "季節・使用場面型",
       "opener": "ハロウィンの約束、当日の集合だけでなく「お菓子用意したよ」まで決めておくと会話も弾みます。",
       "scheduled_at": "2026-10-28T20:16:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "10/31までの承認済み季節施策。前日と異なる利用場面・文面。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae0b4ce7d2301ca995b9b6b",
+      "asset_ids": [
+        null
+      ]
     }
   ],
   "analysis_context": {
