@@ -171,6 +171,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-28:x:37480559",
+      "service": "x",
+      "sticker_id": "37480559",
+      "title": "〇〇のように14｜ホラーな面白い日常返信",
+      "text": "夜の雑談を少しホラーに。「幽霊のようにそっと見守り中」「がいこつのように骨身にしみる…」。こわい話だけでなく、いつもの気分を面白く例える第14弾です。今夜は何のような気分？\nhttps://line.me/S/sticker/37480559",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37480559.jpg",
+      "image_sha256": "a7b8e715c5008bd95f064a48aa39bd447682aad452262b0fc7254cf31219476b",
+      "pattern": "ユーモア・使用場面型",
+      "opener": "夜の雑談を少しホラーに。「幽霊のようにそっと見守り中」「がいこつのように骨身にしみる…」。こわい話だけでなく、いつもの気分を面白く例える第14弾です。今夜は何のような気分？",
+      "scheduled_at": "2026-10-28T21:28:00+09:00",
+      "state": "attempting",
+      "time_reason": "10/31までの承認済み季節施策。前日と異なる利用場面・文面。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
