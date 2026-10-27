@@ -114,6 +114,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-28:x:37582445",
+      "service": "x",
+      "sticker_id": "37582445",
+      "title": "家電のように例える面白い返事・日常会話",
+      "text": "頭が忙しい日は「洗濯機のように頭がぐるぐる…」。落ち着きたいときは「冷蔵庫のように一旦クールダウン！」。家電の動きで疲れや応援を面白く返せます。今の自分は何家電？\nhttps://line.me/S/sticker/37582445",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/768e53b5a92446e496cd2d36349d3054ed69a361/stamps/daily-20261028-37582445.jpg",
+      "image_sha256": "ceaa5881aa5a326fb2cc31fdbc78ad7859843cbe0ea1b792e1225142eb0dd8bc",
+      "pattern": "使用場面型",
+      "opener": "頭が忙しい日は「洗濯機のように頭がぐるぐる…」。落ち着きたいときは「冷蔵庫のように一旦クールダウン！」。家電の動きで疲れや応援を面白く返せます。今の自分は何家電？",
+      "scheduled_at": "2026-10-28T16:05:00+09:00",
+      "state": "attempting",
+      "time_reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
