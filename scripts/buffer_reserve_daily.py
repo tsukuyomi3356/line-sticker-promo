@@ -55,7 +55,10 @@ def history(oid, live_channel=None):
         seen.add(cursor)
 def ids(text): return set(re.findall(r'(?:sticker/|product/)(\d+)',text))
 def validate(req):
-    check(req['date']==DAY==str(now().date()),'Wrong date; next-day posting forbidden')
+    at=now()
+    night=os.environ.get('NEXT_DAY_OPERATION')=='true'
+    target=(at.date()+timedelta(days=1) if night else at.date()).isoformat()
+    check(req['date']==DAY==target and (not night or at.hour>=23),'Invalid target date or night window')
     check(len(req['products'])==10 and len({p['sticker_id'] for p in req['products']})==10,'Need ten unique products')
     for p in req['products']:
         sid=p['sticker_id']; check(re.fullmatch(r'\d{7,12}',sid),'Invalid product ID')
@@ -127,6 +130,7 @@ def choose_timing(product,service,posts,cid):
         check(fallback,'Usage time conflicts; choose a suitable time at least 60 minutes apart')
     else:
         check(fallback,'Specify usage time or documented dedup-candidate shortage fallback')
+    check(os.environ.get('NEXT_DAY_OPERATION')!='true','Night operation requires explicit target-day times')
     # Limited exception: preserve ten unique daily products when deduplication
     # leaves no ideal usage-time candidate. Never relax duplicate or API guards.
     due=(now()+timedelta(minutes=15+random.randint(0,5))).replace(second=0,microsecond=0)
@@ -155,10 +159,11 @@ def main():
         check(hashlib.sha256(blob).hexdigest()==p['image_sha256'],'Image checksum mismatch')
     j,_=remote_journal()
     # Persist the exact evidence/decision alongside the real reservation journal.
-    analysis_path=Path('data/line-optimization')/(DAY+'.json')
+    analysis_day=os.environ.get('ANALYSIS_DATE',DAY)
+    analysis_path=Path('data/line-optimization')/(analysis_day+'.json')
     if analysis_path.exists():
         analysis=json.loads(analysis_path.read_text())
-        check(analysis.get('date')==DAY,'Analysis date mismatch')
+        check(analysis.get('date')==analysis_day,'Analysis date mismatch')
         previous=j.get('analysis_context')
         context={'reference':str(analysis_path),'decision':analysis['decision'],
                  'sources':analysis['sources'],'missing_sources':analysis['missing_sources'],
@@ -177,23 +182,31 @@ def main():
         elif e['state'] in ('attempting','unknown','created','verified'):
             raise RuntimeError('Unresolved prior mutation; no retry: '+e['key'])
     write=os.environ.get('POSTS_WRITE_ENABLED')=='true'
+    night=os.environ.get('NEXT_DAY_OPERATION')=='true'
+    if night:
+        check(analysis_path.exists(),'Same-day analysis required before next-day reservations')
+        check(not any(p['channelId'] in [v[1] for v in mapped.values()] and ((p['status'] in ('scheduled','sending','buffer') and (not p.get('dueAt') or stamp(p['dueAt']).date()<=now().date())) or (p['status'] in ('failed','error') and p.get('dueAt') and stamp(p['dueAt']).date()==now().date())) for p in posts),'Today posts not finished')
     plan=[]
     for s,(oid,cid) in mapped.items():
-        waiting=[p for p in posts if p['channelId']==cid and p['status']=='scheduled']
-        daily=[p for p in posts if p['channelId']==cid and p.get('dueAt') and stamp(p['dueAt']).date()==now().date() and p['status'] in ('scheduled','sent')]
+        waiting=[p for p in posts if p['channelId']==cid and p['status'] in ('scheduled','sending','buffer')]
+        daily=[p for p in posts if p['channelId']==cid and p.get('dueAt') and stamp(p['dueAt']).date().isoformat()==DAY and p['status'] in ('scheduled','sent')]
         capacity=min(max(0,10-len(waiting)),max(0,10-len(daily)))
         for p in req['products']:
             key=DAY+':'+s+':'+p['sticker_id']
             if any(e['key']==key for e in j['posts']):continue
-            if any(x['channelId']==cid and x.get('dueAt') and stamp(x['dueAt']).date()==now().date() and p['sticker_id'] in ids(x['text']) for x in posts):continue
+            if any(x['channelId']==cid and x.get('dueAt') and stamp(x['dueAt']).date().isoformat()==DAY and p['sticker_id'] in ids(x['text']) for x in posts):continue
             planned_posts=[{'id':x['key'],'channelId':cid,'status':'scheduled','dueAt':x['scheduled_at'],'text':x['text']} for x in plan if x['service']==s]
             due,time_reason,timing_fallback=choose_timing(p,s,posts+planned_posts,cid)
-            if due.date()!=now().date() or due<=now()+timedelta(minutes=10) or capacity<=0:continue
+            if due.date().isoformat()!=DAY or due<=now()+timedelta(minutes=10) or (os.environ.get('NEXT_DAY_OPERATION')=='true' and (due.hour,due.minute)>(22,40)) or capacity<=0:continue
             validate_post_format(p,s)
             entry={'key':key,'service':s,'sticker_id':p['sticker_id'],'title':p['title'],'text':p['texts'][s],'image_url':p['image_url'],'image_sha256':p['image_sha256'],'pattern':p['patterns'][s],'opener':p['openers'][s],'scheduled_at':due.isoformat(),'state':'planned'}
             entry['time_reason']=time_reason
             entry['timing_fallback']=timing_fallback
             plan.append(entry);capacity-=1
+    if night:
+        for service in EXPECTED:
+            existing=sum(e.get('service')==service and e.get('state')=='verified' for e in j['posts'])
+            check(existing+sum(e['service']==service for e in plan)==10,'Incomplete next-day plan or insufficient Buffer capacity')
     print('VALIDATED_PLAN='+json.dumps(plan,ensure_ascii=False),flush=True)
     if not write:print('DRY_RUN_PASSED; no posts created');return
     # One fixed Actions concurrency group serializes all writers; persist intent before POST.
@@ -203,7 +216,7 @@ def main():
         oid,cid=mapped[e['service']]
         fresh=history(oid,live_channel=cid)
         check(not conflicts(fresh,cid,e['sticker_id'],stamp(e['scheduled_at'])),'Live duplicate/time conflict')
-        check(sum(p['channelId']==cid and p['status']=='scheduled' for p in fresh)<10,'Queue became full')
+        check(sum(p['channelId']==cid and p['status'] in ('scheduled','sending','buffer') for p in fresh)<10,'Queue became full')
         e['state']='attempting';j['posts'].append(e);persist(j)
         q='mutation {createPost(input:{text:'+json.dumps(e['text'],ensure_ascii=False)+',channelId:'+json.dumps(cid)+',schedulingType:automatic,mode:customScheduled,dueAt:'+json.dumps(e['scheduled_at'])+',assets:[{image:{url:'+json.dumps(e['image_url'])+'}}]}) {... on PostActionSuccess {post {id text dueAt channelId assets {id mimeType source}}} ... on MutationError {message}}}'
         try:
@@ -222,4 +235,5 @@ if __name__=='__main__':
     try:main()
     except Exception as e:
         print('STOPPED_SAFE: '+str(e)[:240],flush=True);sys.exit(1)
+
 
