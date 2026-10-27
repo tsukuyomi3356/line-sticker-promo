@@ -304,6 +304,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-28:threads:37582445",
+      "service": "threads",
+      "sticker_id": "37582445",
+      "title": "家電のように例える面白い返事・日常会話",
+      "text": "考えごとが重なる夕方、頭の中が家電みたいに忙しい日も。\n\n🌀「洗濯機のように頭がぐるぐる…」\n🧊「冷蔵庫のように一旦クールダウン！」\n\n家電の動きで気分を例える16個です。\n\n今日の自分を家電に例えるなら何ですか？\n\nhttps://line.me/S/sticker/37582445",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/768e53b5a92446e496cd2d36349d3054ed69a361/stamps/daily-20261028-37582445.jpg",
+      "image_sha256": "ceaa5881aa5a326fb2cc31fdbc78ad7859843cbe0ea1b792e1225142eb0dd8bc",
+      "pattern": "共感・使用場面型",
+      "opener": "考えごとが重なる夕方、頭の中が家電みたいに忙しい日も。",
+      "scheduled_at": "2026-10-28T16:05:00+09:00",
+      "state": "attempting",
+      "time_reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
