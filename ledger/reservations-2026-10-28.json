@@ -342,6 +342,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-28:threads:37480543",
+      "service": "threads",
+      "sticker_id": "37480543",
+      "title": "ハロウィン｜仮装・お菓子と集合の連絡",
+      "text": "ハロウィンの約束、当日の集合だけでなく「お菓子用意したよ」まで決めておくと会話も弾みます。\n\n🎃「お菓子用意したよ」\n👻「集合は何時？」\n\n仮装・集合・お菓子の連絡を伝える16個。前日の準備を、かぼちゃやおばけで楽しめます。\n\n今年は配る派、もらう派、どちらですか？\n\nhttps://line.me/S/sticker/37480543",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37480543.jpg",
+      "image_sha256": "f1f7a1f29e426e72f933faa01786fe0a94ae8a9829eb568a68687e9ea98a300f",
+      "pattern": "季節・使用場面型",
+      "opener": "ハロウィンの約束、当日の集合だけでなく「お菓子用意したよ」まで決めておくと会話も弾みます。",
+      "scheduled_at": "2026-10-28T20:16:00+09:00",
+      "state": "attempting",
+      "time_reason": "10/31までの承認済み季節施策。前日と異なる利用場面・文面。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
