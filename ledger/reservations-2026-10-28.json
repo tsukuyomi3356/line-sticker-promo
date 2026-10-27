@@ -31,9 +31,13 @@
       "pattern": "使用場面型",
       "opener": "開店前の「品出し始めます！」から「在庫を確認します」まで。補充、追加発注、値札変更、レジ応援などスーパーの業務連絡を黄色いキャラで共有。忙しい売場で短く伝えたいときに。",
       "scheduled_at": "2026-10-28T09:24:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae0b3496cbcfdba0281b80f",
+      "asset_ids": [
+        null
+      ]
     }
   ],
   "analysis_context": {
