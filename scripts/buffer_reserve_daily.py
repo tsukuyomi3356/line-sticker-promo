@@ -67,7 +67,8 @@ def validate(req):
             t=p['texts'][s]
             check('https://line.me/S/sticker/'+sid in t,'Missing product URL')
             check(len(t)<= (140 if s=='x' else 500),'Text too long')
-        check(re.fullmatch(r'https://raw\.githubusercontent\.com/tsukuyomi3356/line-sticker-promo-assets/[a-f0-9]{40}/stamps/daily-'+DAY.replace('-','')+'-'+sid+r'\.jpg',p['image_url']),'Require immutable trusted image URL')
+        image_match=re.fullmatch(r'https://raw\.githubusercontent\.com/tsukuyomi3356/line-sticker-promo-assets/[a-f0-9]{40}/stamps/daily-(\d{8})-'+sid+r'\.jpg',p['image_url'])
+        check(image_match is not None and image_match.group(1)<=DAY.replace('-',''),'Require immutable trusted image URL')
 def validate_post_format(product, service):
     if service!='threads': return
     text=product['texts'][service]
