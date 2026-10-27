@@ -38,6 +38,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-28:x:37582442",
+      "service": "x",
+      "sticker_id": "37582442",
+      "title": "宅配便の受け取り・再配達・置き配の連絡",
+      "text": "家族宛ての荷物を「荷物、今日届くよ」「置き配にしてあるよ」と先回りで共有。宅配ボックス、不在票、再配達、代理受取のお礼まで、受け取り連絡を短く伝えられます。\nhttps://line.me/S/sticker/37582442",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/768e53b5a92446e496cd2d36349d3054ed69a361/stamps/daily-20261028-37582442.jpg",
+      "image_sha256": "700cec65244e8c8c1b07ff78162c3c87e9896d24c16ba8e448fb896e68e71727",
+      "pattern": "使用場面型",
+      "opener": "家族宛ての荷物を「荷物、今日届くよ」「置き配にしてあるよ」と先回りで共有。宅配ボックス、不在票、再配達、代理受取のお礼まで、受け取り連絡を短く伝えられます。",
+      "scheduled_at": "2026-10-28T11:02:00+09:00",
+      "state": "attempting",
+      "time_reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
