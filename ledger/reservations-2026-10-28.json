@@ -373,9 +373,13 @@
       "pattern": "ユーモア・使用場面型",
       "opener": "夜の雑談に、少しだけホラーな例えを混ぜると返事がいつもと違う表情に。",
       "scheduled_at": "2026-10-28T21:28:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "10/31までの承認済み季節施策。前日と異なる利用場面・文面。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae0b4e830edb436ffca2f99",
+      "asset_ids": [
+        null
+      ]
     }
   ],
   "analysis_context": {
