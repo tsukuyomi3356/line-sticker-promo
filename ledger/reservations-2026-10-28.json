@@ -12,7 +12,7 @@
       "pattern": "使用場面型",
       "opener": "玄関で靴を履いてから思い出す忘れ物。「鍵、持った？」「スマホ、忘れてない？」を家族へひとこと。財布や定期、お弁当も外出前に確認できます。朝の往復を減らしたい日に。",
       "scheduled_at": "2026-10-28T07:18:00+09:00",
-      "state": "created",
+      "state": "verified",
       "time_reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。",
       "timing_fallback": false,
       "post_id": "6ae0b3356cbcfdba0281b279",
