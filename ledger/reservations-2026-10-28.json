@@ -50,7 +50,7 @@
       "pattern": "使用場面型",
       "opener": "家族宛ての荷物を「荷物、今日届くよ」「置き配にしてあるよ」と先回りで共有。宅配ボックス、不在票、再配達、代理受取のお礼まで、受け取り連絡を短く伝えられます。",
       "scheduled_at": "2026-10-28T11:02:00+09:00",
-      "state": "created",
+      "state": "verified",
       "time_reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。",
       "timing_fallback": false,
       "post_id": "6ae0b35c6cbcfdba0281bb86",
