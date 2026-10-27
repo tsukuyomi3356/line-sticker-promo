@@ -202,9 +202,13 @@
       "pattern": "共感・使用場面型",
       "opener": "玄関を出た瞬間に「あ、忘れた」。朝の往復を減らしたい日は、家族と持ち物を声かけしませんか。",
       "scheduled_at": "2026-10-28T07:18:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae0b3ff01a7b9ebe43b91af",
+      "asset_ids": [
+        null
+      ]
     }
   ],
   "analysis_context": {
