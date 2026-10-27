@@ -88,9 +88,13 @@
       "pattern": "使用場面型",
       "opener": "届いた写真に「写真ありがとう！」「かわいすぎる！」。ベストショット、いい表情、動画も見たい、保存したよまで、カメラを持つ猫で反応できます。家族や友達の一枚に、すぐ感想を返したい日に。",
       "scheduled_at": "2026-10-28T12:36:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae0b38330edb436ffc9c181",
+      "asset_ids": [
+        null
+      ]
     }
   ],
   "analysis_context": {
