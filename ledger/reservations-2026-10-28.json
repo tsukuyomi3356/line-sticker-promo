@@ -259,9 +259,13 @@
       "pattern": "共感・使用場面型",
       "opener": "褒めてもらったのに、照れて「いやいや」で終わるのは少し惜しい。",
       "scheduled_at": "2026-10-28T12:06:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "作品の利用場面に合わせた翌日配置。昼2枠のみ既存の間隔例外。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae0b44d30edb436ffca038a",
+      "asset_ids": [
+        null
+      ]
     }
   ],
   "analysis_context": {
