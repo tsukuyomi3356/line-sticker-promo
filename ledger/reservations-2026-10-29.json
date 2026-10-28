@@ -69,7 +69,7 @@
       "pattern": "SNS別独自使用場面型",
       "opener": "在宅勤務中の「今、話しかけて大丈夫？」を減らしたい。「今から会議だよ！」「お昼は家で食べるね」「宅配便お願い！」で、家族へ仕事と暮らしの予定を共有。",
       "scheduled_at": "2026-10-29T10:40:00+09:00",
-      "state": "created",
+      "state": "verified",
       "time_reason": "作品の利用場面と既存間隔を照合した翌日配置。昼2枠のみ短縮例外。",
       "timing_fallback": false,
       "post_id": "6ae2015b4a3ecdea2a69704a",
