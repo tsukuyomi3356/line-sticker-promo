@@ -164,9 +164,13 @@
       "pattern": "SNS別独自使用場面型",
       "opener": "仮装は決まったのに、写真を撮る場所が決まらない。「仮装どうする？」「写真撮ろう！」で、友達と準備から当日の一枚まで相談。ハロウィンの夜、どんな背景で撮りますか？",
       "scheduled_at": "2026-10-29T19:10:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "作品の利用場面と既存間隔を照合した翌日配置。昼2枠のみ短縮例外。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae201c7bae3f801a00533cc",
+      "asset_ids": [
+        null
+      ]
     }
   ],
   "analysis_context": {
