@@ -386,12 +386,17 @@
       "pattern": "共感・質問親＋用途返信",
       "opener": "仮装は決まったのに、当日の写真を撮る場所が決まらない。",
       "scheduled_at": "2026-10-29T19:10:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "ハロウィンの相談と集合連絡を送れる16個です。\n\n「仮装どうする？」「写真撮ろう！」で、友達との準備から当日の一枚まで会話をつなげます。\n\nお菓子や季節のあいさつも、カラフルなキャラと楽しみたい夜に。\nhttps://line.me/S/sticker/37480543",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368505/android/sticker.png?v=1",
       "threads_main_image_sha256": "fddd40708f9818f461ef85a7aba9571a6aa25bb18567b7008d00a2d7f25e0a04",
       "time_reason": "作品の利用場面と既存間隔を照合した翌日配置。昼2枠のみ短縮例外。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae202cbbae3f801a00586c3",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
