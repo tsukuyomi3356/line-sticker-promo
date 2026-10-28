@@ -57,6 +57,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-29:x:37255459",
+      "service": "x",
+      "sticker_id": "37255459",
+      "title": "在宅勤務の家族連絡｜会議・昼食・家事",
+      "text": "在宅勤務中の「今、話しかけて大丈夫？」を減らしたい。「今から会議だよ！」「お昼は家で食べるね」「宅配便お願い！」で、家族へ仕事と暮らしの予定を共有。\nhttps://line.me/S/sticker/37255459",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37255459.jpg",
+      "image_sha256": "fda0af4a41a2e158b4fd4452d69acc79c7a2c83408cf0320093bb6e173bf7ca4",
+      "pattern": "SNS別独自使用場面型",
+      "opener": "在宅勤務中の「今、話しかけて大丈夫？」を減らしたい。「今から会議だよ！」「お昼は家で食べるね」「宅配便お願い！」で、家族へ仕事と暮らしの予定を共有。",
+      "scheduled_at": "2026-10-29T10:40:00+09:00",
+      "state": "attempting",
+      "time_reason": "作品の利用場面と既存間隔を照合した翌日配置。昼2枠のみ短縮例外。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
