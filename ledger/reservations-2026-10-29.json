@@ -282,6 +282,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-10-29:threads:37281072",
+      "service": "threads",
+      "sticker_id": "37281072",
+      "title": "ありがとう｜うさぎの感謝・お礼・返信",
+      "text": "助けてもらった直後ほど、お礼の言葉が短くなりがち。\n\n今日、きちんとありがとうを伝えたい相手はいますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37281072.jpg",
+      "image_sha256": "e120e889e705b65549f9367c8c050507bab46290fa9128e5f62973673854437d",
+      "pattern": "共感・質問親＋用途返信",
+      "opener": "助けてもらった直後ほど、お礼の言葉が短くなりがち。",
+      "scheduled_at": "2026-10-29T12:05:00+09:00",
+      "state": "attempting",
+      "thread_reply": "感謝を場面に合わせて返せる、うさぎのお礼スタンプ24個です。\n\n「手伝ってくれてありがとう」「早い対応ありがとう」など、家族にも仕事仲間にも使える言葉を収録。\n\n短い返事でも、何に感謝したかを添えたいときに使えます。\nhttps://line.me/S/sticker/37281072",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604273/android/sticker.png?v=1",
+      "threads_main_image_sha256": "2e06d5849aa3f606bd11e796048439f2bdcf628b9816b01aacdaebd0a50833ae",
+      "time_reason": "作品の利用場面と既存間隔を照合した翌日配置。昼2枠のみ短縮例外。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
