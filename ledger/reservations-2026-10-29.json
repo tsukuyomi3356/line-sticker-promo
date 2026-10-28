@@ -95,6 +95,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-29:x:37167906",
+      "service": "x",
+      "sticker_id": "37167906",
+      "title": "よかったね・おめでとう｜返信リアクション",
+      "text": "うれしい報告に「よかったね！」、安心した知らせに「無事でよかった！」。お祝いと安堵を同じ言葉で済ませず、相手の状況に合う返事をしたい日に。\nhttps://line.me/S/sticker/37167906",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37167906.jpg",
+      "image_sha256": "0120e47fcdcde209cd40bc072c2ffd7f0f4ba25638a8815071a4249eee3c4948",
+      "pattern": "SNS別独自使用場面型",
+      "opener": "うれしい報告に「よかったね！」、安心した知らせに「無事でよかった！」。お祝いと安堵を同じ言葉で済ませず、相手の状況に合う返事をしたい日に。",
+      "scheduled_at": "2026-10-29T12:35:00+09:00",
+      "state": "attempting",
+      "time_reason": "作品の利用場面と既存間隔を照合した翌日配置。昼2枠のみ短縮例外。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
