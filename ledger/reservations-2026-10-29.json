@@ -1,0 +1,34 @@
+{
+  "date": "2026-10-29",
+  "posts": [
+    {
+      "key": "2026-10-29:x:37281057",
+      "service": "x",
+      "sticker_id": "37281057",
+      "title": "家庭菜園仲間｜水やり・収穫・園芸連絡",
+      "text": "朝のベランダで「水やりしたっけ？」。家族や園芸仲間へ「水やりお願い」「収穫したよ！」を野菜のキャラで共有。育てる楽しみも作業連絡も短く伝えたい日に。\nhttps://line.me/S/sticker/37281057",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37281057.jpg",
+      "image_sha256": "5a70d26b095d6b19adba8f6aa3a7430f47a7d912c414dfb4c1f20fc0ac95fd5d",
+      "pattern": "SNS別独自使用場面型",
+      "opener": "朝のベランダで「水やりしたっけ？」。家族や園芸仲間へ「水やりお願い」「収穫したよ！」を野菜のキャラで共有。育てる楽しみも作業連絡も短く伝えたい日に。",
+      "scheduled_at": "2026-10-29T07:10:00+09:00",
+      "state": "attempting",
+      "time_reason": "作品の利用場面と既存間隔を照合した翌日配置。昼2枠のみ短縮例外。",
+      "timing_fallback": false
+    }
+  ],
+  "analysis_context": {
+    "reference": "data/line-optimization/2026-10-28.json",
+    "decision": "keep_baseline_insufficient_comparable_data",
+    "sources": [
+      "data/line-observations/2026-10-28.json",
+      "ledger/reservations-2026-10-28.json"
+    ],
+    "missing_sources": [
+      "LINE Creators Market差分",
+      "本人SNSの24時間同条件実測"
+    ],
+    "experiments": [],
+    "applied_changes": []
+  }
+}
