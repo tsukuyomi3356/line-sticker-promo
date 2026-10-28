@@ -133,6 +133,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-29:x:37293691",
+      "service": "x",
+      "sticker_id": "37293691",
+      "title": "バンド仲間の連絡｜スタジオ練習・音合わせ",
+      "text": "音合わせの日は、集合から調整まで連絡が増えがち。「スタジオ着いた！」「音量ちょっと下げよう」「録音送るね」をバンド仲間へ。練習前後を一つの作品で共有。\nhttps://line.me/S/sticker/37293691",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37293691.jpg",
+      "image_sha256": "18a19e415c8547881183ef936845b51b388da7cbcb3fd7c7c11c5f641ab833d4",
+      "pattern": "SNS別独自使用場面型",
+      "opener": "音合わせの日は、集合から調整まで連絡が増えがち。「スタジオ着いた！」「音量ちょっと下げよう」「録音送るね」をバンド仲間へ。練習前後を一つの作品で共有。",
+      "scheduled_at": "2026-10-29T16:05:00+09:00",
+      "state": "attempting",
+      "time_reason": "作品の利用場面と既存間隔を照合した翌日配置。昼2枠のみ短縮例外。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
