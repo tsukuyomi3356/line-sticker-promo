@@ -67,6 +67,7 @@ def validate(req):
     check(len(req['products'])==10 and len({p['sticker_id'] for p in req['products']})==10,'Need ten unique products')
     for p in req['products']:
         sid=p['sticker_id']; check(re.fullmatch(r'\d{7,12}',sid),'Invalid product ID')
+        check(p['share_url']=='https://line.me/S/sticker/'+sid,'Sticker share URL mismatch')
         check(p['author_id']=='242076' and p['count'] in (8,16,24),'Invalid metadata')
         for s in EXPECTED:
             t=p['texts'][s]
@@ -77,6 +78,7 @@ def validate(req):
                 check(p['share_url'] not in t and 'https://line.me/S/sticker/' not in t,
                       'Threads parent must not contain the LINE URL')
                 check(reply.splitlines()[-1]==p['share_url'],'Thread reply needs final standalone URL')
+                check(reply.count(p['share_url'])==1 and reply.count('https://')==1,'Reply should have only one URL')
                 check(len(t)<=500 and len(reply)<=500,'Thread element too long')
                 check('\n\n' in t and '\n\n' in reply,'Thread paragraphs need blank lines')
             else:
@@ -189,6 +191,18 @@ def choose_timing(product,service,posts,cid):
         due+=timedelta(minutes=random.randint(5,15))
     return due,'重複除外で用途に合う候補が不足し、当日10件を優先した代替配置: '+str(exception['detail']),True
 
+def build_create_mutation(e,cid):
+    """Create a single, atomic Buffer reservation. No API calls are made here."""
+    fields='text:'+json.dumps(e['text'],ensure_ascii=False)+',channelId:'+json.dumps(cid)+',schedulingType:automatic,mode:customScheduled,dueAt:'+json.dumps(e['scheduled_at'])
+    image='{image:{url:'+json.dumps(e['image_url'])+'}}'
+    if e['service']=='threads' and e.get('thread_reply'):
+        root='{text:'+json.dumps(e['text'],ensure_ascii=False)+',assets:['+image+']}'
+        response='{text:'+json.dumps(e['thread_reply'],ensure_ascii=False)+'}'
+        fields+=',metadata:{threads:{thread:['+root+','+response+']}}'
+    else:
+        fields+=',assets:['+image+']'
+    return 'mutation {createPost(input:{'+fields+'}) {... on PostActionSuccess {post {id text dueAt channelId assets {id mimeType source}}} ... on MutationError {message}}}'
+
 def main():
     req=json.loads(Path(sys.argv[1]).read_text());validate(req)
     mapped=channels(); posts=[]
@@ -270,15 +284,7 @@ def main():
         check(not conflicts(fresh,cid,e['sticker_id'],stamp(e['scheduled_at'])),'Live duplicate/time conflict')
         check(sum(p['channelId']==cid and p['status'] in ('scheduled','sending','buffer') for p in fresh)<10,'Queue became full')
         e['state']='attempting';j['posts'].append(e);persist(j)
-        fields='text:'+json.dumps(e['text'],ensure_ascii=False)+',channelId:'+json.dumps(cid)+',schedulingType:automatic,mode:customScheduled,dueAt:'+json.dumps(e['scheduled_at'])
-        image='{image:{url:'+json.dumps(e['image_url'])+'}}'
-        if e['service']=='threads' and e.get('thread_reply'):
-            root='{text:'+json.dumps(e['text'],ensure_ascii=False)+',assets:['+image+']}'
-            response='{text:'+json.dumps(e['thread_reply'],ensure_ascii=False)+'}'
-            fields+=',metadata:{threads:{thread:['+root+','+response+']}}'
-        else:
-            fields+=',assets:['+image+']'
-        q='mutation {createPost(input:{'+fields+'}) {... on PostActionSuccess {post {id text dueAt channelId assets {id mimeType source}}} ... on MutationError {message}}}'
+        q=build_create_mutation(e,cid)
         try:
             result=gql(q)['createPost'];created=result.get('post')
         except Exception:
