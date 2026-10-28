@@ -213,6 +213,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-10-29:threads:37344350",
+      "service": "threads",
+      "sticker_id": "37344350",
+      "title": "ゴルフコンペ｜幹事・受付・結果連絡・出欠",
+      "text": "ゴルフ当日の朝、集合時間より先に気になるのが受付の場所。\n\n幹事さんへ聞くなら、何を最初に確認しますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37344350.jpg",
+      "image_sha256": "471fa994194f8c5fae454229f9c4134864bb7d13d85d5594961daa4ff8367d07",
+      "pattern": "共感・質問親＋用途返信",
+      "opener": "ゴルフ当日の朝、集合時間より先に気になるのが受付の場所。",
+      "scheduled_at": "2026-10-29T08:20:00+09:00",
+      "state": "attempting",
+      "thread_reply": "ゴルフコンペの幹事と参加者の連絡をまとめた24個です。\n\n「参加受付中です！」「スタート時間確認！」「結果発表します！」を、受付前から表彰まで使い分けられます。\n\n出欠や組み合わせを短く共有したいグループLINEにも。\nhttps://line.me/S/sticker/37344350",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105409/android/sticker.png?v=1",
+      "threads_main_image_sha256": "5c613ecbbbae8c971225b4f23af5579243f5bac4457e491574c55de11272dbaa",
+      "time_reason": "作品の利用場面と既存間隔を照合した翌日配置。昼2枠のみ短縮例外。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
