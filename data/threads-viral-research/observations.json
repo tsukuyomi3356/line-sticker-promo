@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "channel": "line_stickers",
+  "last_updated_jst": null,
+  "description": "LINEスタンプのThreads関連人気投稿。閲覧数やいいね数が出典画面で確認できないデータを人気・バズ事例として登録しない。",
+  "observations": [],
+  "reusable_patterns": [],
+  "usage_notes": "初期状態：検証済み人気投稿なし。投稿作成は既存の基準文を維持する。"
+}
