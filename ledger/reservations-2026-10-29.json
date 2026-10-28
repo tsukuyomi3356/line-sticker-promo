@@ -374,6 +374,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-10-29:threads:37480543",
+      "service": "threads",
+      "sticker_id": "37480543",
+      "title": "ハロウィン｜仮装・お菓子と集合の連絡",
+      "text": "仮装は決まったのに、当日の写真を撮る場所が決まらない。\n\nみんなで撮るなら、どんな背景を選びますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37480543.jpg",
+      "image_sha256": "f1f7a1f29e426e72f933faa01786fe0a94ae8a9829eb568a68687e9ea98a300f",
+      "pattern": "共感・質問親＋用途返信",
+      "opener": "仮装は決まったのに、当日の写真を撮る場所が決まらない。",
+      "scheduled_at": "2026-10-29T19:10:00+09:00",
+      "state": "attempting",
+      "thread_reply": "ハロウィンの相談と集合連絡を送れる16個です。\n\n「仮装どうする？」「写真撮ろう！」で、友達との準備から当日の一枚まで会話をつなげます。\n\nお菓子や季節のあいさつも、カラフルなキャラと楽しみたい夜に。\nhttps://line.me/S/sticker/37480543",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368505/android/sticker.png?v=1",
+      "threads_main_image_sha256": "fddd40708f9818f461ef85a7aba9571a6aa25bb18567b7008d00a2d7f25e0a04",
+      "time_reason": "作品の利用場面と既存間隔を照合した翌日配置。昼2枠のみ短縮例外。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
