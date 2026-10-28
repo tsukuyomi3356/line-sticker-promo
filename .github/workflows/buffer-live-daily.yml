@@ -1,8 +1,5 @@
 name: Common same-day Buffer reservations
 on:
-  push:
-    branches: [feature/safe-daily-promo-20261021]
-    paths: [operations/execute-daily.json]
   workflow_dispatch:
 permissions:
   contents: write
