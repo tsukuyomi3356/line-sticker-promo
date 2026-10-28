@@ -38,6 +38,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-29:x:37300196",
+      "service": "x",
+      "sticker_id": "37300196",
+      "title": "美容師・美容室の連絡｜予約・施術・店内",
+      "text": "美容室の朝は予約確認、施術のヘルプ、備品補充が同時進行。「今日の予約確認します」「カラーのヘルプお願い」「タオル補充お願いします」をスタッフ間で短く共有できます。\nhttps://line.me/S/sticker/37300196",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37300196.jpg",
+      "image_sha256": "08178d11ebf951db9e088e8ec3a16251d8dbb1d0adf670afd98de9f73f86a126",
+      "pattern": "SNS別独自使用場面型",
+      "opener": "美容室の朝は予約確認、施術のヘルプ、備品補充が同時進行。「今日の予約確認します」「カラーのヘルプお願い」「タオル補充お願いします」をスタッフ間で短く共有できます。",
+      "scheduled_at": "2026-10-29T09:30:00+09:00",
+      "state": "attempting",
+      "time_reason": "作品の利用場面と既存間隔を照合した翌日配置。昼2枠のみ短縮例外。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
