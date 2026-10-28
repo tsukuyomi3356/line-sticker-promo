@@ -19,6 +19,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-29:x:37344350",
+      "service": "x",
+      "sticker_id": "37344350",
+      "title": "ゴルフコンペ｜幹事・受付・結果連絡・出欠",
+      "text": "ゴルフコンペの朝は、集合・受付・スタート時間の確認が重なりがち。「参加受付中です！」「スタート時間確認！」を幹事と参加者で共有。結果発表まで使えます。\nhttps://line.me/S/sticker/37344350",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37344350.jpg",
+      "image_sha256": "471fa994194f8c5fae454229f9c4134864bb7d13d85d5594961daa4ff8367d07",
+      "pattern": "SNS別独自使用場面型",
+      "opener": "ゴルフコンペの朝は、集合・受付・スタート時間の確認が重なりがち。「参加受付中です！」「スタート時間確認！」を幹事と参加者で共有。結果発表まで使えます。",
+      "scheduled_at": "2026-10-29T08:20:00+09:00",
+      "state": "attempting",
+      "time_reason": "作品の利用場面と既存間隔を照合した翌日配置。昼2枠のみ短縮例外。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
