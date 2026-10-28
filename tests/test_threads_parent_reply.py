@@ -13,6 +13,7 @@ import buffer_reserve_daily as b
 SID="37582450"
 URL="https://line.me/S/sticker/"+SID
 IMAGE="https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0123456789abcdef0123456789abcdef01234567/stamps/daily-20261029-"+SID+".jpg"
+SINGLE="https://stickershop.line-scdn.net/stickershop/v1/sticker/921853329/android/sticker.png?v=1"
 PARENT="『おつかれさま』なのに渡し方が雑すぎる😂\n\nこういう不器用な優しさ、好き？🤣"
 REPLY="このハシビロコウ、ちゃんとねぎらっているのに動作が毎回おかしい😂\n\n☕「ひと休みして〜」\n🐦「おつかれさま！」\n\n友達や家族に、少し笑えるねぎらいを届ける16個のLINEスタンプ。\n\n"+URL
 
@@ -20,10 +21,10 @@ def product():
     return dict(sticker_id=SID,share_url=URL,product_url="https://store.line.me/stickershop/product/"+SID+"/ja",count=16,image_sha256="abcd",texts={"threads":PARENT,"x":"紹介 "+URL},thread_reply=REPLY,verified_examples={"source":"https://store.line.me/stickershop/product/"+SID+"/ja","image_sha256":"abcd","words":["ひと休みして〜","おつかれさま！"]})
 
 def entry():
-    return dict(service="threads",text=PARENT,thread_reply=REPLY,image_url=IMAGE,scheduled_at="2026-10-29T18:00:00+09:00")
+    return dict(service="threads",text=PARENT,thread_reply=REPLY,image_url=IMAGE,threads_main_image_url=SINGLE,threads_main_image_sha256="abcd",scheduled_at="2026-10-29T18:00:00+09:00")
 
 def scheduled():
-    return dict(text=PARENT,channelId="threads-channel",dueAt=entry()["scheduled_at"],status="scheduled",assets=[],metadata={"threadCount":2,"thread":[{"text":PARENT,"assets":[{"id":"asset-1","mimeType":"image/jpeg","source":IMAGE}]},{"text":REPLY,"assets":[]}]})
+    return dict(text=PARENT,channelId="threads-channel",dueAt=entry()["scheduled_at"],status="scheduled",assets=[],metadata={"threadCount":2,"thread":[{"text":PARENT,"assets":[{"id":"asset-1","mimeType":"image/jpeg","source":IMAGE},{"id":"asset-2","mimeType":"image/png","source":SINGLE}]},{"text":REPLY,"assets":[]}]})
 
 class ThreadSafety(unittest.TestCase):
     def test_parent_and_reply_format(self):
@@ -57,6 +58,8 @@ class ThreadSafety(unittest.TestCase):
         self.assertIn("metadata:{threads:{thread:[",query)
         self.assertIn("assets:[{image:",query)
         self.assertIn("thread_reply",entry())
+        self.assertIn(SINGLE,query)
+        self.assertLess(query.index(IMAGE),query.index(SINGLE))
         self.assertIn(URL,query)
         self.assertEqual(query.count("https://line.me/S/sticker/"),1)
         self.assertNotIn("text:"+b.json.dumps(URL),query)
@@ -71,6 +74,12 @@ class ThreadSafety(unittest.TestCase):
         self.assertFalse(b.verify(wrong,entry(),"threads-channel"))
         wrong=deepcopy(scheduled())
         wrong["metadata"]["thread"][0]["assets"]=[]
+        self.assertFalse(b.verify(wrong,entry(),"threads-channel"))
+        wrong=deepcopy(scheduled())
+        wrong["metadata"]["thread"][0]["assets"].reverse()
+        self.assertFalse(b.verify(wrong,entry(),"threads-channel"))
+        wrong=deepcopy(scheduled())
+        wrong["metadata"]["thread"][0]["assets"]=wrong["metadata"]["thread"][0]["assets"][:1]
         self.assertFalse(b.verify(wrong,entry(),"threads-channel"))
 
     def test_duplicate_check_includes_thread_reply(self):
