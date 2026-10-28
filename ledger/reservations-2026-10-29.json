@@ -236,6 +236,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-10-29:threads:37300196",
+      "service": "threads",
+      "sticker_id": "37300196",
+      "title": "美容師・美容室の連絡｜予約・施術・店内",
+      "text": "予約表、カラーのヘルプ、タオル補充。\n\n美容室の朝は短い連絡が次々。まず誰へ何を伝えますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37300196.jpg",
+      "image_sha256": "08178d11ebf951db9e088e8ec3a16251d8dbb1d0adf670afd98de9f73f86a126",
+      "pattern": "共感・質問親＋用途返信",
+      "opener": "予約表、カラーのヘルプ、タオル補充。",
+      "scheduled_at": "2026-10-29T09:30:00+09:00",
+      "state": "attempting",
+      "thread_reply": "美容室の予約・施術・店内連絡をそろえた24個です。\n\n「今日の予約確認します」「カラーのヘルプお願い」「タオル補充お願いします」を、スタッフ間で簡潔に共有できます。\n\n忙しい時間も、要件が見える一言で連携したいときに。\nhttps://line.me/S/sticker/37300196",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071217/android/sticker.png?v=1",
+      "threads_main_image_sha256": "6e792f4e58d4d18fef13a85bce3a0ee67f68d1fd193b03214f13a755ca2e0d27",
+      "time_reason": "作品の利用場面と既存間隔を照合した翌日配置。昼2枠のみ短縮例外。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
