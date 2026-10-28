@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-28",
+  "sources": [
+    "data/line-observations/2026-10-28.json",
+    "ledger/reservations-2026-10-28.json"
+  ],
+  "missing_sources": [
+    "LINE Creators Market差分",
+    "本人SNSの24時間同条件実測"
+  ],
+  "measured_posts": 0,
+  "groups": [],
+  "decision": "keep_baseline_insufficient_comparable_data",
+  "experiments": [],
+  "daily_counts": {
+    "threads": 10,
+    "x": 10
+  },
+  "sales_policy": "Observed sales remain separate from SNS metrics; no inferred attribution.",
+  "external_policy": "Reuse prior verified examples; no copied text/images or inferred metrics.",
+  "applied_changes": []
+}
