@@ -23,3 +23,9 @@
 - LINEの実行コードは運用ブランチに維持。**デフォルトブランチmainの `.github/workflows/line-nightly-reservation.yml` に23:00 JSTのcronを設置**し、運用ブランチをcheckoutして実行する。Chatは22:40に翌日分 `requests/daily-YYYY-MM-DD.json` と承認済み `operations/execute-daily.json` を用意するだけ。実行ファイル更新によるpush自動予約は停止済み。対象日・承認・リクエストが揃わなければGitHubはBufferを呼ばず安全にスキップする。GitHub cronが遅延し得ることを前提に、readbackで実予約を確認する。
 - エラー時は**対象の再送なし・理由記録・通知**で終了。ユーザーが明示的に承認するまで再実行やコード修正をしない。Bufferの429や重複防止ルールは維持。
 - GitHub Actionsの実行時間は1本20分上限。GitHub Actions自身の実行時間はChatGPT Workの5時間枠には算入されないが、Work操作で監視させない。
+
+## Threads人気投稿分析データの毎日反映（2026-10-29）
+- 実測投稿と再利用する文章パターンの参照先：[data/threads-viral-research/README.md](data/threads-viral-research/README.md)／[observations.json](data/threads-viral-research/observations.json)。現在の初期データは空であり、数値を作らない。
+- **毎晩22:40の通常Chat**が最初に保存データを読み、関連性・根拠・人気（表示1,000以上またはいいね100以上）を確認し、必要に応じて冒頭フックや展開を**独自原稿に**反映。理由と参照URLを残す。例がなければ既存の基本形式を維持。既存予約は変更しない。
+- **Workによるログイン済みThreads調査は単発・手動のみ**。残量が0%の間はWorkを起動しない。事前候補URL最大2件、Workは数値確認だけ、調査結果はChatがGitHubへ保存。投稿予約・GitHubコード修正はWorkにさせない。
+- 単発調査の共通手順：[operations/THREADS_ONE_SHOT_RESEARCH.md](operations/THREADS_ONE_SHOT_RESEARCH.md)。
