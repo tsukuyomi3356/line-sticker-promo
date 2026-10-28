@@ -24,7 +24,7 @@ jobs:
         shell: bash
         run: |
           python - <<'PY' >> "$GITHUB_OUTPUT"
-          import json
+          import json, sys
           from datetime import datetime, timedelta
           from pathlib import Path
           from zoneinfo import ZoneInfo
@@ -40,7 +40,7 @@ jobs:
                       op.get('verify_only') is not True and
                       Path('requests/daily-' + date + '.json').is_file())
           print('ready=' + ('true' if approved else 'false'))
-          print('GATE_READY' if approved else 'SKIP_NO_AUTHORIZED_TOMORROW_PLAN')
+          print('GATE_READY' if approved else 'SKIP_NO_AUTHORIZED_TOMORROW_PLAN', file=sys.stderr)
           PY
       - name: Offline bounded safety checks
         if: steps.gate.outputs.ready == 'true'
