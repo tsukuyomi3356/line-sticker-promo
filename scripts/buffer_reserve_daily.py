@@ -54,10 +54,10 @@ def history(oid, live_channel=None):
         cursor=r['pageInfo']['endCursor']
         check(cursor and cursor not in seen and len(posts)<5000,'Incomplete history')
         seen.add(cursor)
-def ids(text): return set(re.findall(r'(?:sticker/|product/)(\\d+)',text))
+def ids(text): return set(re.findall(r'(?:sticker/|product/)(\d+)',text))
 def post_texts(p):
     meta=p.get('metadata') or {}
-    return '\\n'.join([p.get('text',''),p.get('thread_reply','')]+[e.get('text','') for e in meta.get('thread',[])])
+    return '\n'.join([p.get('text',''),p.get('thread_reply','')]+[e.get('text','') for e in meta.get('thread',[])])
 
 def validate(req):
     at=now()
@@ -78,7 +78,7 @@ def validate(req):
                       'Threads parent must not contain the LINE URL')
                 check(reply.splitlines()[-1]==p['share_url'],'Thread reply needs final standalone URL')
                 check(len(t)<=500 and len(reply)<=500,'Thread element too long')
-                check('\\n\\n' in t and '\\n\\n' in reply,'Thread paragraphs need blank lines')
+                check('\n\n' in t and '\n\n' in reply,'Thread paragraphs need blank lines')
             else:
                 check('https://line.me/S/sticker/'+sid in t,'Missing product URL')
                 check(len(t)<= (140 if s=='x' else 500),'Text too long')
@@ -91,7 +91,7 @@ def validate_post_format(product, service):
     evidence=product.get('verified_examples',{})
     if not reply:
         # Legacy request only; previously scheduled content is unchanged.
-        parts=parent.split('\\n\\n')
+        parts=parent.split('\n\n')
         check(len(parts)==5 and parts[-1]==product['share_url'],'Require four blocks and final standalone URL')
         lines=parts[1].splitlines()
         words=evidence.get('words',[])
@@ -102,13 +102,13 @@ def validate_post_format(product, service):
         return
     check(product['share_url'] not in parent and 'https://line.me/S/sticker/' not in parent,
           'No LINE URL in Threads parent')
-    blocks=parent.split('\\n\\n')
+    blocks=parent.split('\n\n')
     check(2<=len(blocks)<=5 and all(b.strip() for b in blocks),
           'Require readable parent paragraphs')
     check(any('？' in b or '?' in b for b in blocks),
           'Parent should invite a natural reply')
     check(reply.splitlines()[-1]==product['share_url'],'Reply needs standalone final URL')
-    check(len(reply.split('\\n\\n'))>=3 and all(b.strip() for b in reply.split('\\n\\n')),
+    check(len(reply.split('\n\n'))>=3 and all(b.strip() for b in reply.split('\n\n')),
           'Require readable reply paragraphs')
     words=evidence.get('words',[])
     check(2<=len(words)<=3,'Need verified example words')
