@@ -259,6 +259,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-10-29:threads:37255459",
+      "service": "threads",
+      "sticker_id": "37255459",
+      "title": "在宅勤務の家族連絡｜会議・昼食・家事",
+      "text": "在宅勤務中の「今、話しかけて大丈夫？」問題。\n\n会議の合間を家族へ伝えるなら、どの連絡が欲しいですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37255459.jpg",
+      "image_sha256": "fda0af4a41a2e158b4fd4452d69acc79c7a2c83408cf0320093bb6e173bf7ca4",
+      "pattern": "共感・質問親＋用途返信",
+      "opener": "在宅勤務中の「今、話しかけて大丈夫？」問題。",
+      "scheduled_at": "2026-10-29T10:40:00+09:00",
+      "state": "attempting",
+      "thread_reply": "在宅勤務と家族の生活連絡をまとめた24個です。\n\n「今から会議だよ！」「お昼は家で食べるね」「宅配便お願い！」など、仕事を止めずに状況を共有できます。\n\n同じ家にいても予定が見えにくい日に、家事や昼食の相談にも。\nhttps://line.me/S/sticker/37255459",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008905/android/sticker.png?v=1",
+      "threads_main_image_sha256": "93ac81b7ea3755c12e3cf45b79535f175d509744f9801b53efcba41bc1fb31c3",
+      "time_reason": "作品の利用場面と既存間隔を照合した翌日配置。昼2枠のみ短縮例外。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
