@@ -15,3 +15,11 @@
 
 ## 安全性
 `scripts/buffer_reserve_daily.py`が新規Threads親画像2枚と返信1件を検証して送信する。`tests/test_threads_parent_reply.py`は追加した2画像の順序／欠落検査を**Bufferへの実投稿なし**で実施する。GitHubテスト成功は実際のBuffer予約成功ではない。
+
+## 2026-10-28 運用切替：Chatのみ／Work利用禁止（最新）
+- 自動準備は **Chatモードの22:40タスク**。Work／Cloud Browser／Codexへの自動引き継ぎは禁止。必要なログインは利用者のいる夜間に確認し、不可なら未確認として安全停止する。通常Chatの外部操作が利用できない場合は手動実行を求め、Workへ代行しない。
+- 既存の `data/line-observations` / `data/line-optimization`、台帳、公式情報を再利用。新規調査は変更分のみ。LINEと楽天を通じ外部人気投稿の追加確認は**合計最大2件／日**（LINE優先1件）、通常日の再巡回はしない。24時間経過投稿の差分が無ければ `keep_baseline` を完了扱いにする。
+- Chatの作業は候補選定・事実照合・投稿原稿と翌日リクエスト作成まで。**失敗時のGitHubコード修正・テスト繰り返し・自動再予約は禁止**。一回のGitHub本番起動後はBufferのID・本文・画像・日時を必要な範囲で照合し、未予約を明記して終了する。
+- LINE運用ブランチはデフォルトブランチではないため、**GitHub scheduleを運用ブランチへ追加しても定刻起動を保証できない**。翌日分 `requests/daily-YYYY-MM-DD.json` は22:40に準備し、23:00以降に一度だけ `operations/execute-daily.json` を更新して既存のpush起動を利用する。23:00にChatから実行できなければ未予約と報告し、勝手にWorkで継続しない。
+- エラー時は**対象の再送なし・理由記録・通知**で終了。ユーザーが明示的に承認するまで再実行やコード修正をしない。Bufferの429や重複防止ルールは維持。
+- GitHub Actionsの実行時間は1本20分上限。GitHub Actions自身の実行時間はChatGPT Workの5時間枠には算入されないが、Work操作で監視させない。
