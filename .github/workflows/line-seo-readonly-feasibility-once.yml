@@ -8,56 +8,58 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 4
     steps:
-      - name: Check robots and small read-only sample (NO posting, NO credentials)
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install basic browser driver
+        run: python -m pip install -q selenium
+      - name: Browser-rendered search result check (one keyword, read only)
         shell: bash
         run: |
           python - <<'PY'
-          from html.parser import HTMLParser
-          from urllib.request import Request,urlopen
-          from urllib.error import HTTPError,URLError
-          from urllib.parse import quote, urljoin, urlparse
+          import json, shutil, sys, time
           from urllib.robotparser import RobotFileParser
-          import json, re
-          base='https://store.line.me'
+          from urllib.request import urlopen, Request
+          from urllib.parse import quote, urlparse
+          url='https://store.line.me/search/sticker/ja?q='+quote('ありがとう')
           agent='LINESEOFeasibility/1.0 (read-only evaluation)'
-          def get(url,limit=1300000):
-              req=Request(url,headers={'User-Agent':agent,'Accept':'text/html,application/xhtml+xml'})
-              with urlopen(req,timeout=12) as response:
-                  body=response.read(limit+1)
-                  return response.status,response.url,body,response.headers.get('content-type','')
           try:
-              code,returned,body,_=get(base+'/robots.txt',180000)
-              parser=RobotFileParser();parser.parse(body.decode('utf-8','replace').splitlines())
-              print('ROBOTS='+json.dumps({'status':code,'bytes':len(body),'allow_author':parser.can_fetch(agent,base+'/stickershop/author/242076/ja'),'allow_search':parser.can_fetch(agent,base+'/search/sticker/ja?q=abc')}),flush=True)
-          except (HTTPError,URLError,TimeoutError,ValueError) as e:
-              print('ROBOTS_UNCHECKED='+type(e).__name__,flush=True);raise SystemExit(0)
-          class Links(HTMLParser):
-              def __init__(self):super().__init__();self.products=[];self.pages=[]
-              def handle_starttag(self,tag,attrs):
-                  if tag!='a':return
-                  href=dict(attrs).get('href','')
-                  url=urljoin(base,href)
-                  path=urlparse(url).path
-                  if '/stickershop/product/' in path and url not in self.products:self.products.append(url)
-                  if 'page=' in href and href not in self.pages:self.pages.append(href[:160])
-          kw='ありがとう'
-          targets=[('search_broad_keyword',base+'/search/sticker/ja?q='+quote(kw))]
-          for label,url in targets:
-              if not parser.can_fetch(agent,url):
-                  print('PAGE='+json.dumps({'label':label,'result':'ROBOTS_DISALLOW'},ensure_ascii=False),flush=True)
-                  continue
-              try:
-                  status,returned,body,ctype=get(url)
-                  obj=Links();obj.feed(body.decode('utf-8','replace'))
-                  ids=[urlparse(x).path.rsplit('/',2)[-2:] for x in obj.products[:8]]
-                  html=body.decode('utf-8','replace')
-                  samples=re.findall(r'href=[\\"\\\']([^\\"\\\']+)[\\"\\\']',html,re.I)
-                  print('SEARCH_STRUCTURE='+json.dumps({'anchor_hrefs':len(samples),'sample_paths':[urlparse(urljoin(base,x)).path[:85] for x in samples[:12]],'has_embedded_json':'application/json' in html,'has_next_data':'__NEXT_DATA__' in html,'mentions_product_route':'/stickershop/product/' in html,'has_search_heading':'検索結果' in html or 'Search Results' in html},ensure_ascii=False),flush=True)
-                  print('PAGE='+json.dumps({'label':label,'http':status,'bytes':len(body),'content_type':ctype.split(';')[0],'final_host':urlparse(returned).netloc,'product_links':len(obj.products),'first_product_path_segments':ids,'pagination_links':obj.pages[:5],'contains_javascript_disabled':'JavaScriptが無効' in body.decode('utf-8','replace'),'truncated':len(body)>1300000},ensure_ascii=False),flush=True)
-              except HTTPError as e:
-                  print('PAGE='+json.dumps({'label':label,'result':'HTTP_ERROR','status':e.code}),flush=True)
-              except (URLError,TimeoutError,ValueError) as e:
-                  print('PAGE='+json.dumps({'label':label,'result':'NETWORK_OR_PARSE_ERROR','error':type(e).__name__}),flush=True)
+              with urlopen(Request('https://store.line.me/robots.txt',headers={'User-Agent':agent}),timeout=12) as r:
+                  lines=r.read(180000).decode('utf-8','replace').splitlines()
+              rp=RobotFileParser();rp.parse(lines)
+              if not rp.can_fetch(agent,url):
+                  print('ROBOTS_BLOCKS_SEARCH_NO_BROWSER',flush=True);sys.exit(0)
+          except Exception as e:
+              print('ROBOTS_UNKNOWN_NO_BROWSER='+type(e).__name__,flush=True);sys.exit(0)
+          from selenium import webdriver
+          from selenium.webdriver.common.by import By
+          opts=webdriver.ChromeOptions()
+          opts.add_argument('--headless=new')
+          opts.add_argument('--no-sandbox')
+          opts.add_argument('--disable-dev-shm-usage')
+          opts.add_argument('--disable-gpu')
+          opts.add_argument('--window-size=1280,900')
+          browser=None
+          try:
+              print('BROWSER_BIN='+str(shutil.which('google-chrome') is not None),flush=True)
+              print('DRIVER_BIN='+str(shutil.which('chromedriver') is not None),flush=True)
+              browser=webdriver.Chrome(options=opts)
+              browser.set_page_load_timeout(22)
+              browser.get(url)
+              time.sleep(5)
+              links=browser.find_elements(By.CSS_SELECTOR,'a[href*="/stickershop/product/"]')
+              hrefs=[]
+              for e in links:
+                  href=e.get_attribute('href')
+                  if href and href not in hrefs:hrefs.append(href)
+              text=browser.find_element(By.TAG_NAME,'body').text
+              print('RENDERED='+json.dumps({'products':len(hrefs),'first_product_paths':[urlparse(x).path for x in hrefs[:5]],'has_javascript_disabled':'JavaScriptが無効' in text,'body_characters':len(text),'page_title':browser.title[:120],'current_host':urlparse(browser.current_url).hostname,'has_captcha':'captcha' in text.lower(),'has_result_heading':'検索結果' in text},ensure_ascii=False),flush=True)
+          except Exception as e:
+              print('BROWSER_CHECK_FAILED='+type(e).__name__+':'+str(e).splitlines()[0][:150],flush=True)
+          finally:
+              if browser:
+                  try:browser.quit()
+                  except Exception:pass
           PY
