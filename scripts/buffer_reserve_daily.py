@@ -86,6 +86,15 @@ def validate(req):
                 check(len(t)<= (140 if s=='x' else 500),'Text too long')
         image_match=re.fullmatch(r'https://raw\.githubusercontent\.com/tsukuyomi3356/line-sticker-promo-assets/[a-f0-9]{40}/stamps/daily-(\d{8})-'+sid+r'\.jpg',p['image_url'])
         check(image_match is not None and image_match.group(1)<=DAY.replace('-',''),'Require immutable trusted image URL')
+        if DAY >= '2026-10-29':
+            # New Threads posts use the authentic list image on the left and
+            # a verified single sticker from the same product on the right.
+            second=p.get('threads_main_image_url')
+            digest=p.get('threads_main_image_sha256','')
+            check(isinstance(second,str) and second in p.get('official_sources',[]) and second != p['image_url'],
+                  'Require single sticker belonging to the same verified product')
+            check(isinstance(digest,str) and re.fullmatch(r'[a-f0-9]{64}',digest),
+                  'Require checksum of single sticker image')
 def validate_post_format(product, service):
     if service!='threads': return
     parent=product['texts']['threads']
@@ -160,8 +169,12 @@ def verify(p,entry,cid):
         media=thread[0].get('assets') or p.get('assets',[])
     else:
         media=p.get('assets',[])
-    return (len(media)==1 and str(media[0].get('mimeType','')).startswith('image/') and
-            ('image_url' not in entry or media[0].get('source')==entry['image_url']))
+    expected_urls=[entry['image_url']]
+    if entry['service']=='threads' and entry.get('thread_reply') and entry.get('threads_main_image_url'):
+        expected_urls.append(entry['threads_main_image_url'])
+    return (len(media)==len(expected_urls) and
+            all(str(asset.get('mimeType','')).startswith('image/') and
+                asset.get('source')==url for asset,url in zip(media,expected_urls)))
 
 def lunch_pair(a,c):
     a,c=sorted([a,c])
@@ -196,7 +209,10 @@ def build_create_mutation(e,cid):
     fields='text:'+json.dumps(e['text'],ensure_ascii=False)+',channelId:'+json.dumps(cid)+',schedulingType:automatic,mode:customScheduled,dueAt:'+json.dumps(e['scheduled_at'])
     image='{image:{url:'+json.dumps(e['image_url'])+'}}'
     if e['service']=='threads' and e.get('thread_reply'):
-        root='{text:'+json.dumps(e['text'],ensure_ascii=False)+',assets:['+image+']}'
+        assets=[image]
+        if e.get('threads_main_image_url'):
+            assets.append('{image:{url:'+json.dumps(e['threads_main_image_url'])+'}}')
+        root='{text:'+json.dumps(e['text'],ensure_ascii=False)+',assets:['+','.join(assets)+']}'
         response='{text:'+json.dumps(e['thread_reply'],ensure_ascii=False)+'}'
         fields+=',metadata:{threads:{thread:['+root+','+response+']}}'
     else:
@@ -222,6 +238,14 @@ def main():
         with urlopen(p['image_url'],timeout=30) as r:
             blob=r.read(4000001);check(r.status==200 and 'image/jpeg' in r.headers.get('Content-Type','') and 5000<len(blob)<4000000 and blob[:2]==b'\xff\xd8','Invalid public image')
         check(hashlib.sha256(blob).hexdigest()==p['image_sha256'],'Image checksum mismatch')
+        if DAY >= '2026-10-29':
+            second=p['threads_main_image_url']
+            with urlopen(Request(second,headers={'User-Agent':'Mozilla/5.0'}),timeout=30) as response:
+                single=response.read(4000001)
+                check(response.status==200 and response.headers.get('Content-Type','').startswith('image/')
+                      and 1000<len(single)<4000000,'Invalid single sticker image')
+            check(hashlib.sha256(single).hexdigest()==p['threads_main_image_sha256'],
+                  'Single sticker image checksum mismatch')
     j,_=remote_journal()
     # Persist the exact evidence/decision alongside the real reservation journal.
     analysis_day=os.environ.get('ANALYSIS_DATE',DAY)
@@ -265,7 +289,11 @@ def main():
             if due.date().isoformat()!=DAY or due<=now()+timedelta(minutes=10) or (os.environ.get('NEXT_DAY_OPERATION')=='true' and (due.hour,due.minute)>(22,40)) or capacity<=0:continue
             validate_post_format(p,s)
             entry={'key':key,'service':s,'sticker_id':p['sticker_id'],'title':p['title'],'text':p['texts'][s],'image_url':p['image_url'],'image_sha256':p['image_sha256'],'pattern':p['patterns'][s],'opener':p['openers'][s],'scheduled_at':due.isoformat(),'state':'planned'}
-            if s=='threads' and p.get('thread_reply'):entry['thread_reply']=p['thread_reply']
+            if s=='threads' and p.get('thread_reply'):
+                entry['thread_reply']=p['thread_reply']
+                if p.get('threads_main_image_url'):
+                    entry['threads_main_image_url']=p['threads_main_image_url']
+                    entry['threads_main_image_sha256']=p['threads_main_image_sha256']
             entry['time_reason']=time_reason
             entry['timing_fallback']=timing_fallback
             plan.append(entry);capacity-=1
