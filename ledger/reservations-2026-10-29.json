@@ -397,6 +397,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-10-29:threads:37480559",
+      "service": "threads",
+      "sticker_id": "37480559",
+      "title": "〇〇のように14｜ホラーな面白い日常返信",
+      "text": "返信が静かすぎる友達、もしかして幽霊モード？\n\n今夜の自分をホラーで例えるなら、何のようですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37480559.jpg",
+      "image_sha256": "a7b8e715c5008bd95f064a48aa39bd447682aad452262b0fc7254cf31219476b",
+      "pattern": "共感・質問親＋用途返信",
+      "opener": "返信が静かすぎる友達、もしかして幽霊モード？",
+      "scheduled_at": "2026-10-29T21:15:00+09:00",
+      "state": "attempting",
+      "thread_reply": "ホラーな例えで日常へツッコミを入れる「〇〇のように」第14弾、24個です。\n\n「幽霊のようにそっと見守り中」「がいこつのように骨身にしみる…」など、疲れや気配を面白く伝えられます。\n\n怖すぎない冗談で、夜の会話を少し笑わせたいときに。\nhttps://line.me/S/sticker/37480559",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368897/android/sticker.png?v=1",
+      "threads_main_image_sha256": "f76d7586a5ea86d45c23762f7839f519697334dd059e4819c2555368e62e2b8e",
+      "time_reason": "作品の利用場面と既存間隔を照合した翌日配置。昼2枠のみ短縮例外。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
