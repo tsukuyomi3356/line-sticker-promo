@@ -305,6 +305,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-10-29:threads:37167906",
+      "service": "threads",
+      "sticker_id": "37167906",
+      "title": "よかったね・おめでとう｜返信リアクション",
+      "text": "うれしい報告に、すぐ返したいのに言葉が一つ足りない。\n\n「よかったね」の次、どんな一言を添えますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37167906.jpg",
+      "image_sha256": "0120e47fcdcde209cd40bc072c2ffd7f0f4ba25638a8815071a4249eee3c4948",
+      "pattern": "共感・質問親＋用途返信",
+      "opener": "うれしい報告に、すぐ返したいのに言葉が一つ足りない。",
+      "scheduled_at": "2026-10-29T12:35:00+09:00",
+      "state": "attempting",
+      "thread_reply": "うれしい知らせや安心した報告へ返せる16個です。\n\n「よかったね！」「無事でよかった！」など、お祝いと安堵を場面に合わせて伝えられます。\n\n結果報告や退院の連絡など、相手の気持ちに寄り添って返したい会話に。\nhttps://line.me/S/sticker/37167906",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909009/android/sticker.png?v=1",
+      "threads_main_image_sha256": "e06ec343606de79f99042de49dc91b16eac8db8ac7e0ef0b22adb16d6290805f",
+      "time_reason": "作品の利用場面と既存間隔を照合した翌日配置。昼2枠のみ短縮例外。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
