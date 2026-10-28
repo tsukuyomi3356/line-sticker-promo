@@ -145,9 +145,13 @@
       "pattern": "SNS別独自使用場面型",
       "opener": "音合わせの日は、集合から調整まで連絡が増えがち。「スタジオ着いた！」「音量ちょっと下げよう」「録音送るね」をバンド仲間へ。練習前後を一つの作品で共有。",
       "scheduled_at": "2026-10-29T16:05:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "作品の利用場面と既存間隔を照合した翌日配置。昼2枠のみ短縮例外。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae201adb7a8343b74280368",
+      "asset_ids": [
+        null
+      ]
     }
   ],
   "analysis_context": {
