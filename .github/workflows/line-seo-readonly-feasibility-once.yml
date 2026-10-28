@@ -42,10 +42,8 @@ jobs:
                   path=urlparse(url).path
                   if '/stickershop/product/' in path and url not in self.products:self.products.append(url)
                   if 'page=' in href and href not in self.pages:self.pages.append(href[:160])
-          kw='家電のように'
-          targets=[('author',base+'/stickershop/author/242076/ja'),
-                   ('search_page_1',base+'/search/sticker/ja?q='+quote(kw)),
-                   ('search_page_2',base+'/search/sticker/ja?q='+quote(kw)+'&page=2')]
+          kw='ありがとう'
+          targets=[('search_broad_keyword',base+'/search/sticker/ja?q='+quote(kw))]
           for label,url in targets:
               if not parser.can_fetch(agent,url):
                   print('PAGE='+json.dumps({'label':label,'result':'ROBOTS_DISALLOW'},ensure_ascii=False),flush=True)
@@ -54,6 +52,9 @@ jobs:
                   status,returned,body,ctype=get(url)
                   obj=Links();obj.feed(body.decode('utf-8','replace'))
                   ids=[urlparse(x).path.rsplit('/',2)[-2:] for x in obj.products[:8]]
+                  html=body.decode('utf-8','replace')
+                  samples=re.findall(r'href=[\\"\\\']([^\\"\\\']+)[\\"\\\']',html,re.I)
+                  print('SEARCH_STRUCTURE='+json.dumps({'anchor_hrefs':len(samples),'sample_paths':[urlparse(urljoin(base,x)).path[:85] for x in samples[:12]],'has_embedded_json':'application/json' in html,'has_next_data':'__NEXT_DATA__' in html,'mentions_product_route':'/stickershop/product/' in html,'has_search_heading':'検索結果' in html or 'Search Results' in html},ensure_ascii=False),flush=True)
                   print('PAGE='+json.dumps({'label':label,'http':status,'bytes':len(body),'content_type':ctype.split(';')[0],'final_host':urlparse(returned).netloc,'product_links':len(obj.products),'first_product_path_segments':ids,'pagination_links':obj.pages[:5],'contains_javascript_disabled':'JavaScriptが無効' in body.decode('utf-8','replace'),'truncated':len(body)>1300000},ensure_ascii=False),flush=True)
               except HTTPError as e:
                   print('PAGE='+json.dumps({'label':label,'result':'HTTP_ERROR','status':e.code}),flush=True)
