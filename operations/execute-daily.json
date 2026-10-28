@@ -3,5 +3,5 @@
   "next_day": true,
   "write": true,
   "verify_only": false,
-  "note": "2026-10-28 23:00 JST production next-day reservation using request c1594e4e6b7496de882c021fa2ea1e03ec057716."
+  "note": "2026-10-28 23:04 JST production retry after legacy offline fixture update; prior production run failed before Buffer mutation."
 }
