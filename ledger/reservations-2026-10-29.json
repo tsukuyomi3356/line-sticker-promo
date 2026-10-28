@@ -88,9 +88,13 @@
       "pattern": "SNS別独自使用場面型",
       "opener": "助けてもらった直後ほど、お礼が「ありがとう」だけになりがち。「手伝ってくれてありがとう」「早い対応ありがとう」を、うさぎと一緒に具体的に伝えたい日に。",
       "scheduled_at": "2026-10-29T12:05:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "作品の利用場面と既存間隔を照合した翌日配置。昼2枠のみ短縮例外。",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae201704a3ecdea2a697910",
+      "asset_ids": [
+        null
+      ]
     }
   ],
   "analysis_context": {
