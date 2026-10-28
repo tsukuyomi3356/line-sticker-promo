@@ -30,8 +30,9 @@ def gql(q):
     r=buffer_call(q, lambda: http('https://api.buffer.com',{'query':q},os.environ['BUFFER_API_KEY']))
     check(not r.get('errors'),'Buffer GraphQL rejected request')
     return r['data']
+THREAD_META='metadata { ... on ThreadsPostMetadata { threadCount thread { text assets {id mimeType source} } } }'
 def get_post(post_id):
-    return gql('query {post(input:{id:'+json.dumps(post_id)+'}) {id text dueAt channelId status assets {id mimeType source}}}')['post']
+    return gql('query {post(input:{id:'+json.dumps(post_id)+'}) {id text dueAt channelId status assets {id mimeType source} '+THREAD_META+'}}')['post']
 def channels():
     found={s:[] for s in EXPECTED}
     for o in gql('query {account {organizations {id}}}')['account']['organizations']:
@@ -47,13 +48,17 @@ def history(oid, live_channel=None):
         filters=''
         if live_channel:
             filters=',filter:{channelIds:['+json.dumps(live_channel)+']}'
-        q='query {posts('+args+'input:{organizationId:'+json.dumps(oid)+filters+'}) {edges {node {id text dueAt channelId status assets {id mimeType source}}} pageInfo {hasNextPage endCursor}}}'
+        q='query {posts('+args+'input:{organizationId:'+json.dumps(oid)+filters+'}) {edges {node {id text dueAt channelId status assets {id mimeType source} '+THREAD_META+'}} pageInfo {hasNextPage endCursor}}}'
         r=gql(q)['posts']; posts.extend(e['node'] for e in r['edges'])
         if not r['pageInfo']['hasNextPage']: return posts
         cursor=r['pageInfo']['endCursor']
         check(cursor and cursor not in seen and len(posts)<5000,'Incomplete history')
         seen.add(cursor)
-def ids(text): return set(re.findall(r'(?:sticker/|product/)(\d+)',text))
+def ids(text): return set(re.findall(r'(?:sticker/|product/)(\\d+)',text))
+def post_texts(p):
+    meta=p.get('metadata') or {}
+    return '\\n'.join([p.get('text',''),p.get('thread_reply','')]+[e.get('text','') for e in meta.get('thread',[])])
+
 def validate(req):
     at=now()
     night=os.environ.get('NEXT_DAY_OPERATION')=='true'
@@ -65,22 +70,53 @@ def validate(req):
         check(p['author_id']=='242076' and p['count'] in (8,16,24),'Invalid metadata')
         for s in EXPECTED:
             t=p['texts'][s]
-            check('https://line.me/S/sticker/'+sid in t,'Missing product URL')
-            check(len(t)<= (140 if s=='x' else 500),'Text too long')
+            reply=p.get('thread_reply') if s=='threads' else None
+            if s=='threads' and DAY>='2026-10-29':
+                check(isinstance(reply,str) and reply.strip(),'New Threads posts require a reply')
+            if reply:
+                check(p['share_url'] not in t and 'https://line.me/S/sticker/' not in t,
+                      'Threads parent must not contain the LINE URL')
+                check(reply.splitlines()[-1]==p['share_url'],'Thread reply needs final standalone URL')
+                check(len(t)<=500 and len(reply)<=500,'Thread element too long')
+                check('\\n\\n' in t and '\\n\\n' in reply,'Thread paragraphs need blank lines')
+            else:
+                check('https://line.me/S/sticker/'+sid in t,'Missing product URL')
+                check(len(t)<= (140 if s=='x' else 500),'Text too long')
         image_match=re.fullmatch(r'https://raw\.githubusercontent\.com/tsukuyomi3356/line-sticker-promo-assets/[a-f0-9]{40}/stamps/daily-(\d{8})-'+sid+r'\.jpg',p['image_url'])
         check(image_match is not None and image_match.group(1)<=DAY.replace('-',''),'Require immutable trusted image URL')
 def validate_post_format(product, service):
     if service!='threads': return
-    text=product['texts'][service]
-    parts=text.split('\n\n')
-    check(len(parts)==5 and parts[-1]==product['share_url'],'Require four blocks and final standalone URL')
-    lines=parts[1].splitlines()
+    parent=product['texts']['threads']
+    reply=product.get('thread_reply')
     evidence=product.get('verified_examples',{})
+    if not reply:
+        # Legacy request only; previously scheduled content is unchanged.
+        parts=parent.split('\\n\\n')
+        check(len(parts)==5 and parts[-1]==product['share_url'],'Require four blocks and final standalone URL')
+        lines=parts[1].splitlines()
+        words=evidence.get('words',[])
+        check(len(lines) in (2,3) and len(words)==len(lines),'Require 2-3 verified example lines')
+        check(evidence.get('source')==product['product_url'] and evidence.get('image_sha256')==product['image_sha256'],'Example evidence mismatch')
+        check(all(line.endswith('「'+word+'」') and line.index('「')>0 for line,word in zip(lines,words)),'Example words differ from checked images')
+        check(str(product['count']) in parts[2] and ('？' in parts[3] or '?' in parts[3]),'Product count or question missing')
+        return
+    check(product['share_url'] not in parent and 'https://line.me/S/sticker/' not in parent,
+          'No LINE URL in Threads parent')
+    blocks=parent.split('\\n\\n')
+    check(2<=len(blocks)<=5 and all(b.strip() for b in blocks),
+          'Require readable parent paragraphs')
+    check(any('？' in b or '?' in b for b in blocks),
+          'Parent should invite a natural reply')
+    check(reply.splitlines()[-1]==product['share_url'],'Reply needs standalone final URL')
+    check(len(reply.split('\\n\\n'))>=3 and all(b.strip() for b in reply.split('\\n\\n')),
+          'Require readable reply paragraphs')
     words=evidence.get('words',[])
-    check(len(lines) in (2,3) and len(words)==len(lines),'Require 2-3 verified example lines')
-    check(evidence.get('source')==product['product_url'] and evidence.get('image_sha256')==product['image_sha256'],'Example evidence mismatch')
-    check(all(line.endswith('「'+word+'」') and line.index('「')>0 for line,word in zip(lines,words)),'Example words differ from checked images')
-    check(str(product['count']) in parts[2] and ('？' in parts[3] or '?' in parts[3]),'Product count or question missing')
+    check(2<=len(words)<=3,'Need verified example words')
+    check(evidence.get('source')==product['product_url'] and
+          evidence.get('image_sha256')==product['image_sha256'],'Example evidence mismatch')
+    check(all('「'+w+'」' in reply for w in words),'Verified examples missing from reply')
+    check(str(product['count']) in reply,'Count missing from reply')
+    check(len(parent)<=500 and len(reply)<=500,'Thread element too long')
 
 def remote_journal():
     url='https://api.github.com/repos/'+REPO+'/contents/'+JOURNAL
@@ -110,14 +146,28 @@ def persist(j):
             time.sleep(2**attempt)
 
 def verify(p,entry,cid):
-    return p['channelId']==cid and p['text']==entry['text'] and stamp(p['dueAt'])==stamp(entry['scheduled_at']) and p['status']=='scheduled' and len(p.get('assets',[]))==1 and str(p['assets'][0].get('mimeType','')).startswith('image/') and ('image_url' not in entry or p['assets'][0].get('source')==entry['image_url'])
+    basic=(p['channelId']==cid and p['text']==entry['text'] and
+           stamp(p['dueAt'])==stamp(entry['scheduled_at']) and p['status']=='scheduled')
+    if not basic:return False
+    meta=p.get('metadata') or {}
+    if entry.get('thread_reply'):
+        thread=meta.get('thread') or []
+        if meta.get('threadCount')!=2 or len(thread)!=2:return False
+        if thread[0].get('text')!=entry['text'] or thread[1].get('text')!=entry['thread_reply']:return False
+        if thread[1].get('assets'):return False
+        media=thread[0].get('assets') or p.get('assets',[])
+    else:
+        media=p.get('assets',[])
+    return (len(media)==1 and str(media[0].get('mimeType','')).startswith('image/') and
+            ('image_url' not in entry or media[0].get('source')==entry['image_url']))
+
 def lunch_pair(a,c):
     a,c=sorted([a,c])
     return a.date()==c.date() and a.hour==c.hour==12 and 0<=a.minute<=10 and 30<=c.minute<=40
 def conflicts(posts,cid,sid,due):
     for p in posts:
         if p['channelId']!=cid:continue
-        if p['dueAt'] and stamp(p['dueAt']).date()==due.date() and sid in ids(p['text']): return True
+        if p['dueAt'] and stamp(p['dueAt']).date()==due.date() and sid in ids(post_texts(p)): return True
         if p['status'] in ('scheduled','sent','sending','buffer') and p['dueAt'] and abs((stamp(p['dueAt'])-due).total_seconds())<3600 and not lunch_pair(stamp(p['dueAt']),due):return True
     return False
 def choose_timing(product,service,posts,cid):
@@ -176,7 +226,7 @@ def main():
     for e in j['posts']:
         matches=[p for p in posts if (p['id']==e.get('post_id') or
                  (not e.get('post_id') and e['state'] in ('attempting','unknown') and verify(p,e,mapped[e['service']][1])))
-                 and p['channelId']==mapped[e['service']][1] and p['text']==e['text'] and (verify(p,e,mapped[e['service']][1]) or (p['status']=='sent' and e['state']=='verified' and len(p.get('assets',[]))==1 and str(p['assets'][0].get('mimeType','')).startswith('image/')))]
+                 and p['channelId']==mapped[e['service']][1] and p['text']==e['text'] and (verify(p,e,mapped[e['service']][1]) or (p['status']=='sent' and e['state']=='verified' and (len(p.get('assets',[]))==1 or bool((p.get('metadata') or {}).get('thread')))))]
         if len(matches)==1:
             e.update(state='verified',post_id=matches[0]['id'])
             persist(j)
@@ -195,12 +245,13 @@ def main():
         for p in req['products']:
             key=DAY+':'+s+':'+p['sticker_id']
             if any(e['key']==key for e in j['posts']):continue
-            if any(x['channelId']==cid and x.get('dueAt') and stamp(x['dueAt']).date().isoformat()==DAY and p['sticker_id'] in ids(x['text']) for x in posts):continue
-            planned_posts=[{'id':x['key'],'channelId':cid,'status':'scheduled','dueAt':x['scheduled_at'],'text':x['text']} for x in plan if x['service']==s]
+            if any(x['channelId']==cid and x.get('dueAt') and stamp(x['dueAt']).date().isoformat()==DAY and p['sticker_id'] in ids(post_texts(x)) for x in posts):continue
+            planned_posts=[{'id':x['key'],'channelId':cid,'status':'scheduled','dueAt':x['scheduled_at'],'text':x['text'],'thread_reply':x.get('thread_reply','')} for x in plan if x['service']==s]
             due,time_reason,timing_fallback=choose_timing(p,s,posts+planned_posts,cid)
             if due.date().isoformat()!=DAY or due<=now()+timedelta(minutes=10) or (os.environ.get('NEXT_DAY_OPERATION')=='true' and (due.hour,due.minute)>(22,40)) or capacity<=0:continue
             validate_post_format(p,s)
             entry={'key':key,'service':s,'sticker_id':p['sticker_id'],'title':p['title'],'text':p['texts'][s],'image_url':p['image_url'],'image_sha256':p['image_sha256'],'pattern':p['patterns'][s],'opener':p['openers'][s],'scheduled_at':due.isoformat(),'state':'planned'}
+            if s=='threads' and p.get('thread_reply'):entry['thread_reply']=p['thread_reply']
             entry['time_reason']=time_reason
             entry['timing_fallback']=timing_fallback
             plan.append(entry);capacity-=1
@@ -219,7 +270,15 @@ def main():
         check(not conflicts(fresh,cid,e['sticker_id'],stamp(e['scheduled_at'])),'Live duplicate/time conflict')
         check(sum(p['channelId']==cid and p['status'] in ('scheduled','sending','buffer') for p in fresh)<10,'Queue became full')
         e['state']='attempting';j['posts'].append(e);persist(j)
-        q='mutation {createPost(input:{text:'+json.dumps(e['text'],ensure_ascii=False)+',channelId:'+json.dumps(cid)+',schedulingType:automatic,mode:customScheduled,dueAt:'+json.dumps(e['scheduled_at'])+',assets:[{image:{url:'+json.dumps(e['image_url'])+'}}]}) {... on PostActionSuccess {post {id text dueAt channelId assets {id mimeType source}}} ... on MutationError {message}}}'
+        fields='text:'+json.dumps(e['text'],ensure_ascii=False)+',channelId:'+json.dumps(cid)+',schedulingType:automatic,mode:customScheduled,dueAt:'+json.dumps(e['scheduled_at'])
+        image='{image:{url:'+json.dumps(e['image_url'])+'}}'
+        if e['service']=='threads' and e.get('thread_reply'):
+            root='{text:'+json.dumps(e['text'],ensure_ascii=False)+',assets:['+image+']}'
+            response='{text:'+json.dumps(e['thread_reply'],ensure_ascii=False)+'}'
+            fields+=',metadata:{threads:{thread:['+root+','+response+']}}'
+        else:
+            fields+=',assets:['+image+']'
+        q='mutation {createPost(input:{'+fields+'}) {... on PostActionSuccess {post {id text dueAt channelId assets {id mimeType source}}} ... on MutationError {message}}}'
         try:
             result=gql(q)['createPost'];created=result.get('post')
         except Exception:
