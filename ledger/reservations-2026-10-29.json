@@ -114,6 +114,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-29:x:37167924",
+      "service": "x",
+      "sticker_id": "37167924",
+      "title": "編み物・ニッター｜毛糸の進捗・相談連絡",
+      "text": "編み物は静かな趣味なのに、分からない一目だけ急に大事件。「ここまで編めた！」「ここ教えて〜」をニッター仲間へ。完成前の進捗も相談も気軽に共有できます。\nhttps://line.me/S/sticker/37167924",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37167924.jpg",
+      "image_sha256": "dd8d9b730add5a40ba972845eb8eeeb1c4924502826aad1cb033e12c5bbcd4d9",
+      "pattern": "SNS別独自使用場面型",
+      "opener": "編み物は静かな趣味なのに、分からない一目だけ急に大事件。「ここまで編めた！」「ここ教えて〜」をニッター仲間へ。完成前の進捗も相談も気軽に共有できます。",
+      "scheduled_at": "2026-10-29T14:10:00+09:00",
+      "state": "attempting",
+      "time_reason": "作品の利用場面と既存間隔を照合した翌日配置。昼2枠のみ短縮例外。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
