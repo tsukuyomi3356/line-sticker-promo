@@ -190,6 +190,24 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-29:threads:37281057",
+      "service": "threads",
+      "sticker_id": "37281057",
+      "title": "家庭菜園仲間｜水やり・収穫・園芸連絡",
+      "text": "朝、ベランダを見て「水やりしたっけ？」。\n\n家族で育てると、担当より記憶の共有が難しいですよね。今日は誰が見ますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37281057.jpg",
+      "image_sha256": "5a70d26b095d6b19adba8f6aa3a7430f47a7d912c414dfb4c1f20fc0ac95fd5d",
+      "pattern": "共感・質問親＋用途返信",
+      "opener": "朝、ベランダを見て「水やりしたっけ？」。",
+      "scheduled_at": "2026-10-29T07:10:00+09:00",
+      "state": "attempting",
+      "thread_reply": "家庭菜園の小さな連絡を、やわらかく送れる16個です。\n\n「水やりお願い」「収穫したよ！」など、家族や園芸仲間へ進み具合を伝えたい場面に使えます。\n\n朝の確認から収穫の報告まで、野菜のキャラが会話をつなぎます。\nhttps://line.me/S/sticker/37281057",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603953/android/sticker.png?v=1",
+      "threads_main_image_sha256": "797f6d9ea7cc318e222942e3b28a7cb6ac571d6b15dca87a65b3853fcc914523",
+      "time_reason": "作品の利用場面と既存間隔を照合した翌日配置。昼2枠のみ短縮例外。",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
