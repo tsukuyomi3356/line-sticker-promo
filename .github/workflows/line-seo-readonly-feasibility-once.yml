@@ -1,0 +1,62 @@
+name: LINE STORE SEO read-only feasibility (one-shot)
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/line-seo-readonly-feasibility-once.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check robots and small read-only sample (NO posting, NO credentials)
+        shell: bash
+        run: |
+          python - <<'PY'
+          from html.parser import HTMLParser
+          from urllib.request import Request,urlopen
+          from urllib.error import HTTPError,URLError
+          from urllib.parse import quote, urljoin, urlparse
+          from urllib.robotparser import RobotFileParser
+          import json, re
+          base='https://store.line.me'
+          agent='LINESEOFeasibility/1.0 (read-only evaluation)'
+          def get(url,limit=1300000):
+              req=Request(url,headers={'User-Agent':agent,'Accept':'text/html,application/xhtml+xml'})
+              with urlopen(req,timeout=12) as response:
+                  body=response.read(limit+1)
+                  return response.status,response.url,body,response.headers.get('content-type','')
+          try:
+              code,returned,body,_=get(base+'/robots.txt',180000)
+              parser=RobotFileParser();parser.parse(body.decode('utf-8','replace').splitlines())
+              print('ROBOTS='+json.dumps({'status':code,'bytes':len(body),'allow_author':parser.can_fetch(agent,base+'/stickershop/author/242076/ja'),'allow_search':parser.can_fetch(agent,base+'/search/sticker/ja?q=abc')}),flush=True)
+          except (HTTPError,URLError,TimeoutError,ValueError) as e:
+              print('ROBOTS_UNCHECKED='+type(e).__name__,flush=True);raise SystemExit(0)
+          class Links(HTMLParser):
+              def __init__(self):super().__init__();self.products=[];self.pages=[]
+              def handle_starttag(self,tag,attrs):
+                  if tag!='a':return
+                  href=dict(attrs).get('href','')
+                  url=urljoin(base,href)
+                  path=urlparse(url).path
+                  if '/stickershop/product/' in path and url not in self.products:self.products.append(url)
+                  if 'page=' in href and href not in self.pages:self.pages.append(href[:160])
+          kw='家電のように'
+          targets=[('author',base+'/stickershop/author/242076/ja'),
+                   ('search_page_1',base+'/search/sticker/ja?q='+quote(kw)),
+                   ('search_page_2',base+'/search/sticker/ja?q='+quote(kw)+'&page=2')]
+          for label,url in targets:
+              if not parser.can_fetch(agent,url):
+                  print('PAGE='+json.dumps({'label':label,'result':'ROBOTS_DISALLOW'},ensure_ascii=False),flush=True)
+                  continue
+              try:
+                  status,returned,body,ctype=get(url)
+                  obj=Links();obj.feed(body.decode('utf-8','replace'))
+                  ids=[urlparse(x).path.rsplit('/',2)[-2:] for x in obj.products[:8]]
+                  print('PAGE='+json.dumps({'label':label,'http':status,'bytes':len(body),'content_type':ctype.split(';')[0],'final_host':urlparse(returned).netloc,'product_links':len(obj.products),'first_product_path_segments':ids,'pagination_links':obj.pages[:5],'contains_javascript_disabled':'JavaScriptが無効' in body.decode('utf-8','replace'),'truncated':len(body)>1300000},ensure_ascii=False),flush=True)
+              except HTTPError as e:
+                  print('PAGE='+json.dumps({'label':label,'result':'HTTP_ERROR','status':e.code}),flush=True)
+              except (URLError,TimeoutError,ValueError) as e:
+                  print('PAGE='+json.dumps({'label':label,'result':'NETWORK_OR_PARSE_ERROR','error':type(e).__name__}),flush=True)
+          PY
