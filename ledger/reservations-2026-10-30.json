@@ -351,6 +351,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-10-30:threads:37545575",
+      "service": "threads",
+      "sticker_id": "37545575",
+      "title": "ど忘れ・ひらめき｜電球くんの面白い反応",
+      "text": "名前が出てこなくてモヤモヤ。\n\n誰かの一言で急に思い出す瞬間、ありますよね。ひらめくと声が出る派ですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37545575.jpg",
+      "image_sha256": "4033bbec5338b578f898b7ff54c3aedc79b3dc9a882948aefcd1df884a57b8bd",
+      "pattern": "共感・質問親＋用途返信",
+      "opener": "名前が出てこなくてモヤモヤ。",
+      "scheduled_at": "2026-10-30T18:25:00+09:00",
+      "state": "attempting",
+      "thread_reply": "ど忘れからひらめきまで、電球くんの反応で伝えるスタンプです。\n\n「あれ何だっけ？」\n「それだ！」\n\n会話の途中の思い出し・気づきの返信に。 全16種類。\n\nhttps://line.me/S/sticker/37545575",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947657/android/sticker.png?v=1",
+      "threads_main_image_sha256": "ddd22460b666923d0cd41791f30cce4f6e0d2295ab06d5e7b098fd6821b41518",
+      "time_reason": "午後のど忘れ・ひらめきの共有に合わせる",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
