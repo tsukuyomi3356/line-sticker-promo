@@ -452,11 +452,11 @@
         "checked": "2026-10-27",
         "method": "公式全画像を収録順に一覧化し目視照合"
       },
-      "threads_main_image_url": null,
-      "threads_main_image_sha256": null,
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368505/android/sticker.png?v=1",
+      "threads_main_image_sha256": "fddd40708f9818f461ef85a7aba9571a6aa25bb18567b7008d00a2d7f25e0a04",
       "ready": false,
       "approved": false,
-      "hold_reason": "single_sticker_sha256_not_verified",
+      "hold_reason": "consecutive_day_repromotion_requires_selection_review",
       "x_length": 82
     },
     {
@@ -509,11 +509,11 @@
         "checked": "2026-10-27",
         "method": "公式全画像を収録順に一覧化し目視照合"
       },
-      "threads_main_image_url": null,
-      "threads_main_image_sha256": null,
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368897/android/sticker.png?v=1",
+      "threads_main_image_sha256": "f76d7586a5ea86d45c23762f7839f519697334dd059e4819c2555368e62e2b8e",
       "ready": false,
       "approved": false,
-      "hold_reason": "single_sticker_sha256_not_verified",
+      "hold_reason": "consecutive_day_repromotion_requires_selection_review",
       "x_length": 94
     }
   ]
