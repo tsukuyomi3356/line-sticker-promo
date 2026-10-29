@@ -236,6 +236,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-10-30:threads:37545584",
+      "service": "threads",
+      "sticker_id": "37545584",
+      "title": "〇〇のように17｜海の生き物の面白い例え",
+      "text": "返事を考えていたら、気持ちだけ海の中を漂っている。\n\n今日はふわふわ？ それとも貝みたいに無言になりたい日？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37545584.jpg",
+      "image_sha256": "6ec8fa79e60dfbd680bfd2c8a534a165c986422d9ef09550a4242aa9d0f88af0",
+      "pattern": "共感・質問親＋用途返信",
+      "opener": "返事を考えていたら、気持ちだけ海の中を漂っている。",
+      "scheduled_at": "2026-10-30T09:30:00+09:00",
+      "state": "attempting",
+      "thread_reply": "海の生き物にたとえて今の気分を返せるスタンプです。\n\n「クラゲのようにふわふわしてる」\n「貝のようにだんまり中」\n\n友達との気軽な雑談やリアクションに。 全16種類。\n\nhttps://line.me/S/sticker/37545584",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947833/android/sticker.png?v=1",
+      "threads_main_image_sha256": "8d26612e40734cdfab5635b5a59f643943e1bef9971f28e125c66adba85ca398",
+      "time_reason": "午前中の友人への気軽な返信に合わせる",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
