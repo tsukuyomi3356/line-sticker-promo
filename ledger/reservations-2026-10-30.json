@@ -38,6 +38,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-30:x:37545584",
+      "service": "x",
+      "sticker_id": "37545584",
+      "title": "〇〇のように17｜海の生き物の面白い例え",
+      "text": "海の生き物にたとえて今の気分を返せるスタンプです。「クラゲのようにふわふわしてる」「貝のようにだんまり中」\nhttps://line.me/S/sticker/37545584",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37545584.jpg",
+      "image_sha256": "6ec8fa79e60dfbd680bfd2c8a534a165c986422d9ef09550a4242aa9d0f88af0",
+      "pattern": "用途紹介",
+      "opener": "海の生き物にたとえて今の気分を返せるスタンプです。「クラゲのようにふわふわしてる」「貝のようにだんまり中」",
+      "scheduled_at": "2026-10-30T09:30:00+09:00",
+      "state": "attempting",
+      "time_reason": "午前中の友人への気軽な返信に合わせる",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
