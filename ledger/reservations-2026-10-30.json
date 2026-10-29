@@ -213,6 +213,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-10-30:threads:37554954",
+      "service": "threads",
+      "sticker_id": "37554954",
+      "title": "ママからパパへ｜育児のお願い・連絡",
+      "text": "朝の育児、お願いすることも感謝することもいっぱい。\n\n短いひと言でも気持ちが伝わると助かる。家族への連絡、どうしていますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37554954.jpg",
+      "image_sha256": "b654fb521a8b700e355b4ffd96624effa8b4cc050bb41947a22454eb9414dd43",
+      "pattern": "共感・質問親＋用途返信",
+      "opener": "朝の育児、お願いすることも感謝することもいっぱい。",
+      "scheduled_at": "2026-10-30T08:20:00+09:00",
+      "state": "attempting",
+      "thread_reply": "ママからパパへの育児のお願いと、お礼を伝えるスタンプです。\n\n「次のミルクお願いね！」\n「交代ありがとう助かった！」\n\n忙しい時間の育児分担や交代の連絡に。 全16種類。\n\nhttps://line.me/S/sticker/37554954",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174705/android/sticker.png?v=1",
+      "threads_main_image_sha256": "df1eb4a9650a99ce7a414ee8e28b3285aed9fc3689778f37d78605c2382f6617",
+      "time_reason": "朝の育児分担や交代連絡に合わせる",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
