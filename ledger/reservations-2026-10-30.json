@@ -152,6 +152,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-30:x:37480543",
+      "service": "x",
+      "sticker_id": "37480543",
+      "title": "ハロウィン｜仮装・お菓子と集合の連絡",
+      "text": "仮装・お菓子・集合などハロウィンの連絡に使えるスタンプです。「仮装どうする？」「写真撮ろう！」\nhttps://line.me/S/sticker/37480543",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37480543.jpg",
+      "image_sha256": "f1f7a1f29e426e72f933faa01786fe0a94ae8a9829eb568a68687e9ea98a300f",
+      "pattern": "用途紹介",
+      "opener": "仮装・お菓子・集合などハロウィンの連絡に使えるスタンプです。「仮装どうする？」「写真撮ろう！」",
+      "scheduled_at": "2026-10-30T19:45:00+09:00",
+      "state": "attempting",
+      "time_reason": "翌日のハロウィン準備・集合相談に合わせた前夜の再紹介",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
