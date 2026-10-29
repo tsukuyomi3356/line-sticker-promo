@@ -164,9 +164,13 @@
       "pattern": "用途紹介",
       "opener": "仮装・お菓子・集合などハロウィンの連絡に使えるスタンプです。「仮装どうする？」「写真撮ろう！」",
       "scheduled_at": "2026-10-30T19:45:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "翌日のハロウィン準備・集合相談に合わせた前夜の再紹介",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae37bcc3361c982e45d373f",
+      "asset_ids": [
+        null
+      ]
     }
   ],
   "analysis_context": {
