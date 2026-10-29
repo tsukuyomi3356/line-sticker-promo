@@ -183,9 +183,13 @@
       "pattern": "用途紹介",
       "opener": "ホラーなものにたとえて日常の気分を返せるスタンプです。「幽霊のようにそっと見守り中」「がいこつのように骨身にしみる…」",
       "scheduled_at": "2026-10-30T21:10:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "夜の友達との雑談で使うホラーな返信として再紹介",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae37be6d0477c3f9f6c1a3e",
+      "asset_ids": [
+        null
+      ]
     }
   ],
   "analysis_context": {
