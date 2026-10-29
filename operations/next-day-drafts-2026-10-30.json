@@ -1,0 +1,520 @@
+{
+  "date": "2026-10-30",
+  "prepared_from_saved_sources_on": "2026-10-29",
+  "status": "draft_only_do_not_schedule",
+  "reason": "Eight older products lack verified single-sticker SHA256; remaining two are consecutive-day re-promotions. No unverified assets or approval flags fabricated.",
+  "analysis_decision": "keep_baseline",
+  "viral_reference_status": "no_verified_examples",
+  "target": {
+    "threads": 10,
+    "x": 10
+  },
+  "products": [
+    {
+      "sticker_id": "37554995",
+      "title": "農家の収穫・選果・出荷｜作業連絡",
+      "count": 24,
+      "scheduled_at": "2026-10-30T07:10:00+09:00",
+      "texts": {
+        "threads": "畑の朝は、作業が始まると長文を打つ余裕がない。\n\n進み具合をひと言で伝えたいとき、どんな連絡が一番助かりますか？",
+        "x": "収穫から出荷までの作業連絡を短く伝えるスタンプです。「これから収穫始めます！」「本日の出荷完了です！」\nhttps://line.me/S/sticker/37554995"
+      },
+      "thread_reply": "収穫から出荷までの作業連絡を短く伝えるスタンプです。\n\n「これから収穫始めます！」\n「本日の出荷完了です！」\n\n農作業の開始・完了を仲間に知らせるときに。 全24種類。\n\nhttps://line.me/S/sticker/37554995",
+      "source_request": "2026-10-27",
+      "share_url": "https://line.me/S/sticker/37554995",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37554995.jpg",
+      "image_sha256": "f588055b6a2048945fd51e09d59097dd4b3fdf9900579c233038f5f9db7bf13b",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175513/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175514/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175515/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175516/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175517/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175518/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175519/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175520/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175521/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175522/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175523/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175524/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175525/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175526/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175527/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175528/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175529/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175530/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175531/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175532/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175533/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175534/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175535/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175536/android/sticker.png?v=1"
+      ],
+      "verified_examples": {
+        "words": [
+          "これから収穫始めます！",
+          "本日の出荷完了です！"
+        ],
+        "source": "https://store.line.me/stickershop/product/37554995/ja",
+        "image_sha256": "f588055b6a2048945fd51e09d59097dd4b3fdf9900579c233038f5f9db7bf13b",
+        "checked": "2026-10-27",
+        "method": "公式全画像を収録順に一覧化し目視照合"
+      },
+      "threads_main_image_url": null,
+      "threads_main_image_sha256": null,
+      "ready": false,
+      "approved": false,
+      "hold_reason": "single_sticker_sha256_not_verified",
+      "x_length": 86
+    },
+    {
+      "sticker_id": "37554954",
+      "title": "ママからパパへ｜育児のお願い・連絡",
+      "count": 16,
+      "scheduled_at": "2026-10-30T08:20:00+09:00",
+      "texts": {
+        "threads": "朝の育児、お願いすることも感謝することもいっぱい。\n\n短いひと言でも気持ちが伝わると助かる。家族への連絡、どうしていますか？",
+        "x": "ママからパパへの育児のお願いと、お礼を伝えるスタンプです。「次のミルクお願いね！」「交代ありがとう助かった！」\nhttps://line.me/S/sticker/37554954"
+      },
+      "thread_reply": "ママからパパへの育児のお願いと、お礼を伝えるスタンプです。\n\n「次のミルクお願いね！」\n「交代ありがとう助かった！」\n\n忙しい時間の育児分担や交代の連絡に。 全16種類。\n\nhttps://line.me/S/sticker/37554954",
+      "source_request": "2026-10-27",
+      "share_url": "https://line.me/S/sticker/37554954",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37554954.jpg",
+      "image_sha256": "b654fb521a8b700e355b4ffd96624effa8b4cc050bb41947a22454eb9414dd43",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174705/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174706/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174707/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174708/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174709/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174710/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174711/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174712/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174713/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174714/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174715/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174716/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174717/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174718/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174719/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174720/android/sticker.png?v=1"
+      ],
+      "verified_examples": {
+        "words": [
+          "次のミルクお願いね！",
+          "交代ありがとう助かった！"
+        ],
+        "source": "https://store.line.me/stickershop/product/37554954/ja",
+        "image_sha256": "b654fb521a8b700e355b4ffd96624effa8b4cc050bb41947a22454eb9414dd43",
+        "checked": "2026-10-27",
+        "method": "公式全画像を収録順に一覧化し目視照合"
+      },
+      "threads_main_image_url": null,
+      "threads_main_image_sha256": null,
+      "ready": false,
+      "approved": false,
+      "hold_reason": "single_sticker_sha256_not_verified",
+      "x_length": 90
+    },
+    {
+      "sticker_id": "37545584",
+      "title": "〇〇のように17｜海の生き物の面白い例え",
+      "count": 16,
+      "scheduled_at": "2026-10-30T09:30:00+09:00",
+      "texts": {
+        "threads": "返事を考えていたら、気持ちだけ海の中を漂っている。\n\n今日はふわふわ？ それとも貝みたいに無言になりたい日？",
+        "x": "海の生き物にたとえて今の気分を返せるスタンプです。「クラゲのようにふわふわしてる」「貝のようにだんまり中」\nhttps://line.me/S/sticker/37545584"
+      },
+      "thread_reply": "海の生き物にたとえて今の気分を返せるスタンプです。\n\n「クラゲのようにふわふわしてる」\n「貝のようにだんまり中」\n\n友達との気軽な雑談やリアクションに。 全16種類。\n\nhttps://line.me/S/sticker/37545584",
+      "source_request": "2026-10-27",
+      "share_url": "https://line.me/S/sticker/37545584",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37545584.jpg",
+      "image_sha256": "6ec8fa79e60dfbd680bfd2c8a534a165c986422d9ef09550a4242aa9d0f88af0",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947833/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947834/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947835/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947836/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947837/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947838/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947839/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947840/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947841/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947842/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947843/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947844/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947845/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947846/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947847/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947848/android/sticker.png?v=1"
+      ],
+      "verified_examples": {
+        "words": [
+          "クラゲのようにふわふわしてる",
+          "貝のようにだんまり中"
+        ],
+        "source": "https://store.line.me/stickershop/product/37545584/ja",
+        "image_sha256": "6ec8fa79e60dfbd680bfd2c8a534a165c986422d9ef09550a4242aa9d0f88af0",
+        "checked": "2026-10-27",
+        "method": "公式全画像を収録順に一覧化し目視照合"
+      },
+      "threads_main_image_url": null,
+      "threads_main_image_sha256": null,
+      "ready": false,
+      "approved": false,
+      "hold_reason": "single_sticker_sha256_not_verified",
+      "x_length": 88
+    },
+    {
+      "sticker_id": "37545580",
+      "title": "こっそり相談｜内緒の話・聞いてほしい",
+      "count": 16,
+      "scheduled_at": "2026-10-30T10:40:00+09:00",
+      "texts": {
+        "threads": "相談したいことがあるのに、最初のひと言が難しい。\n\nいきなり本題に入るより、まず聞いてもらう派ですか？",
+        "x": "相談の切り出しや内緒の話に使えるスタンプです。「ちょっと相談いい？」「内緒で聞いて」\nhttps://line.me/S/sticker/37545580"
+      },
+      "thread_reply": "相談の切り出しや内緒の話に使えるスタンプです。\n\n「ちょっと相談いい？」\n「内緒で聞いて」\n\n友達や身近な人にそっと話しかけたいときに。 全16種類。\n\nhttps://line.me/S/sticker/37545580",
+      "source_request": "2026-10-27",
+      "share_url": "https://line.me/S/sticker/37545580",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37545580.jpg",
+      "image_sha256": "5e5269c2d46adc6085a246ff01df5a0767a99470bdfe3a1689a81994a6b48258",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947769/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947770/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947771/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947772/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947773/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947774/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947775/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947776/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947777/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947778/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947779/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947780/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947781/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947782/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947783/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947784/android/sticker.png?v=1"
+      ],
+      "verified_examples": {
+        "words": [
+          "ちょっと相談いい？",
+          "内緒で聞いて"
+        ],
+        "source": "https://store.line.me/stickershop/product/37545580/ja",
+        "image_sha256": "5e5269c2d46adc6085a246ff01df5a0767a99470bdfe3a1689a81994a6b48258",
+        "checked": "2026-10-27",
+        "method": "公式全画像を収録順に一覧化し目視照合"
+      },
+      "threads_main_image_url": null,
+      "threads_main_image_sha256": null,
+      "ready": false,
+      "approved": false,
+      "hold_reason": "single_sticker_sha256_not_verified",
+      "x_length": 77
+    },
+    {
+      "sticker_id": "37554947",
+      "title": "じわじわ笑う返事｜面白い日常リアクション",
+      "count": 16,
+      "scheduled_at": "2026-10-30T12:05:00+09:00",
+      "texts": {
+        "threads": "さっきは平気だったのに、友達の一言が今になってじわじわ面白い。\n\n後から笑いが来るタイプですか？",
+        "x": "笑いがこみ上げる気持ちを表情で返すスタンプです。「じわじわ来た…笑」「ちょっと待って笑う！」\nhttps://line.me/S/sticker/37554947"
+      },
+      "thread_reply": "笑いがこみ上げる気持ちを表情で返すスタンプです。\n\n「じわじわ来た…笑」\n「ちょっと待って笑う！」\n\n友達との雑談で笑いを共有したいときに。 全16種類。\n\nhttps://line.me/S/sticker/37554947",
+      "source_request": "2026-10-27",
+      "share_url": "https://line.me/S/sticker/37554947",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37554947.jpg",
+      "image_sha256": "99d79f10e92abe74f7283229139c11248ad8a28c4e17952cb1e4c150d78e09f4",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174481/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174482/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174483/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174484/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174485/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174486/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174487/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174488/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174489/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174490/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174491/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174492/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174493/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174494/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174495/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174496/android/sticker.png?v=1"
+      ],
+      "verified_examples": {
+        "words": [
+          "じわじわ来た…笑",
+          "ちょっと待って笑う！"
+        ],
+        "source": "https://store.line.me/stickershop/product/37554947/ja",
+        "image_sha256": "99d79f10e92abe74f7283229139c11248ad8a28c4e17952cb1e4c150d78e09f4",
+        "checked": "2026-10-27",
+        "method": "公式全画像を収録順に一覧化し目視照合"
+      },
+      "threads_main_image_url": null,
+      "threads_main_image_sha256": null,
+      "ready": false,
+      "approved": false,
+      "hold_reason": "single_sticker_sha256_not_verified",
+      "x_length": 81
+    },
+    {
+      "sticker_id": "37554864",
+      "title": "〇〇のように18｜自然の面白い例え",
+      "count": 16,
+      "scheduled_at": "2026-10-30T12:35:00+09:00",
+      "texts": {
+        "threads": "急いでいるつもりでも、進み方は氷河級。\n\nそんな日もあれば、湖みたいに穏やかな日も。今日はどっち？",
+        "x": "自然の景色にたとえた面白い返事のスタンプです。「湖のように心は穏やかです」「氷河のようにゆっくり進んでる」\nhttps://line.me/S/sticker/37554864"
+      },
+      "thread_reply": "自然の景色にたとえた面白い返事のスタンプです。\n\n「湖のように心は穏やかです」\n「氷河のようにゆっくり進んでる」\n\n近況や気分を少しユーモラスに伝えたいときに。 全16種類。\n\nhttps://line.me/S/sticker/37554864",
+      "source_request": "2026-10-27",
+      "share_url": "https://line.me/S/sticker/37554864",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37554864.jpg",
+      "image_sha256": "c42d5744d9c43d822cd330c446cd1db95d72249824a53ba5be009a84d8a53c20",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921172585/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921172586/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921172587/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921172588/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921172589/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921172590/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921172591/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921172592/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921172593/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921172594/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921172595/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921172596/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921172597/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921172598/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921172599/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921172600/android/sticker.png?v=1"
+      ],
+      "verified_examples": {
+        "words": [
+          "湖のように心は穏やかです",
+          "氷河のようにゆっくり進んでる"
+        ],
+        "source": "https://store.line.me/stickershop/product/37554864/ja",
+        "image_sha256": "c42d5744d9c43d822cd330c446cd1db95d72249824a53ba5be009a84d8a53c20",
+        "checked": "2026-10-27",
+        "method": "公式全画像を収録順に一覧化し目視照合"
+      },
+      "threads_main_image_url": null,
+      "threads_main_image_sha256": null,
+      "ready": false,
+      "approved": false,
+      "hold_reason": "single_sticker_sha256_not_verified",
+      "x_length": 88
+    },
+    {
+      "sticker_id": "37554938",
+      "title": "今夜のごはん相談｜家族・夫婦の夕食連絡",
+      "count": 16,
+      "scheduled_at": "2026-10-30T17:15:00+09:00",
+      "texts": {
+        "threads": "夕方の「今夜なに食べる？」が、毎日ちょっとした会議になる。\n\n食べたいものと作る元気、どっちから聞きますか？",
+        "x": "家族や夫婦の夕食相談を短く伝えるスタンプです。「今夜なに食べたい？」「今日は片付けも少なめにしたい…」\nhttps://line.me/S/sticker/37554938"
+      },
+      "thread_reply": "家族や夫婦の夕食相談を短く伝えるスタンプです。\n\n「今夜なに食べたい？」\n「今日は片付けも少なめにしたい…」\n\n帰宅前のごはん相談や家事分担の会話に。 全16種類。\n\nhttps://line.me/S/sticker/37554938",
+      "source_request": "2026-10-27",
+      "share_url": "https://line.me/S/sticker/37554938",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37554938.jpg",
+      "image_sha256": "b50dba862c102b089f9eafab91cdbc87f3d88ee78b3117b73c1c56167086c57c",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174281/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174282/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174283/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174284/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174285/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174286/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174287/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174288/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174289/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174290/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174291/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174292/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174293/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174294/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174295/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174296/android/sticker.png?v=1"
+      ],
+      "verified_examples": {
+        "words": [
+          "今夜なに食べたい？",
+          "今日は片付けも少なめにしたい…"
+        ],
+        "source": "https://store.line.me/stickershop/product/37554938/ja",
+        "image_sha256": "b50dba862c102b089f9eafab91cdbc87f3d88ee78b3117b73c1c56167086c57c",
+        "checked": "2026-10-27",
+        "method": "公式全画像を収録順に一覧化し目視照合"
+      },
+      "threads_main_image_url": null,
+      "threads_main_image_sha256": null,
+      "ready": false,
+      "approved": false,
+      "hold_reason": "single_sticker_sha256_not_verified",
+      "x_length": 86
+    },
+    {
+      "sticker_id": "37545575",
+      "title": "ど忘れ・ひらめき｜電球くんの面白い反応",
+      "count": 16,
+      "scheduled_at": "2026-10-30T18:25:00+09:00",
+      "texts": {
+        "threads": "名前が出てこなくてモヤモヤ。\n\n誰かの一言で急に思い出す瞬間、ありますよね。ひらめくと声が出る派ですか？",
+        "x": "ど忘れからひらめきまで、電球くんの反応で伝えるスタンプです。「あれ何だっけ？」「それだ！」\nhttps://line.me/S/sticker/37545575"
+      },
+      "thread_reply": "ど忘れからひらめきまで、電球くんの反応で伝えるスタンプです。\n\n「あれ何だっけ？」\n「それだ！」\n\n会話の途中の思い出し・気づきの返信に。 全16種類。\n\nhttps://line.me/S/sticker/37545575",
+      "source_request": "2026-10-27",
+      "share_url": "https://line.me/S/sticker/37545575",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37545575.jpg",
+      "image_sha256": "4033bbec5338b578f898b7ff54c3aedc79b3dc9a882948aefcd1df884a57b8bd",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947657/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947658/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947659/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947660/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947661/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947662/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947663/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947664/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947665/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947666/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947667/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947668/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947669/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947670/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947671/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947672/android/sticker.png?v=1"
+      ],
+      "verified_examples": {
+        "words": [
+          "あれ何だっけ？",
+          "それだ！"
+        ],
+        "source": "https://store.line.me/stickershop/product/37545575/ja",
+        "image_sha256": "4033bbec5338b578f898b7ff54c3aedc79b3dc9a882948aefcd1df884a57b8bd",
+        "checked": "2026-10-27",
+        "method": "公式全画像を収録順に一覧化し目視照合"
+      },
+      "threads_main_image_url": null,
+      "threads_main_image_sha256": null,
+      "ready": false,
+      "approved": false,
+      "hold_reason": "single_sticker_sha256_not_verified",
+      "x_length": 80
+    },
+    {
+      "sticker_id": "37480543",
+      "title": "ハロウィン｜仮装・お菓子と集合の連絡",
+      "count": 16,
+      "scheduled_at": "2026-10-30T19:45:00+09:00",
+      "texts": {
+        "threads": "ハロウィン前夜、仮装より先に集合の確認が必要かも。\n\n明日の準備、もうできていますか？",
+        "x": "仮装・お菓子・集合などハロウィンの連絡に使えるスタンプです。「仮装どうする？」「写真撮ろう！」\nhttps://line.me/S/sticker/37480543"
+      },
+      "thread_reply": "仮装・お菓子・集合などハロウィンの連絡に使えるスタンプです。\n\n「仮装どうする？」\n「写真撮ろう！」\n\n友達や家族とのハロウィン準備に。 全16種類。\n\nhttps://line.me/S/sticker/37480543",
+      "source_request": "2026-10-29",
+      "share_url": "https://line.me/S/sticker/37480543",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37480543.jpg",
+      "image_sha256": "f1f7a1f29e426e72f933faa01786fe0a94ae8a9829eb568a68687e9ea98a300f",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368505/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368506/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368507/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368508/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368509/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368510/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368511/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368512/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368513/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368514/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368515/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368516/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368517/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368518/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368519/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368520/android/sticker.png?v=1"
+      ],
+      "verified_examples": {
+        "words": [
+          "仮装どうする？",
+          "写真撮ろう！"
+        ],
+        "source": "https://store.line.me/stickershop/product/37480543/ja",
+        "image_sha256": "f1f7a1f29e426e72f933faa01786fe0a94ae8a9829eb568a68687e9ea98a300f",
+        "checked": "2026-10-27",
+        "method": "公式全画像を収録順に一覧化し目視照合"
+      },
+      "threads_main_image_url": null,
+      "threads_main_image_sha256": null,
+      "ready": false,
+      "approved": false,
+      "hold_reason": "single_sticker_sha256_not_verified",
+      "x_length": 82
+    },
+    {
+      "sticker_id": "37480559",
+      "title": "〇〇のように14｜ホラーな面白い日常返信",
+      "count": 24,
+      "scheduled_at": "2026-10-30T21:10:00+09:00",
+      "texts": {
+        "threads": "ハロウィンの夜は、返事もちょっとホラーにしたくなる。\n\n幽霊のように静かに見守る？ それとも骨身にしみるひと言？",
+        "x": "ホラーなものにたとえて日常の気分を返せるスタンプです。「幽霊のようにそっと見守り中」「がいこつのように骨身にしみる…」\nhttps://line.me/S/sticker/37480559"
+      },
+      "thread_reply": "ホラーなものにたとえて日常の気分を返せるスタンプです。\n\n「幽霊のようにそっと見守り中」\n「がいこつのように骨身にしみる…」\n\nハロウィン前夜の雑談やユーモアある返信に。 全24種類。\n\nhttps://line.me/S/sticker/37480559",
+      "source_request": "2026-10-29",
+      "share_url": "https://line.me/S/sticker/37480559",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37480559.jpg",
+      "image_sha256": "a7b8e715c5008bd95f064a48aa39bd447682aad452262b0fc7254cf31219476b",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368897/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368898/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368899/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368900/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368901/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368902/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368903/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368904/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368905/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368906/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368907/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368908/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368909/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368910/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368911/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368912/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368913/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368914/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368915/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368916/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368917/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368918/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368919/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368920/android/sticker.png?v=1"
+      ],
+      "verified_examples": {
+        "words": [
+          "幽霊のようにそっと見守り中",
+          "がいこつのように骨身にしみる…"
+        ],
+        "source": "https://store.line.me/stickershop/product/37480559/ja",
+        "image_sha256": "a7b8e715c5008bd95f064a48aa39bd447682aad452262b0fc7254cf31219476b",
+        "checked": "2026-10-27",
+        "method": "公式全画像を収録順に一覧化し目視照合"
+      },
+      "threads_main_image_url": null,
+      "threads_main_image_sha256": null,
+      "ready": false,
+      "approved": false,
+      "hold_reason": "single_sticker_sha256_not_verified",
+      "x_length": 94
+    }
+  ]
+}
