@@ -1,7 +1,10 @@
 {
   "date": "2026-10-30",
   "next_day": false,
-  "write": true,
+  "write": false,
   "verify_only": false,
-  "note": "Explicit user request: October 30 same-day reservation of 20 saved LINE posts, exact Buffer readback required."
+  "completed": true,
+  "verified_count": 20,
+  "run_id": 40916443287,
+  "note": "All 10 X posts and 10 Threads parent/reply sets have Buffer IDs and exact readback. Disarmed; do not reprocess."
 }
