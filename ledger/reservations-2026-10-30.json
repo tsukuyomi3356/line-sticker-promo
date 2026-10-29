@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-30",
+  "posts": [
+    {
+      "key": "2026-10-30:x:37554995",
+      "service": "x",
+      "sticker_id": "37554995",
+      "title": "農家の収穫・選果・出荷｜作業連絡",
+      "text": "収穫から出荷までの作業連絡を短く伝えるスタンプです。「これから収穫始めます！」「本日の出荷完了です！」\nhttps://line.me/S/sticker/37554995",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37554995.jpg",
+      "image_sha256": "f588055b6a2048945fd51e09d59097dd4b3fdf9900579c233038f5f9db7bf13b",
+      "pattern": "用途紹介",
+      "opener": "収穫から出荷までの作業連絡を短く伝えるスタンプです。「これから収穫始めます！」「本日の出荷完了です！」",
+      "scheduled_at": "2026-10-30T07:10:00+09:00",
+      "state": "attempting",
+      "time_reason": "農作業開始前の朝の連絡に合わせる",
+      "timing_fallback": false
+    }
+  ],
+  "analysis_context": {
+    "reference": "data/line-optimization/2026-10-30.json",
+    "decision": "keep_baseline_insufficient_evidence",
+    "sources": [
+      "data/line-observations/2026-10-27.json",
+      "data/line-observations/2026-10-28.json"
+    ],
+    "missing_sources": [],
+    "experiments": [],
+    "applied_changes": []
+  }
+}
