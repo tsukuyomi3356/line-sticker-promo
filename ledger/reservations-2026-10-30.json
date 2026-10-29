@@ -328,6 +328,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-10-30:threads:37554938",
+      "service": "threads",
+      "sticker_id": "37554938",
+      "title": "今夜のごはん相談｜家族・夫婦の夕食連絡",
+      "text": "夕方の「今夜なに食べる？」が、毎日ちょっとした会議になる。\n\n食べたいものと作る元気、どっちから聞きますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37554938.jpg",
+      "image_sha256": "b50dba862c102b089f9eafab91cdbc87f3d88ee78b3117b73c1c56167086c57c",
+      "pattern": "共感・質問親＋用途返信",
+      "opener": "夕方の「今夜なに食べる？」が、毎日ちょっとした会議になる。",
+      "scheduled_at": "2026-10-30T17:15:00+09:00",
+      "state": "attempting",
+      "thread_reply": "家族や夫婦の夕食相談を短く伝えるスタンプです。\n\n「今夜なに食べたい？」\n「今日は片付けも少なめにしたい…」\n\n帰宅前のごはん相談や家事分担の会話に。 全16種類。\n\nhttps://line.me/S/sticker/37554938",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174281/android/sticker.png?v=1",
+      "threads_main_image_sha256": "46d355fd435bc0f9e8663612afdbf34642f75804e8bb050dc631503f8bc4b2b2",
+      "time_reason": "夕食の買い物・準備前の相談に合わせる",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
