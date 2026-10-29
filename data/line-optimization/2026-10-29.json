@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-29",
+  "sources": [
+    "data/line-optimization/2026-10-28.json",
+    "data/threads-viral-research/observations.json",
+    "ledger/reservations-2026-10-29.json"
+  ],
+  "missing_sources": [
+    "2026-10-29の24時間経過後に同条件で比較できる実測インサイト",
+    "2026-10-30候補8作品の単体スタンプ画像SHA256",
+    "Bufferの2026-10-30既存予約・容量のライブ確認"
+  ],
+  "measured_posts": 0,
+  "groups": [],
+  "decision": "keep_baseline_insufficient_evidence",
+  "experiments": [],
+  "daily_counts": {
+    "threads_target": 10,
+    "x_target": 10,
+    "prepared_drafts": 10,
+    "ready_verified": 0
+  },
+  "applied_changes": [],
+  "viral_research": {
+    "verified_reference_count": 0,
+    "decision": "keep_baseline",
+    "reference_post_url": null,
+    "applied_pattern_id": null,
+    "adaptation_reason": "保存済みの実測人気投稿が空のため標準構成を維持"
+  },
+  "execution": {
+    "request_created": false,
+    "execute_daily_updated": false,
+    "buffer_reservations_verified": 0,
+    "publications_verified": 0,
+    "reason": "必要な画像検証と既存予約確認が不足。昨日の10作品をそのまま全件再投稿することは避けた。"
+  },
+  "draft_reference": "operations/next-day-drafts-2026-10-30.json"
+}
