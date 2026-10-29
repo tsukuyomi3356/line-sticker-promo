@@ -12,7 +12,7 @@
       "pattern": "用途紹介",
       "opener": "収穫から出荷までの作業連絡を短く伝えるスタンプです。「これから収穫始めます！」「本日の出荷完了です！」",
       "scheduled_at": "2026-10-30T07:10:00+09:00",
-      "state": "created",
+      "state": "verified",
       "time_reason": "農作業開始前の朝の連絡に合わせる",
       "timing_fallback": false,
       "post_id": "6ae37afc100d70c22b8987e1",
