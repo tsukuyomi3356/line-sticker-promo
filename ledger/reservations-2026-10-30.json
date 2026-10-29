@@ -88,9 +88,13 @@
       "pattern": "用途紹介",
       "opener": "笑いがこみ上げる気持ちを表情で返すスタンプです。「じわじわ来た…笑」「ちょっと待って笑う！」",
       "scheduled_at": "2026-10-30T12:05:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "昼休みの友人との雑談に合わせる",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae37b64e21785fad769a4c4",
+      "asset_ids": [
+        null
+      ]
     }
   ],
   "analysis_context": {
