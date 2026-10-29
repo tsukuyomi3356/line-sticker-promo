@@ -114,6 +114,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-30:x:37554938",
+      "service": "x",
+      "sticker_id": "37554938",
+      "title": "今夜のごはん相談｜家族・夫婦の夕食連絡",
+      "text": "家族や夫婦の夕食相談を短く伝えるスタンプです。「今夜なに食べたい？」「今日は片付けも少なめにしたい…」\nhttps://line.me/S/sticker/37554938",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37554938.jpg",
+      "image_sha256": "b50dba862c102b089f9eafab91cdbc87f3d88ee78b3117b73c1c56167086c57c",
+      "pattern": "用途紹介",
+      "opener": "家族や夫婦の夕食相談を短く伝えるスタンプです。「今夜なに食べたい？」「今日は片付けも少なめにしたい…」",
+      "scheduled_at": "2026-10-30T17:15:00+09:00",
+      "state": "attempting",
+      "time_reason": "夕食の買い物・準備前の相談に合わせる",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
