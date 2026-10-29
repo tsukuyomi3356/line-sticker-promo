@@ -271,12 +271,17 @@
       "pattern": "共感・質問親＋用途返信",
       "opener": "相談したいことがあるのに、最初のひと言が難しい。",
       "scheduled_at": "2026-10-30T10:40:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "相談の切り出しや内緒の話に使えるスタンプです。\n\n「ちょっと相談いい？」\n「内緒で聞いて」\n\n友達や身近な人にそっと話しかけたいときに。 全16種類。\n\nhttps://line.me/S/sticker/37545580",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947769/android/sticker.png?v=1",
       "threads_main_image_sha256": "24f7913acab86c370139d07e2a115097be1db18f2face97cfa66eb3de4c68b0c",
       "time_reason": "午前中に相談を切り出す場面に合わせる",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae37c4ed0477c3f9f6c491c",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
