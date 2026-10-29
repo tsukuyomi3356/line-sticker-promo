@@ -397,6 +397,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-10-30:threads:37480559",
+      "service": "threads",
+      "sticker_id": "37480559",
+      "title": "〇〇のように14｜ホラーな面白い日常返信",
+      "text": "ハロウィンの夜は、返事もちょっとホラーにしたくなる。\n\n幽霊のように静かに見守る？ それとも骨身にしみるひと言？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37480559.jpg",
+      "image_sha256": "a7b8e715c5008bd95f064a48aa39bd447682aad452262b0fc7254cf31219476b",
+      "pattern": "共感・質問親＋用途返信",
+      "opener": "ハロウィンの夜は、返事もちょっとホラーにしたくなる。",
+      "scheduled_at": "2026-10-30T21:10:00+09:00",
+      "state": "attempting",
+      "thread_reply": "ホラーなものにたとえて日常の気分を返せるスタンプです。\n\n「幽霊のようにそっと見守り中」\n「がいこつのように骨身にしみる…」\n\nハロウィン前夜の雑談やユーモアある返信に。 全24種類。\n\nhttps://line.me/S/sticker/37480559",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/919368897/android/sticker.png?v=1",
+      "threads_main_image_sha256": "f76d7586a5ea86d45c23762f7839f519697334dd059e4819c2555368e62e2b8e",
+      "time_reason": "夜の友達との雑談で使うホラーな返信として再紹介",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
