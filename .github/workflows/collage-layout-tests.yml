@@ -1,0 +1,26 @@
+name: Verify sticker collage geometry (offline, no posting)
+on:
+  push:
+    branches:
+      - feature/safe-daily-promo-20261021
+    paths:
+      - 'scripts/create_collage.py'
+      - 'tests/test_create_collage.py'
+      - '.github/workflows/collage-layout-tests.yml'
+  pull_request:
+    paths:
+      - 'scripts/create_collage.py'
+      - 'tests/test_create_collage.py'
+      - '.github/workflows/collage-layout-tests.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Pillow
+        run: python3 -m pip install --user Pillow
+      - name: Verify offline 8, 16 and 24 image grids
+        run: python3 -m unittest discover -s tests -p 'test_create_collage.py' -v

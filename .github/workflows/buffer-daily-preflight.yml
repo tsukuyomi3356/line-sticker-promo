@@ -1,0 +1,24 @@
+name: Buffer X and Threads queue preflight (read only)
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - feature/safe-daily-promo-20261021
+    paths:
+      - '.github/workflows/buffer-daily-preflight.yml'
+      - 'scripts/buffer_daily_preflight.py'
+permissions:
+  contents: read
+concurrency:
+  group: buffer-daily-preflight
+  cancel-in-progress: false
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify actual Buffer channels and scheduled queue without creating posts
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: INCLUDE_FULL_HISTORY=true python3 scripts/buffer_daily_preflight.py

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-28",
+  "observed_at": "2026-10-28T22:40:00+09:00",
+  "availability": {
+    "line_sales": "not_refetched_saved_analysis_reuse_and_time_budget",
+    "own_threads": "not_refetched_no_24h_comparable_metrics_available",
+    "own_x": "not_refetched_no_24h_comparable_metrics_available",
+    "buffer": "ledger_read_success",
+    "external": "reused_2026-10-27_results_no_new_search"
+  },
+  "reservation_audit": {
+    "reference": "ledger/reservations-2026-10-28.json",
+    "verified_total": 20,
+    "threads": 10,
+    "x": 10,
+    "publication_status": "not_reclassified_from_verified_without_fresh_readback"
+  },
+  "measured_posts": 0,
+  "external_posts_reused": [],
+  "missing": [
+    "LINE Creators Marketの10/28差分",
+    "本人Threads/Xの24時間同条件値",
+    "作品別クリック・販売帰属"
+  ],
+  "notes": [
+    "未取得値を0として補完しない",
+    "10/27の外部調査を再利用し追加調査なし"
+  ]
+}

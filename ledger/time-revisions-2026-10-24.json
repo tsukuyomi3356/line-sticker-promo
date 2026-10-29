@@ -1,0 +1,74 @@
+[
+  {
+    "post_id": "6adbbde60b5343d0704b0683",
+    "service": "x",
+    "sticker_id": "37472071",
+    "scheduled_at": "2026-10-24T19:50:00+09:00",
+    "reason": "仕事後の小さな達成・近況報告",
+    "state": "verified",
+    "old_scheduled_at": "2026-10-24T12:55:00+09:00"
+  },
+  {
+    "post_id": "6adbbdfe0b5343d0704b0cad",
+    "service": "x",
+    "sticker_id": "37447255",
+    "scheduled_at": "2026-10-24T21:10:00+09:00",
+    "reason": "夜の読書・読書会の感想や次回参加確認",
+    "state": "verified",
+    "old_scheduled_at": "2026-10-24T15:05:00+09:00"
+  },
+  {
+    "post_id": "6adbbddc3d5b27036b4dd723",
+    "service": "x",
+    "sticker_id": "37478017",
+    "scheduled_at": "2026-10-24T12:34:00+09:00",
+    "reason": "昼休みに午後の教室や作品受取予定を確認",
+    "state": "verified",
+    "old_scheduled_at": "2026-10-24T11:50:00+09:00"
+  },
+  {
+    "post_id": "6adbbdf29acae620d81741d9",
+    "service": "x",
+    "sticker_id": "37447258",
+    "scheduled_at": "2026-10-24T12:04:00+09:00",
+    "reason": "昼休みの休憩・友達への気軽な返信",
+    "state": "verified",
+    "old_scheduled_at": "2026-10-24T14:00:00+09:00"
+  },
+  {
+    "post_id": "6adc169c8b3d437ddc98befe",
+    "service": "threads",
+    "sticker_id": "37472071",
+    "scheduled_at": "2026-10-24T20:05:00+09:00",
+    "reason": "仕事後の小さな達成・近況報告",
+    "state": "verified",
+    "old_scheduled_at": "2026-10-24T13:17:00+09:00"
+  },
+  {
+    "post_id": "6adc16d18b3d437ddc98dc7e",
+    "service": "threads",
+    "sticker_id": "37447255",
+    "scheduled_at": "2026-10-24T21:25:00+09:00",
+    "reason": "夜の読書・読書会の感想や次回参加確認",
+    "state": "verified",
+    "old_scheduled_at": "2026-10-24T15:27:00+09:00"
+  },
+  {
+    "post_id": "6adbbe4ae4be8a4d8623a1d1",
+    "service": "threads",
+    "sticker_id": "37478017",
+    "scheduled_at": "2026-10-24T12:38:00+09:00",
+    "reason": "昼休みに午後の教室や作品受取予定を確認",
+    "state": "verified",
+    "old_scheduled_at": "2026-10-24T12:12:00+09:00"
+  },
+  {
+    "post_id": "6adc16b53d5b27036b61df0c",
+    "service": "threads",
+    "sticker_id": "37447258",
+    "scheduled_at": "2026-10-24T12:08:00+09:00",
+    "reason": "昼休みの休憩・友達への気軽な返信",
+    "state": "verified",
+    "old_scheduled_at": "2026-10-24T14:22:00+09:00"
+  }
+]

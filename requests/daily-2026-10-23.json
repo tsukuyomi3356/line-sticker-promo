@@ -1,0 +1,255 @@
+{
+  "date": "2026-10-23",
+  "timezone": "Asia/Tokyo",
+  "author": {
+    "id": "242076",
+    "name": "ネタさま",
+    "url": "https://store.line.me/stickershop/author/242076/ja"
+  },
+  "selection_summary": {
+    "latest": 4,
+    "existing_unpromoted": 5,
+    "sales_verified": 1,
+    "high_view_repromotion": 0,
+    "sales_slot_note": "安全に特定できた販売実績作品は1件。残り1枠は未宣伝販売中作品へ振替。"
+  },
+  "high_view_exception": {
+    "sticker_id": "37431941",
+    "reported_impressions": 1314,
+    "reported_likes": 10,
+    "status": "held_not_due_and_sns_unresolved",
+    "reason": "報告値のSNSを一意に特定できず、かつ本日は元投稿候補から72時間未満。"
+  },
+  "products": [
+    {
+      "sticker_id": "37480582",
+      "title": "キャンプ仲間の集合連絡・設営と撤収",
+      "author_id": "242076",
+      "count": 24,
+      "product_url": "https://store.line.me/stickershop/product/37480582/ja",
+      "share_url": "https://line.me/S/sticker/37480582",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37480582.jpg",
+      "image_sha256": "bbe2e9ec7f30bf980b64813ba103b9ac79b18284e3a31a67bc84f9fdc3331b75",
+      "selection_type": "latest",
+      "texts": {
+        "x": "集合場所は決まったけれど、買い出しや薪の担当がまだ曖昧。\n設営から撤収まで、キャンプ仲間の連絡に使える24個です。\nhttps://line.me/S/sticker/37480582",
+        "threads": "集合場所は決まったのに、買い出しや薪の担当がまだ曖昧。到着時間もそれぞれ違って、当日のグループLINEは連絡が増えがちです。\n\n参加確認、出発・到着、テント設営、焚き火、雨や寒さへの対応、朝ごはん、撤収、忘れ物確認まで。キャンプの流れに沿った24個です。週末の予定を決めるときから、帰宅前の片づけ確認まで、仲間との細かなやり取りに使えます。\n\nhttps://line.me/S/sticker/37480582"
+      },
+      "patterns": {
+        "x": "活動場面導入型",
+        "threads": "活動場面導入型"
+      },
+      "openers": {
+        "x": "集合場所は決まったけれど、買い出しや薪の担当がまだ曖昧。",
+        "threads": "集合場所は決まったのに、買い出しや薪の担当がまだ曖昧。到着時間もそれぞれ違って、当日のグループLINEは連絡が増えがちです。"
+      }
+    },
+    {
+      "sticker_id": "37480572",
+      "title": "うっかりミスの訂正・送信間違いの謝罪",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37480572/ja",
+      "share_url": "https://line.me/S/sticker/37480572",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37480572.jpg",
+      "image_sha256": "bfe8db611fe3175364e83e5e43cb7d99ef878f913a8e57baf2dd0276956becbc",
+      "selection_type": "latest",
+      "texts": {
+        "x": "送信後に日付や時間の間違いに気づくこと、ありますよね。\n訂正・取り消し・再送をやさしく伝える16個です。\nhttps://line.me/S/sticker/37480572",
+        "threads": "送ったあとで、日付や時間の間違いに気づく。説明し直そうとすると、文章が長くなってしまうこともありますよね。\n\n「さっきの訂正です」「いったん取り消し」「こちらが正しいです」「修正版を送ります」など、送信ミスや勘違いのあとに使える16個です。相手を急かさず、謝罪からやり直しまでを短く落ち着いて伝えたい場面に。仕事の連絡にも、家族や友達との予定調整にもなじみます。\n\nhttps://line.me/S/sticker/37480572"
+      },
+      "patterns": {
+        "x": "悩み解決型",
+        "threads": "悩み解決型"
+      },
+      "openers": {
+        "x": "送信後に日付や時間の間違いに気づくこと、ありますよね。",
+        "threads": "送ったあとで、日付や時間の間違いに気づく。説明し直そうとすると、文章が長くなってしまうこともありますよね。"
+      }
+    },
+    {
+      "sticker_id": "37480559",
+      "title": "〇〇のように14｜ホラーな面白い日常返信",
+      "author_id": "242076",
+      "count": 24,
+      "product_url": "https://store.line.me/stickershop/product/37480559/ja",
+      "share_url": "https://line.me/S/sticker/37480559",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37480559.jpg",
+      "image_sha256": "e20efe8dba50cafc469723415cdd47767cbe9ff5dd176c39109b4c13944a94e2",
+      "selection_type": "latest",
+      "texts": {
+        "x": "ゾンビのようにへろへろ、ミイラのように身動きとれない。\n疲れや空腹をホラーな例えで返す24個です。\nhttps://line.me/S/sticker/37480559",
+        "threads": "仕事終わりでへろへろ。混んだ電車では、ミイラのように身動きがとれない。普通に「疲れた」と返すより、少し笑える言い方をしたい夜もあります。\n\nゾンビ、ミイラ、がいこつなどのホラーな例えで、疲れ・空腹・待っている気持ちをシュールに伝える24個です。怖さよりも可笑しさが前に出る絵柄なので、友達との雑談や夜型の近況報告にも。重くしすぎず、その日の本音を返せます。\n\nhttps://line.me/S/sticker/37480559"
+      },
+      "patterns": {
+        "x": "面白さ・意外性型",
+        "threads": "面白さ・意外性型"
+      },
+      "openers": {
+        "x": "ゾンビのようにへろへろ、ミイラのように身動きとれない。",
+        "threads": "仕事終わりでへろへろ。混んだ電車では、ミイラのように身動きがとれない。普通に「疲れた」と返すより、少し笑える言い方をしたい夜もあります。"
+      }
+    },
+    {
+      "sticker_id": "37480558",
+      "title": "ネガティブ本音｜自虐ナマケモノ日常返信",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37480558/ja",
+      "share_url": "https://line.me/S/sticker/37480558",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37480558.jpg",
+      "image_sha256": "92d2385a3d3a4216fe5718ab8c86168b4f62af53450446e943dc279ed969554b",
+      "selection_type": "latest",
+      "texts": {
+        "x": "「やる気が行方不明」「今日はもう閉店」。\n仕事終わりの本音を、ナマケモノがゆるく伝える16個です。\nhttps://line.me/S/sticker/37480558",
+        "threads": "一日が終わるころには、もう何もしたくない。元気な返事はできないけれど、無言で終わらせるのも少し違う。そんな日もありますよね。\n\n「もう無理…」「やる気が行方不明」「今日はもう閉店」など、疲れや無気力をナマケモノがゆるく表現します。がんばって明るく見せなくても、相手に今の気分をそっと知らせられる16個。友達への日常返信や、寝る前の小さな本音に使えます。\n\nhttps://line.me/S/sticker/37480558"
+      },
+      "patterns": {
+        "x": "共感・あるある型",
+        "threads": "共感・あるある型"
+      },
+      "openers": {
+        "x": "「やる気が行方不明」「今日はもう閉店」。",
+        "threads": "一日が終わるころには、もう何もしたくない。元気な返事はできないけれど、無言で終わらせるのも少し違う。そんな日もありますよね。"
+      }
+    },
+    {
+      "sticker_id": "37480543",
+      "title": "ハロウィン｜仮装・お菓子と集合の連絡",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37480543/ja",
+      "share_url": "https://line.me/S/sticker/37480543",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37480543.jpg",
+      "image_sha256": "4674d73e4f93691c3fd9cb00dff14c2e585a4565a2380861295187ce06635c7c",
+      "selection_type": "existing_unpromoted",
+      "texts": {
+        "x": "仮装の相談、お菓子のお礼、集合や到着の連絡まで。\nハロウィンの予定を楽しくつなぐ16個です。\nhttps://line.me/S/sticker/37480543",
+        "threads": "仮装はどうする？何時に集まる？写真も撮りたい。ハロウィンが近づくと、友達や家族との相談が少しずつ増えてきます。\n\n挨拶や仮装の相談、集合時間・到着の連絡、お菓子へのお礼、「写真撮ろう！」「今日はありがとう！」まで。準備中からパーティーのあとまで、予定を一緒に楽しむ会話に使える16個です。季節の挨拶だけでなく、当日の連絡にも自然につながります。\n\nhttps://line.me/S/sticker/37480543"
+      },
+      "patterns": {
+        "x": "使用場面型",
+        "threads": "使用場面型"
+      },
+      "openers": {
+        "x": "仮装の相談、お菓子のお礼、集合や到着の連絡まで。",
+        "threads": "仮装はどうする？何時に集まる？写真も撮りたい。ハロウィンが近づくと、友達や家族との相談が少しずつ増えてきます。"
+      }
+    },
+    {
+      "sticker_id": "37477480",
+      "title": "〇〇のように15・乗り物の面白い例え",
+      "author_id": "242076",
+      "count": 24,
+      "product_url": "https://store.line.me/stickershop/product/37477480/ja",
+      "share_url": "https://line.me/S/sticker/37477480",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37477480.jpg",
+      "image_sha256": "9d7f59c2f2a671a40cf008f1f8f1fe83f4e9df7c7fe8a6c9d30c31406f55e333",
+      "selection_type": "existing_unpromoted",
+      "texts": {
+        "x": "仕事は新幹線のように進行中、気分は気球のようにふわふわ。\n乗り物で日常を例える24個です。\nhttps://line.me/S/sticker/37477480",
+        "threads": "予定どおり進んでいる日もあれば、バスのように少し遅れる日もある。気分や進み具合をそのまま言うより、乗り物に例えると会話がちょっと楽しくなります。\n\n新幹線、バス、飛行機、気球、自転車などで、仕事の進捗・うれしい気持ち・落ち込み・手伝い・誘い・応援を表現する24個です。状況報告を少しやわらげたいときや、友達への返事にひとひねり加えたいときに使えます。\n\nhttps://line.me/S/sticker/37477480"
+      },
+      "patterns": {
+        "x": "面白さ・意外性型",
+        "threads": "面白さ・意外性型"
+      },
+      "openers": {
+        "x": "仕事は新幹線のように進行中、気分は気球のようにふわふわ。",
+        "threads": "予定どおり進んでいる日もあれば、バスのように少し遅れる日もある。気分や進み具合をそのまま言うより、乗り物に例えると会話がちょっと楽しくなります。"
+      }
+    },
+    {
+      "sticker_id": "37472079",
+      "title": "書道教室・習字仲間｜稽古と作品展の連絡",
+      "author_id": "242076",
+      "count": 24,
+      "product_url": "https://store.line.me/stickershop/product/37472079/ja",
+      "share_url": "https://line.me/S/sticker/37472079",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37472079.jpg",
+      "image_sha256": "e7e5a82e6c9d103dd052c82ddc1cbddd831a145c9ff353d90be5405182e64aae",
+      "selection_type": "existing_unpromoted",
+      "texts": {
+        "x": "次の稽古は参加できる？清書の提出日はいつ？\n書道教室や習字仲間の連絡を筆くんが伝える24個です。\nhttps://line.me/S/sticker/37472079",
+        "threads": "次の稽古を休む連絡、振替日の相談、清書の提出。作品展が近づけば、展示準備の確認も必要になります。\n\n書道教室の先生や生徒、習字仲間へ、毛筆・硬筆の課題、道具準備、清書、提出、添削のお礼、作品展の案内までを筆くんが伝える24個です。教室へ向かう前の持ち物確認から、作品を仕上げたあとの報告まで、稽古の流れに沿った連絡に使えますね。\n\nhttps://line.me/S/sticker/37472079"
+      },
+      "patterns": {
+        "x": "活動場面導入型",
+        "threads": "活動場面導入型"
+      },
+      "openers": {
+        "x": "次の稽古は参加できる？清書の提出日はいつ？",
+        "threads": "次の稽古を休む連絡、振替日の相談、清書の提出。作品展が近づけば、展示準備の確認も必要になります。"
+      }
+    },
+    {
+      "sticker_id": "37472090",
+      "title": "賃貸管理・不動産｜内見と修繕の仕事連絡",
+      "author_id": "242076",
+      "count": 24,
+      "product_url": "https://store.line.me/stickershop/product/37472090/ja",
+      "share_url": "https://line.me/S/sticker/37472090",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37472090.jpg",
+      "image_sha256": "0c8a998e0940ced6914e343e0252e03c78266d477a9bd6fd9d44375bfea6c429",
+      "selection_type": "existing_unpromoted",
+      "texts": {
+        "x": "内見前の鍵確認から、設備不具合の写真共有、修繕手配まで。\n賃貸管理・不動産の仕事連絡に使える24個です。\nhttps://line.me/S/sticker/37472090",
+        "threads": "内見前に鍵の受け渡しを確認し、現地に着いたら入室を報告。設備の不具合が見つかれば、写真を共有して修繕を手配します。\n\n賃貸管理・不動産の現場で交わす、内見予定、入退室、点検、清掃、見積もり確認、担当者への報告をまとめた24個です。外出先から短く返したいときも、次に必要な動きを伝えやすい内容。内見から退去対応までの仕事連絡に使えます。\n\nhttps://line.me/S/sticker/37472090"
+      },
+      "patterns": {
+        "x": "活動場面導入型",
+        "threads": "活動場面導入型"
+      },
+      "openers": {
+        "x": "内見前の鍵確認から、設備不具合の写真共有、修繕手配まで。",
+        "threads": "内見前に鍵の受け渡しを確認し、現地に着いたら入室を報告。設備の不具合が見つかれば、写真を共有して修繕を手配します。"
+      }
+    },
+    {
+      "sticker_id": "37472077",
+      "title": "仕事の返事・進捗報告｜おまかせロボット",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37472077/ja",
+      "share_url": "https://line.me/S/sticker/37472077",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37472077.jpg",
+      "image_sha256": "7e96d2f8a634d09d559f0b1e6bb3f194bc0eb296a14144f58b84fdd0f7ebf578",
+      "selection_type": "existing_unpromoted",
+      "texts": {
+        "x": "頼まれごとの引き受けから確認、進捗、完了報告まで。\nおまかせロボットが仕事の返事を伝える16個です。\nhttps://line.me/S/sticker/37472077",
+        "threads": "依頼を受けたら、まず確認。作業中は進み具合を知らせ、終わったら完了を報告する。短いやり取りでも、途中経過が分かると安心です。\n\n「任せてください」「先に確認します」「予定どおり進んでます」「終わりました」など、同僚への返事や頼まれごとの連絡に使える16個です。引き受けから完了まで、おまかせロボットが用件を端的に届けます。忙しい日の小さな進捗共有にも。\n\nhttps://line.me/S/sticker/37472077"
+      },
+      "patterns": {
+        "x": "シンプル紹介型",
+        "threads": "活動場面導入型"
+      },
+      "openers": {
+        "x": "頼まれごとの引き受けから確認、進捗、完了報告まで。",
+        "threads": "依頼を受けたら、まず確認。作業中は進み具合を知らせ、終わったら完了を報告する。短いやり取りでも、途中経過が分かると安心です。"
+      }
+    },
+    {
+      "sticker_id": "37015800",
+      "title": "比喩で返す｜面白い日常ネタスタンプ",
+      "author_id": "242076",
+      "count": 16,
+      "product_url": "https://store.line.me/stickershop/product/37015800/ja",
+      "share_url": "https://line.me/S/sticker/37015800",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/71242fb61455da3b62fc79533dd90d21cd28ae8e/stamps/daily-20261023-37015800.jpg",
+      "image_sha256": "53dd27c81396415e1b2992d835c6865c30a18012c49175990be4d347145e3f7b",
+      "selection_type": "sales_verified",
+      "texts": {
+        "x": "馬車馬のように働いた、鬼のように忙しい。\nその日の気分を比喩で返す、少し笑える日常スタンプです。\nhttps://line.me/S/sticker/37015800",
+        "threads": "忙しかった一日を、ただ「疲れた」で終わらせたくない。友達との会話なら、少し大げさな例えのほうが気分に合うこともあります。\n\n「馬車馬のように働いた」「鬼のように忙しい」など、比喩で気持ちを伝える日常スタンプです。仕事の状況報告や待ち合わせの返信など、いつもの言葉に少し笑いを足したいときに。言いにくい本音も、絵柄と例えで重くしすぎずに送れます。\n\nhttps://line.me/S/sticker/37015800"
+      },
+      "patterns": {
+        "x": "面白さ・意外性型",
+        "threads": "共感・あるある型"
+      },
+      "openers": {
+        "x": "馬車馬のように働いた、鬼のように忙しい。",
+        "threads": "忙しかった一日を、ただ「疲れた」で終わらせたくない。友達との会話なら、少し大げさな例えのほうが気分に合うこともあります。"
+      }
+    }
+  ]
+}

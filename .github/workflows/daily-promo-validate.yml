@@ -1,0 +1,35 @@
+name: Validate daily LINE sticker promotion request (safe, no posting)
+
+on:
+  push:
+    paths:
+      - 'requests/*.json'
+      - 'scripts/validate_daily_request.py'
+      - '.github/workflows/daily-promo-validate.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily-promo-validation
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate today's request if present
+        shell: bash
+        run: |
+          set -euo pipefail
+          today=$(TZ=Asia/Tokyo date +%F)
+          file="requests/${today}.json"
+          if [ ! -f "$file" ]; then
+            echo "NO_TODAY_REQUEST: no Buffer reservation attempted."
+            exit 0
+          fi
+          python3 scripts/validate_daily_request.py "$file"
+          echo "VALIDATED_ONLY: posting and Buffer API integration are deliberately disabled."

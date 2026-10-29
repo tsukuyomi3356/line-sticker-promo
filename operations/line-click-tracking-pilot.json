@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "purpose": "One LINE Threads post link-click measurement pilot, no booking changes until explicit user approval",
+  "status": "awaiting_provider_account_and_device_redirect_test",
+  "sticker_candidate": {
+    "product_id": "37582445",
+    "title": "家電のように例える面白い返事・日常会話",
+    "product_page_candidate": "https://line.me/S/sticker/37582445",
+    "destination_verified_on_device": false
+  },
+  "service_candidate": "Dub Free",
+  "service_evidence": "https://dub.co/pricing/links",
+  "provider_account_connected": false,
+  "tracking_url": null,
+  "redirect_test": {
+    "pc": null,
+    "android_or_ios": null,
+    "line_app_destination": null,
+    "click_analytics_visible": null
+  },
+  "publish_approval": false,
+  "proposed_post_date": null,
+  "reserved_post_id": null,
+  "result": {
+    "observed_clicks": null,
+    "observed_views": null,
+    "observed_reactions": null,
+    "measured_at_jst": null
+  },
+  "existing_buffer_posts_must_remain_unchanged": true,
+  "notes": "DO NOT replace existing LINE STORE direct URL or change reservation validation without separate user approval. URL and account verification pending."
+}

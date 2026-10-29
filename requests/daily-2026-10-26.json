@@ -1,0 +1,756 @@
+{
+  "date": "2026-10-26",
+  "timezone": "Asia/Tokyo",
+  "author": {
+    "id": "242076",
+    "name": "ネタさま"
+  },
+  "products": [
+    {
+      "sticker_id": "37300196",
+      "title": "美容師・美容室の連絡｜予約・施術・店内",
+      "count": 24,
+      "image_sha256": "08178d11ebf951db9e088e8ec3a16251d8dbb1d0adf670afd98de9f73f86a126",
+      "image_file": "line/assets/daily-20261026-37300196.jpg",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071217/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071218/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071219/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071220/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071221/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071222/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071223/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071224/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071225/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071226/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071227/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071228/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071229/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071230/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071231/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071232/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071233/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071234/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071235/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071236/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071237/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071238/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071239/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/915071240/android/sticker.png?v=1"
+      ],
+      "author_id": "242076",
+      "product_url": "https://store.line.me/stickershop/product/37300196/ja",
+      "share_url": "https://line.me/S/sticker/37300196",
+      "selection_type": "existing_unpromoted",
+      "length_class": {
+        "threads": "long",
+        "x": "detailed"
+      },
+      "texts": {
+        "threads": "予約の確認やヘルプのお願い。忙しい美容室では、声をかけたい相手が施術中ということもあります。短い連絡を共有できると、次に何をするかが伝わりやすくなります。\n\n💬「今日の予約確認します」\n🌿「カラーのヘルプお願い」\n✨「タオル補充お願いします」\n\nハサミのキャラが、予約・施術・補充・閉店作業を伝える24個です。スタッフ同士の店内連絡に使えます。\n\nお店で特によく使う連絡はどれですか？\n\nhttps://line.me/S/sticker/37300196",
+        "x": "忙しい美容室の予約確認やヘルプ連絡に。ハサミのキャラが、施術・補充・閉店作業まで24個で伝えます。\nhttps://line.me/S/sticker/37300196"
+      },
+      "patterns": {
+        "threads": "共感・使用場面型",
+        "x": "使用場面型"
+      },
+      "openers": {
+        "threads": "予約の確認やヘルプのお願い。忙しい美容室では、声をかけたい相手が施術中ということもあります。短い連絡を共有できると、次に何をするかが伝わりやすくなります。",
+        "x": "忙しい美容室の予約確認やヘルプ連絡に。ハサミのキャラが、施術・補充・閉店作業まで24個で伝えます。"
+      },
+      "verified_examples": {
+        "words": [
+          "今日の予約確認します",
+          "カラーのヘルプお願い",
+          "タオル補充お願いします"
+        ],
+        "source": "https://store.line.me/stickershop/product/37300196/ja",
+        "image_sha256": "08178d11ebf951db9e088e8ec3a16251d8dbb1d0adf670afd98de9f73f86a126",
+        "checked": "2026-10-26",
+        "method": "公式LINE画像全点を収録順で一覧化し、使用例とキャラを目視照合"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-26T09:52:00+09:00",
+          "reason": "営業中の予約確認とスタッフ間の応援依頼。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-26T09:52:00+09:00",
+          "reason": "営業中の予約確認とスタッフ間の応援依頼。"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37300196.jpg"
+    },
+    {
+      "sticker_id": "37255459",
+      "title": "在宅勤務の家族連絡｜会議・昼食・家事",
+      "count": 24,
+      "image_sha256": "fda0af4a41a2e158b4fd4452d69acc79c7a2c83408cf0320093bb6e173bf7ca4",
+      "image_file": "line/assets/daily-20261026-37255459.jpg",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008905/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008906/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008907/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008908/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008909/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008910/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008911/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008912/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008913/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008914/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008915/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008916/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008917/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008918/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008919/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008920/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008921/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008922/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008923/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008924/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008925/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008926/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008927/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914008928/android/sticker.png?v=1"
+      ],
+      "author_id": "242076",
+      "product_url": "https://store.line.me/stickershop/product/37255459/ja",
+      "share_url": "https://line.me/S/sticker/37255459",
+      "selection_type": "existing_unpromoted",
+      "length_class": {
+        "threads": "long",
+        "x": "detailed"
+      },
+      "texts": {
+        "threads": "家で仕事をしていると、会議の始まりと家族の用事が重なることがあります。声をかけていい時間や昼食の予定を先に伝えられると、お互い少し動きやすくなります。\n\n💬「今から会議だよ！」\n🌿「お昼は家で食べるね」\n✨「宅配便お願い！」\n\nパソコンに向かうキャラが、会議・昼食・家事の予定を伝える24個です。在宅勤務中の家族への連絡に。\n\n在宅勤務中、家族に先に伝えたいことは何ですか？\n\nhttps://line.me/S/sticker/37255459",
+        "x": "会議が始まる前に、家族へひと言。在宅勤務中の会議・昼食・宅配便・家事の連絡を伝える24個です。\nhttps://line.me/S/sticker/37255459"
+      },
+      "patterns": {
+        "threads": "共感・使用場面型",
+        "x": "使用場面型"
+      },
+      "openers": {
+        "threads": "家で仕事をしていると、会議の始まりと家族の用事が重なることがあります。声をかけていい時間や昼食の予定を先に伝えられると、お互い少し動きやすくなります。",
+        "x": "会議が始まる前に、家族へひと言。在宅勤務中の会議・昼食・宅配便・家事の連絡を伝える24個です。"
+      },
+      "verified_examples": {
+        "words": [
+          "今から会議だよ！",
+          "お昼は家で食べるね",
+          "宅配便お願い！"
+        ],
+        "source": "https://store.line.me/stickershop/product/37255459/ja",
+        "image_sha256": "fda0af4a41a2e158b4fd4452d69acc79c7a2c83408cf0320093bb6e173bf7ca4",
+        "checked": "2026-10-26",
+        "method": "公式LINE画像全点を収録順で一覧化し、使用例とキャラを目視照合"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-26T11:03:00+09:00",
+          "reason": "昼食前に会議や家族の用事を共有する時間。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-26T11:03:00+09:00",
+          "reason": "昼食前に会議や家族の用事を共有する時間。"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37255459.jpg"
+    },
+    {
+      "sticker_id": "37281072",
+      "title": "ありがとう｜うさぎの感謝・お礼・返信",
+      "count": 24,
+      "image_sha256": "e120e889e705b65549f9367c8c050507bab46290fa9128e5f62973673854437d",
+      "image_file": "line/assets/daily-20261026-37281072.jpg",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604273/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604274/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604275/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604276/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604277/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604278/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604279/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604280/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604281/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604282/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604283/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604284/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604285/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604286/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604287/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604288/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604289/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604290/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604291/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604292/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604293/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604294/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604295/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914604296/android/sticker.png?v=1"
+      ],
+      "author_id": "242076",
+      "product_url": "https://store.line.me/stickershop/product/37281072/ja",
+      "share_url": "https://line.me/S/sticker/37281072",
+      "selection_type": "existing_unpromoted",
+      "length_class": {
+        "threads": "medium",
+        "x": "medium"
+      },
+      "texts": {
+        "threads": "手伝ってもらったお礼、あと回しにしていませんか？ひと言でも感謝を返したいときに。\n\n💬「手伝ってくれてありがとう」\n🌿「早い対応ありがとう」\n\nうさぎが感謝を届ける24個。家族や同僚へのお礼に使えます。\n\n今日、誰にありがとうを伝えたいですか？\n\nhttps://line.me/S/sticker/37281072",
+        "x": "手伝ってもらったら、昼休みにひと言お礼を。うさぎが対応や気遣いへの感謝を伝える24個です。\nhttps://line.me/S/sticker/37281072"
+      },
+      "patterns": {
+        "threads": "共感・使用場面型",
+        "x": "使用場面型"
+      },
+      "openers": {
+        "threads": "手伝ってもらったお礼、あと回しにしていませんか？ひと言でも感謝を返したいときに。",
+        "x": "手伝ってもらったら、昼休みにひと言お礼を。うさぎが対応や気遣いへの感謝を伝える24個です。"
+      },
+      "verified_examples": {
+        "words": [
+          "手伝ってくれてありがとう",
+          "早い対応ありがとう"
+        ],
+        "source": "https://store.line.me/stickershop/product/37281072/ja",
+        "image_sha256": "e120e889e705b65549f9367c8c050507bab46290fa9128e5f62973673854437d",
+        "checked": "2026-10-26",
+        "method": "公式LINE画像全点を収録順で一覧化し、使用例とキャラを目視照合"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-26T12:03:00+09:00",
+          "reason": "午前中に助けてもらった相手へ昼休みに感謝を返す場面。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-26T12:03:00+09:00",
+          "reason": "午前中に助けてもらった相手へ昼休みに感謝を返す場面。"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37281072.jpg"
+    },
+    {
+      "sticker_id": "37167906",
+      "title": "よかったね・おめでとう｜返信リアクション",
+      "count": 16,
+      "image_sha256": "0120e47fcdcde209cd40bc072c2ffd7f0f4ba25638a8815071a4249eee3c4948",
+      "image_file": "line/assets/daily-20261026-37167906.jpg",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909009/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909010/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909011/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909012/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909013/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909014/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909015/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909016/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909017/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909018/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909019/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909020/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909021/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909022/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909023/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909024/android/sticker.png?v=1"
+      ],
+      "author_id": "242076",
+      "product_url": "https://store.line.me/stickershop/product/37167906/ja",
+      "share_url": "https://line.me/S/sticker/37167906",
+      "selection_type": "existing_unpromoted",
+      "length_class": {
+        "threads": "medium",
+        "x": "medium"
+      },
+      "texts": {
+        "threads": "うれしい報告には、一緒に喜ぶ返事を。短い返信でも「よかった」の気持ちを届けたいときに。\n\n💬「よかったね！」\n🌿「無事でよかった！」\n\n明るい文字と星で喜びや安心を伝える16個です。\n\n最近、一緒に喜んだ出来事はありますか？\n\nhttps://line.me/S/sticker/37167906",
+        "x": "うれしい知らせにも、無事の報告にも。「よかったね！」の気持ちを明るい文字と星で伝える16個です。\nhttps://line.me/S/sticker/37167906"
+      },
+      "patterns": {
+        "threads": "共感・使用場面型",
+        "x": "使用場面型"
+      },
+      "openers": {
+        "threads": "うれしい報告には、一緒に喜ぶ返事を。短い返信でも「よかった」の気持ちを届けたいときに。",
+        "x": "うれしい知らせにも、無事の報告にも。「よかったね！」の気持ちを明るい文字と星で伝える16個です。"
+      },
+      "verified_examples": {
+        "words": [
+          "よかったね！",
+          "無事でよかった！"
+        ],
+        "source": "https://store.line.me/stickershop/product/37167906/ja",
+        "image_sha256": "0120e47fcdcde209cd40bc072c2ffd7f0f4ba25638a8815071a4249eee3c4948",
+        "checked": "2026-10-26",
+        "method": "公式LINE画像全点を収録順で一覧化し、使用例とキャラを目視照合"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-26T12:35:00+09:00",
+          "reason": "昼休みに届いた報告や近況へ喜びと安心を返す場面。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-26T12:35:00+09:00",
+          "reason": "昼休みに届いた報告や近況へ喜びと安心を返す場面。"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37167906.jpg"
+    },
+    {
+      "sticker_id": "37344350",
+      "title": "ゴルフコンペ｜幹事・受付・結果連絡・出欠",
+      "count": 24,
+      "image_sha256": "471fa994194f8c5fae454229f9c4134864bb7d13d85d5594961daa4ff8367d07",
+      "image_file": "line/assets/daily-20261026-37344350.jpg",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105409/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105410/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105411/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105412/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105413/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105414/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105415/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105416/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105417/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105418/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105419/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105420/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105421/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105422/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105423/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105424/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105425/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105426/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105427/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105428/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105429/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105430/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105431/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105432/android/sticker.png?v=1"
+      ],
+      "author_id": "242076",
+      "product_url": "https://store.line.me/stickershop/product/37344350/ja",
+      "share_url": "https://line.me/S/sticker/37344350",
+      "selection_type": "existing_unpromoted",
+      "length_class": {
+        "threads": "long",
+        "x": "detailed"
+      },
+      "texts": {
+        "threads": "ゴルフコンペの幹事をすると、出欠やスタート時間、当日の結果まで連絡が続きます。参加者にもひと目で伝わる言葉がそろっていると、確認のやり取りに使いやすくなります。\n\n💬「参加受付中です！」\n🌿「スタート時間確認！」\n✨「結果発表します！」\n\nゴルフ道具のイラストで、募集から表彰式・会費確認まで伝える24個。幹事と参加者の連絡に。\n\nコンペの準備で、連絡が一番増えるのはいつですか？\n\nhttps://line.me/S/sticker/37344350",
+        "x": "コンペ幹事さんの出欠確認から結果発表まで。参加者への案内や会費確認に使える24個です。\nhttps://line.me/S/sticker/37344350"
+      },
+      "patterns": {
+        "threads": "共感・使用場面型",
+        "x": "使用場面型"
+      },
+      "openers": {
+        "threads": "ゴルフコンペの幹事をすると、出欠やスタート時間、当日の結果まで連絡が続きます。参加者にもひと目で伝わる言葉がそろっていると、確認のやり取りに使いやすくなります。",
+        "x": "コンペ幹事さんの出欠確認から結果発表まで。参加者への案内や会費確認に使える24個です。"
+      },
+      "verified_examples": {
+        "words": [
+          "参加受付中です！",
+          "スタート時間確認！",
+          "結果発表します！"
+        ],
+        "source": "https://store.line.me/stickershop/product/37344350/ja",
+        "image_sha256": "471fa994194f8c5fae454229f9c4134864bb7d13d85d5594961daa4ff8367d07",
+        "checked": "2026-10-26",
+        "method": "公式LINE画像全点を収録順で一覧化し、使用例とキャラを目視照合"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-26T14:06:00+09:00",
+          "reason": "午後のコンペ準備、参加者確認や結果共有に合う場面。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-26T14:06:00+09:00",
+          "reason": "午後のコンペ準備、参加者確認や結果共有に合う場面。"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37344350.jpg"
+    },
+    {
+      "sticker_id": "37281057",
+      "title": "家庭菜園仲間｜水やり・収穫・園芸連絡",
+      "count": 16,
+      "image_sha256": "5a70d26b095d6b19adba8f6aa3a7430f47a7d912c414dfb4c1f20fc0ac95fd5d",
+      "image_file": "line/assets/daily-20261026-37281057.jpg",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603953/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603954/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603955/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603956/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603957/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603958/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603959/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603960/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603961/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603962/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603963/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603964/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603965/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603966/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603967/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603968/android/sticker.png?v=1"
+      ],
+      "author_id": "242076",
+      "product_url": "https://store.line.me/stickershop/product/37281057/ja",
+      "share_url": "https://line.me/S/sticker/37281057",
+      "selection_type": "existing_unpromoted",
+      "length_class": {
+        "threads": "medium",
+        "x": "medium"
+      },
+      "texts": {
+        "threads": "育ち具合を知らせたり、水やりを頼んだり。家庭菜園の小さな連絡を家族と共有しませんか？\n\n💬「水やりお願い」\n🌿「収穫したよ！」\n\nトマトのキャラが、苗・収穫・おすそ分けを伝える16個です。\n\n今、何を育てていますか？\n\nhttps://line.me/S/sticker/37281057",
+        "x": "水やりのお願いや収穫報告を、トマトのキャラで。家庭菜園の家族・仲間に送れる16個です。\nhttps://line.me/S/sticker/37281057"
+      },
+      "patterns": {
+        "threads": "共感・使用場面型",
+        "x": "使用場面型"
+      },
+      "openers": {
+        "threads": "育ち具合を知らせたり、水やりを頼んだり。家庭菜園の小さな連絡を家族と共有しませんか？",
+        "x": "水やりのお願いや収穫報告を、トマトのキャラで。家庭菜園の家族・仲間に送れる16個です。"
+      },
+      "verified_examples": {
+        "words": [
+          "水やりお願い",
+          "収穫したよ！"
+        ],
+        "source": "https://store.line.me/stickershop/product/37281057/ja",
+        "image_sha256": "5a70d26b095d6b19adba8f6aa3a7430f47a7d912c414dfb4c1f20fc0ac95fd5d",
+        "checked": "2026-10-26",
+        "method": "公式LINE画像全点を収録順で一覧化し、使用例とキャラを目視照合"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-26T15:22:00+09:00",
+          "reason": "日中の畑の様子や夕方前の水やりを共有する時間。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-26T15:22:00+09:00",
+          "reason": "日中の畑の様子や夕方前の水やりを共有する時間。"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37281057.jpg"
+    },
+    {
+      "sticker_id": "37293691",
+      "title": "バンド仲間の連絡｜スタジオ練習・音合わせ",
+      "count": 24,
+      "image_sha256": "18a19e415c8547881183ef936845b51b388da7cbcb3fd7c7c11c5f641ab833d4",
+      "image_file": "line/assets/daily-20261026-37293691.jpg",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908945/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908946/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908947/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908948/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908949/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908950/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908951/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908952/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908953/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908954/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908955/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908956/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908957/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908958/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908959/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908960/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908961/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908962/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908963/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908964/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908965/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908966/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908967/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914908968/android/sticker.png?v=1"
+      ],
+      "author_id": "242076",
+      "product_url": "https://store.line.me/stickershop/product/37293691/ja",
+      "share_url": "https://line.me/S/sticker/37293691",
+      "selection_type": "existing_unpromoted",
+      "length_class": {
+        "threads": "long",
+        "x": "detailed"
+      },
+      "texts": {
+        "threads": "仕事や学校のあとにスタジオへ集まる日は、到着時刻や機材の準備を共有したくなります。演奏の前後に短く連絡できると、音合わせの相談も始めやすくなります。\n\n💬「スタジオ着いた！」\n🌿「音量ちょっと下げよう」\n✨「録音送るね」\n\n小さなバンドメンバーが、集合・機材・テンポ・録音共有を伝える24個。バンド仲間との練習連絡に。\n\n音合わせの前に、よく確認することは何ですか？\n\nhttps://line.me/S/sticker/37293691",
+        "x": "スタジオ集合から音合わせ、録音共有まで。小さなバンドメンバーが練習前後の連絡を伝える24個です。\nhttps://line.me/S/sticker/37293691"
+      },
+      "patterns": {
+        "threads": "共感・使用場面型",
+        "x": "使用場面型"
+      },
+      "openers": {
+        "threads": "仕事や学校のあとにスタジオへ集まる日は、到着時刻や機材の準備を共有したくなります。演奏の前後に短く連絡できると、音合わせの相談も始めやすくなります。",
+        "x": "スタジオ集合から音合わせ、録音共有まで。小さなバンドメンバーが練習前後の連絡を伝える24個です。"
+      },
+      "verified_examples": {
+        "words": [
+          "スタジオ着いた！",
+          "音量ちょっと下げよう",
+          "録音送るね"
+        ],
+        "source": "https://store.line.me/stickershop/product/37293691/ja",
+        "image_sha256": "18a19e415c8547881183ef936845b51b388da7cbcb3fd7c7c11c5f641ab833d4",
+        "checked": "2026-10-26",
+        "method": "公式LINE画像全点を収録順で一覧化し、使用例とキャラを目視照合"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-26T17:24:00+09:00",
+          "reason": "仕事・学校後のスタジオ集合や機材準備を想定。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-26T17:24:00+09:00",
+          "reason": "仕事・学校後のスタジオ集合や機材準備を想定。"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37293691.jpg"
+    },
+    {
+      "sticker_id": "37167924",
+      "title": "編み物・ニッター｜毛糸の進捗・相談連絡",
+      "count": 24,
+      "image_sha256": "dd8d9b730add5a40ba972845eb8eeeb1c4924502826aad1cb033e12c5bbcd4d9",
+      "image_file": "line/assets/daily-20261026-37167924.jpg",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909385/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909386/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909387/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909388/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909389/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909390/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909391/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909392/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909393/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909394/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909395/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909396/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909397/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909398/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909399/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909400/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909401/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909402/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909403/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909404/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909405/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909406/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909407/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909408/android/sticker.png?v=1"
+      ],
+      "author_id": "242076",
+      "product_url": "https://store.line.me/stickershop/product/37167924/ja",
+      "share_url": "https://line.me/S/sticker/37167924",
+      "selection_type": "existing_unpromoted",
+      "length_class": {
+        "threads": "medium",
+        "x": "medium"
+      },
+      "texts": {
+        "threads": "編みかけを見せたいけれど、途中でもいいかな。そんな進捗報告や、編み方の相談に。\n\n💬「ここまで編めた！」\n🌿「ここ教えて〜」\n\nピンクの毛糸キャラが、制作途中の相談から完成まで伝える24個です。\n\n今、何を編んでいますか？\n\nhttps://line.me/S/sticker/37167924",
+        "x": "「ここまで編めた！」を編み物仲間へ。ピンクの毛糸キャラが進捗・編み方の相談・完成を伝える24個です。\nhttps://line.me/S/sticker/37167924"
+      },
+      "patterns": {
+        "threads": "共感・使用場面型",
+        "x": "使用場面型"
+      },
+      "openers": {
+        "threads": "編みかけを見せたいけれど、途中でもいいかな。そんな進捗報告や、編み方の相談に。",
+        "x": "「ここまで編めた！」を編み物仲間へ。ピンクの毛糸キャラが進捗・編み方の相談・完成を伝える24個です。"
+      },
+      "verified_examples": {
+        "words": [
+          "ここまで編めた！",
+          "ここ教えて〜"
+        ],
+        "source": "https://store.line.me/stickershop/product/37167924/ja",
+        "image_sha256": "dd8d9b730add5a40ba972845eb8eeeb1c4924502826aad1cb033e12c5bbcd4d9",
+        "checked": "2026-10-26",
+        "method": "公式LINE画像全点を収録順で一覧化し、使用例とキャラを目視照合"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-26T18:46:00+09:00",
+          "reason": "夕方からの編み物時間に進捗や相談を送る場面。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-26T18:46:00+09:00",
+          "reason": "夕方からの編み物時間に進捗や相談を送る場面。"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37167924.jpg"
+    },
+    {
+      "sticker_id": "37239953",
+      "title": "資格試験・勉強仲間｜過去問・進捗・応援",
+      "count": 24,
+      "image_sha256": "994b0e8f3de9b7342a879ef384f5569a635156d87cf31e3020db5beaa67d2581",
+      "image_file": "line/assets/daily-20261026-37239953.jpg",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639457/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639458/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639459/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639460/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639461/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639462/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639463/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639464/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639465/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639466/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639467/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639468/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639469/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639470/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639471/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639472/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639473/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639474/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639475/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639476/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639477/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639478/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639479/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639480/android/sticker.png?v=1"
+      ],
+      "author_id": "242076",
+      "product_url": "https://store.line.me/stickershop/product/37239953/ja",
+      "share_url": "https://line.me/S/sticker/37239953",
+      "selection_type": "existing_unpromoted",
+      "length_class": {
+        "threads": "long",
+        "x": "detailed"
+      },
+      "texts": {
+        "threads": "仕事のあとに机へ向かっても、思うほど進まない夜があります。勉強仲間と小さな進捗や分からない所を伝え合えると、次の一問に取りかかるきっかけになるかもしれません。\n\n💬「今から勉強します」\n🌿「一問進めた！」\n✨「一緒にがんばろう」\n\n机に向かうキャラが、過去問・復習・休憩・応援を伝える24個です。資格試験や勉強仲間との連絡に。\n\n今夜の勉強、まず何から始めますか？\n\nhttps://line.me/S/sticker/37239953",
+        "x": "勉強仲間に「一問進めた！」。過去問・復習の進捗から休憩や応援まで、気持ちを共有する24個です。\nhttps://line.me/S/sticker/37239953"
+      },
+      "patterns": {
+        "threads": "共感・使用場面型",
+        "x": "使用場面型"
+      },
+      "openers": {
+        "threads": "仕事のあとに机へ向かっても、思うほど進まない夜があります。勉強仲間と小さな進捗や分からない所を伝え合えると、次の一問に取りかかるきっかけになるかもしれません。",
+        "x": "勉強仲間に「一問進めた！」。過去問・復習の進捗から休憩や応援まで、気持ちを共有する24個です。"
+      },
+      "verified_examples": {
+        "words": [
+          "今から勉強します",
+          "一問進めた！",
+          "一緒にがんばろう"
+        ],
+        "source": "https://store.line.me/stickershop/product/37239953/ja",
+        "image_sha256": "994b0e8f3de9b7342a879ef384f5569a635156d87cf31e3020db5beaa67d2581",
+        "checked": "2026-10-26",
+        "method": "公式LINE画像全点を収録順で一覧化し、使用例とキャラを目視照合"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-26T20:12:00+09:00",
+          "reason": "夜の資格勉強の開始と進捗共有に合う時間。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-26T20:12:00+09:00",
+          "reason": "夜の資格勉強の開始と進捗共有に合う時間。"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37239953.jpg"
+    },
+    {
+      "sticker_id": "37281056",
+      "title": "おつかれさま｜ねぎらい・休息・気づかい",
+      "count": 24,
+      "image_sha256": "60238e78151e18214d816cced94395c8b022801b10195921de2b41fe72d90ad2",
+      "image_file": "line/assets/daily-20261026-37281056.jpg",
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603929/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603930/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603931/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603932/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603933/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603934/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603935/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603936/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603937/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603938/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603939/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603940/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603941/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603942/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603943/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603944/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603945/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603946/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603947/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603948/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603949/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603950/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603951/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603952/android/sticker.png?v=1"
+      ],
+      "author_id": "242076",
+      "product_url": "https://store.line.me/stickershop/product/37281056/ja",
+      "share_url": "https://line.me/S/sticker/37281056",
+      "selection_type": "existing_unpromoted",
+      "length_class": {
+        "threads": "medium",
+        "x": "medium"
+      },
+      "texts": {
+        "threads": "一日が終わるころ、頑張った相手にひと言。休んでほしい気持ちを、やさしく伝えたい夜に。\n\n💬「今日もおつかれさま」\n🌿「ゆっくり休んでね」\n\n湯のみのキャラが、ねぎらいと気づかいを伝える24個です。\n\nおつかれさまを届けたい相手はいますか？\n\nhttps://line.me/S/sticker/37281056",
+        "x": "一日の終わりに、ねぎらいをひと言。やさしい湯のみが「ゆっくり休んでね」を届ける24個です。\nhttps://line.me/S/sticker/37281056"
+      },
+      "patterns": {
+        "threads": "共感・使用場面型",
+        "x": "使用場面型"
+      },
+      "openers": {
+        "threads": "一日が終わるころ、頑張った相手にひと言。休んでほしい気持ちを、やさしく伝えたい夜に。",
+        "x": "一日の終わりに、ねぎらいをひと言。やさしい湯のみが「ゆっくり休んでね」を届ける24個です。"
+      },
+      "verified_examples": {
+        "words": [
+          "今日もおつかれさま",
+          "ゆっくり休んでね"
+        ],
+        "source": "https://store.line.me/stickershop/product/37281056/ja",
+        "image_sha256": "60238e78151e18214d816cced94395c8b022801b10195921de2b41fe72d90ad2",
+        "checked": "2026-10-26",
+        "method": "公式LINE画像全点を収録順で一覧化し、使用例とキャラを目視照合"
+      },
+      "timing": {
+        "x": {
+          "scheduled_at": "2026-10-26T21:44:00+09:00",
+          "reason": "夜の仕事終わりや就寝前に休息をすすめる場面。"
+        },
+        "threads": {
+          "scheduled_at": "2026-10-26T21:44:00+09:00",
+          "reason": "夜の仕事終わりや就寝前に休息をすすめる場面。"
+        }
+      },
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f6f50e1fd7ec0c0482480722fd7b0c710aecdb04/stamps/daily-20261026-37281056.jpg"
+    }
+  ],
+  "length_test": {
+    "threads": {
+      "medium": 5,
+      "long": 5
+    },
+    "x": {
+      "medium": 5,
+      "detailed": 5
+    }
+  },
+  "selection_summary": {
+    "latest": 0,
+    "existing_unpromoted": 10,
+    "sales_verified": 0,
+    "note": "本日取得のBuffer全188件と10/20〜25台帳を照合。新着は宣伝済みのため未宣伝作品を優先。高閲覧特例は実測取得不能のため保留。"
+  },
+  "approval_basis": "2026-10-26 user requested same-day production reservations"
+}

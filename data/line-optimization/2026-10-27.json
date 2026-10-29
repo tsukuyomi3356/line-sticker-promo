@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-27",
+  "sources": [
+    "data/line-observations/2026-10-27.json"
+  ],
+  "missing_sources": [],
+  "measured_posts": 5,
+  "groups": [],
+  "decision": "keep_baseline_insufficient_evidence",
+  "experiments": [],
+  "daily_counts": {
+    "threads": 10,
+    "x": 10
+  },
+  "sales_policy": "Use observed LINE item revenue separately; never infer sales from revenue/52 or assign to an SNS post.",
+  "external_policy": "Optional structural inspiration only; no fabricated views, copied text/images, or assumed sales.",
+  "applied_changes": []
+}

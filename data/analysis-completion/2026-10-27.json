@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-27",
+  "service": "LINE",
+  "completion_checked_at": "2026-10-27T05:00:21+09:00",
+  "analysis_completed_at": "2026-10-27T01:33:00+09:00",
+  "observation_reference": "data/line-observations/2026-10-27.json",
+  "optimization_reference": "data/line-optimization/2026-10-27.json",
+  "report_reference": "reports/2026-10-27.md",
+  "readable": true,
+  "decision": "keep_baseline_insufficient_evidence",
+  "missing_reason": [
+    "比較可能な同条件群が不足",
+    "LINE Creators内部IDとLINE STORE商品IDの照合未完了",
+    "未表示作品を販売ゼロとみなさない",
+    "日別推移の正確値未取得"
+  ],
+  "five_am_action": "saved_analysis_reused_no_reanalysis"
+}
