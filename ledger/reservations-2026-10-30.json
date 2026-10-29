@@ -76,6 +76,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-30:x:37554947",
+      "service": "x",
+      "sticker_id": "37554947",
+      "title": "じわじわ笑う返事｜面白い日常リアクション",
+      "text": "笑いがこみ上げる気持ちを表情で返すスタンプです。「じわじわ来た…笑」「ちょっと待って笑う！」\nhttps://line.me/S/sticker/37554947",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37554947.jpg",
+      "image_sha256": "99d79f10e92abe74f7283229139c11248ad8a28c4e17952cb1e4c150d78e09f4",
+      "pattern": "用途紹介",
+      "opener": "笑いがこみ上げる気持ちを表情で返すスタンプです。「じわじわ来た…笑」「ちょっと待って笑う！」",
+      "scheduled_at": "2026-10-30T12:05:00+09:00",
+      "state": "attempting",
+      "time_reason": "昼休みの友人との雑談に合わせる",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
