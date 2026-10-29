@@ -190,6 +190,24 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-30:threads:37554995",
+      "service": "threads",
+      "sticker_id": "37554995",
+      "title": "農家の収穫・選果・出荷｜作業連絡",
+      "text": "畑の朝は、作業が始まると長文を打つ余裕がない。\n\n進み具合をひと言で伝えたいとき、どんな連絡が一番助かりますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37554995.jpg",
+      "image_sha256": "f588055b6a2048945fd51e09d59097dd4b3fdf9900579c233038f5f9db7bf13b",
+      "pattern": "共感・質問親＋用途返信",
+      "opener": "畑の朝は、作業が始まると長文を打つ余裕がない。",
+      "scheduled_at": "2026-10-30T07:10:00+09:00",
+      "state": "attempting",
+      "thread_reply": "収穫から出荷までの作業連絡を短く伝えるスタンプです。\n\n「これから収穫始めます！」\n「本日の出荷完了です！」\n\n農作業の開始・完了を仲間に知らせるときに。 全24種類。\n\nhttps://line.me/S/sticker/37554995",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175513/android/sticker.png?v=1",
+      "threads_main_image_sha256": "d7ce1b591990fb91f1bcdd2954fdd90ad6bd62f6d9ba4660a50969a9ad8a8874",
+      "time_reason": "農作業開始前の朝の連絡に合わせる",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
