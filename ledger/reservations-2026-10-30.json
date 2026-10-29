@@ -305,6 +305,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-10-30:threads:37554864",
+      "service": "threads",
+      "sticker_id": "37554864",
+      "title": "〇〇のように18｜自然の面白い例え",
+      "text": "急いでいるつもりでも、進み方は氷河級。\n\nそんな日もあれば、湖みたいに穏やかな日も。今日はどっち？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37554864.jpg",
+      "image_sha256": "c42d5744d9c43d822cd330c446cd1db95d72249824a53ba5be009a84d8a53c20",
+      "pattern": "共感・質問親＋用途返信",
+      "opener": "急いでいるつもりでも、進み方は氷河級。",
+      "scheduled_at": "2026-10-30T12:35:00+09:00",
+      "state": "attempting",
+      "thread_reply": "自然の景色にたとえた面白い返事のスタンプです。\n\n「湖のように心は穏やかです」\n「氷河のようにゆっくり進んでる」\n\n近況や気分を少しユーモラスに伝えたいときに。 全16種類。\n\nhttps://line.me/S/sticker/37554864",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921172585/android/sticker.png?v=1",
+      "threads_main_image_sha256": "27d8f440d5f0d7abd8c0484b64cc94caa5d5da867064a2a0b456f92f72a93819",
+      "time_reason": "昼休みの気分共有に合わせる",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
