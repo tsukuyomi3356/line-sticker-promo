@@ -126,7 +126,7 @@
       "pattern": "用途紹介",
       "opener": "家族や夫婦の夕食相談を短く伝えるスタンプです。「今夜なに食べたい？」「今日は片付けも少なめにしたい…」",
       "scheduled_at": "2026-10-30T17:15:00+09:00",
-      "state": "created",
+      "state": "verified",
       "time_reason": "夕食の買い物・準備前の相談に合わせる",
       "timing_fallback": false,
       "post_id": "6ae37b983361c982e45cf3c8",
