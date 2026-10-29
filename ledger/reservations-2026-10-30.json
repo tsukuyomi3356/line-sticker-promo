@@ -171,6 +171,21 @@
       "asset_ids": [
         null
       ]
+    },
+    {
+      "key": "2026-10-30:x:37480559",
+      "service": "x",
+      "sticker_id": "37480559",
+      "title": "〇〇のように14｜ホラーな面白い日常返信",
+      "text": "ホラーなものにたとえて日常の気分を返せるスタンプです。「幽霊のようにそっと見守り中」「がいこつのように骨身にしみる…」\nhttps://line.me/S/sticker/37480559",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/26d2ef32c9d03603061a41ffd0c56432f2db2599/stamps/daily-20261027-37480559.jpg",
+      "image_sha256": "a7b8e715c5008bd95f064a48aa39bd447682aad452262b0fc7254cf31219476b",
+      "pattern": "用途紹介",
+      "opener": "ホラーなものにたとえて日常の気分を返せるスタンプです。「幽霊のようにそっと見守り中」「がいこつのように骨身にしみる…」",
+      "scheduled_at": "2026-10-30T21:10:00+09:00",
+      "state": "attempting",
+      "time_reason": "夜の友達との雑談で使うホラーな返信として再紹介",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
