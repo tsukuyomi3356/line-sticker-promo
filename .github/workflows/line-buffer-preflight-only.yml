@@ -1,0 +1,21 @@
+name: LINE Buffer Threads queue preflight (read-only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/safe-daily-promo-20261021
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check linked Threads channel and complete Buffer scheduling history
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          INCLUDE_FULL_HISTORY: "true"
+        run: python scripts/buffer_daily_preflight.py
