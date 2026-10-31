@@ -11,7 +11,7 @@ from urllib.error import HTTPError
 from zoneinfo import ZoneInfo
 from buffer_transport import call as buffer_call
 JST=ZoneInfo('Asia/Tokyo')
-EXPECTED={'x':'netasama5','threads':'tsukuyomi3356'}
+EXPECTED={'threads':'tsukuyomi3356'}  # X disconnected: Threads-only new reservations
 BRANCH='feature/safe-daily-promo-20261021'
 REPO='tsukuyomi3356/line-sticker-promo'
 DAY=os.environ.get('PROMO_DATE',datetime.now(JST).date().isoformat())
@@ -206,6 +206,7 @@ def choose_timing(product,service,posts,cid):
 
 def build_create_mutation(e,cid):
     """Create a single, atomic Buffer reservation. No API calls are made here."""
+    check(e.get('service')=='threads','X publishing is disabled: Threads-only reservations')
     fields='text:'+json.dumps(e['text'],ensure_ascii=False)+',channelId:'+json.dumps(cid)+',schedulingType:automatic,mode:customScheduled,dueAt:'+json.dumps(e['scheduled_at'])
     image='{image:{url:'+json.dumps(e['image_url'])+'}}'
     if e['service']=='threads' and e.get('thread_reply'):
@@ -221,7 +222,7 @@ def build_create_mutation(e,cid):
 
 def main():
     req=json.loads(Path(sys.argv[1]).read_text());validate(req)
-    mapped=channels(); posts=[]
+    mapped=channels(); check(set(mapped)==set(EXPECTED),'Only the expected Threads channel may be scheduled'); posts=[]
     for oid in set(o for o,c in mapped.values()):posts.extend(history(oid))
     check(all(p['status']!='scheduled' or p['dueAt'] for p in posts),'Invalid scheduled timestamp')
     # Revalidate ownership, sale state and exact sticker count before any writes.
@@ -262,6 +263,9 @@ def main():
         if not previous or not j['posts']: j['analysis_context']=context
     # Unknown outcomes remain held across reruns, even if a read returns no match.
     for e in j['posts']:
+        # Preserve historical X entries in the ledger without requiring the disconnected X channel.
+        if e.get('service') not in EXPECTED:
+            continue
         matches=[p for p in posts if (p['id']==e.get('post_id') or
                  (not e.get('post_id') and e['state'] in ('attempting','unknown') and verify(p,e,mapped[e['service']][1])))
                  and p['channelId']==mapped[e['service']][1] and p['text']==e['text'] and (verify(p,e,mapped[e['service']][1]) or (p['status']=='sent' and e['state']=='verified' and (len(p.get('assets',[]))==1 or bool((p.get('metadata') or {}).get('thread')))))]
