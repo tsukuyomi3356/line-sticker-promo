@@ -10,7 +10,7 @@ from zoneinfo import ZoneInfo
 
 JST = ZoneInfo("Asia/Tokyo")
 AUTHOR = "242076"
-CHANNELS = {"x", "threads"}
+CHANNELS = {"threads"}  # X disconnected: reject new X requests
 ID = re.compile(r"^[0-9]{7,12}$")
 URL = re.compile(r"^https://(?:store\.line\.me/stickershop/product|line\.me/S/sticker)/([0-9]{7,12})(?:[/?#].*)?$")
 IMAGE = re.compile(r"^https://raw\.githubusercontent\.com/tsukuyomi3356/line-sticker-promo-assets/[^\s]+\.(?:jpg|jpeg|png)$")
@@ -28,9 +28,9 @@ def validate(data, today=None, now=None):
     entries = data.get("posts")
     if not isinstance(entries, list):
         return errors + ["posts must be a list"]
-    if len(entries) > 20:
-        errors.append("Maximum 20 entries")
-    per_channel = {"x": [], "threads": []}
+    if len(entries) > 10:
+        errors.append("Maximum 10 Threads entries")
+    per_channel = {"threads": []}
     pairs = set()
     keys = set()
     for index, entry in enumerate(entries):
