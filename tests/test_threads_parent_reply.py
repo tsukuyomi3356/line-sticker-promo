@@ -49,9 +49,8 @@ class ThreadSafety(unittest.TestCase):
         e=entry()
         e.update(service="x",text="商品はこちら "+URL)
         e.pop("thread_reply")
-        query=b.build_create_mutation(e,"x-channel")
-        self.assertIn("assets:[{image:",query)
-        self.assertNotIn("metadata:{threads:",query)
+        with self.assertRaisesRegex(RuntimeError,"X publishing is disabled"):
+            b.build_create_mutation(e,"x-channel")
 
     def test_thread_mutation_has_parent_image_and_reply(self):
         query=b.build_create_mutation(entry(),"threads-channel")
