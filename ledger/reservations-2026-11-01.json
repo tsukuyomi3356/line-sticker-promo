@@ -15,9 +15,14 @@
       "pattern": "共感・質問親＋用途返信",
       "opener": "草野球の出欠確認、毎回メンバーに聞き直していませんか？",
       "scheduled_at": "2026-11-01T15:34:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "time_reason": "週末の草野球チームで次回の出欠や集合を相談する午後",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae61253cf3a3112f3afd473",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ]
 }
