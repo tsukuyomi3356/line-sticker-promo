@@ -68,7 +68,7 @@ def validate(req):
     for p in req['products']:
         sid=p['sticker_id']; check(re.fullmatch(r'\d{7,12}',sid),'Invalid product ID')
         check(p['share_url']=='https://line.me/S/sticker/'+sid,'Sticker share URL mismatch')
-        check(p['author_id']=='242076' and p['count'] in (8,16,24),'Invalid metadata')
+        check(p['author_id']=='242076' and p['count'] in (8,16,24,32,40),'Invalid metadata')
         for s in EXPECTED:
             t=p['texts'][s]
             reply=p.get('thread_reply') if s=='threads' else None
