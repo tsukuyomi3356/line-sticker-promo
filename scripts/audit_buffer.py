@@ -10,6 +10,8 @@ for service,(oid,cid) in mapped.items():
     check(all((b-a).total_seconds()>=3600 or lunch_pair(a,b) for a,b in zip(times,times[1:])),'Adjacent gap is below 60 minutes outside lunch exception')
 j=json.loads(Path('ledger/reservations-'+str(now().date())+'.json').read_text())
 for e in j['posts']:
+    if e.get('service') not in mapped:
+        continue  # Historical X entries are retained, not audited against a disconnected channel.
     p=[p for p in posts if p['id']==e.get('post_id')]
     check(len(p)==1,'Missing/duplicate ledger post ID')
     p=p[0]
@@ -17,4 +19,4 @@ for e in j['posts']:
     check(p['status'] in ('scheduled','sent'),'Unexpected status')
     check(len(p.get('assets',[]))==1 and p['assets'][0]['mimeType'].startswith('image/'),'Missing image')
     if p['status']=='scheduled': check(verify(p,e,p['channelId']),'Scheduled readback mismatch')
-print('LEDGER_AUDIT_PASSED='+str(len(j['posts'])),flush=True)
+print('THREADS_LEDGER_AUDIT_PASSED='+str(sum(e.get('service') in mapped for e in j['posts'])),flush=True)
