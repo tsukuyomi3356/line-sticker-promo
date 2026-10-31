@@ -23,6 +23,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-01:threads:37657820",
+      "service": "threads",
+      "sticker_id": "37657820",
+      "title": "通院付き添い｜病院の送迎・家族への連絡",
+      "text": "家族の病院への付き添い、待っている人への連絡って意外と多くありませんか？\n\n進み具合を短く伝えられると安心ですよね。\n\n付き添いの途中、どんな連絡が一番助かりますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/fd0e6bc96080cbc43d7bf2fae8736af097dc319b/stamps/daily-20261101-37657820.jpg",
+      "image_sha256": "05b671527b9db9ed9dcbd58c20f01b17d3697e1851fa2179d2142361423a6e32",
+      "pattern": "共感・質問親＋用途返信",
+      "opener": "家族の病院への付き添い、待っている人への連絡って意外と多くありませんか？",
+      "scheduled_at": "2026-11-01T06:17:00+09:00",
+      "state": "attempting",
+      "thread_reply": "病院への送迎や診察待ち、会計中など、家族に状況を知らせたいときのスタンプです。\n\n💬「いま迎えに行きます」\n💬「病院に着きました」\n💬「診察が終わりました」\n\n通院の付き添い、家族の送迎連絡に。 全16種類。\n\nhttps://line.me/S/sticker/37657820",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714441/android/sticker.png?v=1",
+      "threads_main_image_sha256": "43fad7aff9515661e44a8a9a906cc0801df7025a0025a4b02d72b2c688e4c018",
+      "time_reason": "家族の通院出発や送迎連絡の前",
+      "timing_fallback": false
     }
   ]
 }
