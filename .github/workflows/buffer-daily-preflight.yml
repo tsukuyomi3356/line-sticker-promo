@@ -1,4 +1,4 @@
-name: Buffer X and Threads queue preflight (read only)
+name: Buffer Threads-only queue preflight (read only)
 on:
   workflow_dispatch:
   push:
