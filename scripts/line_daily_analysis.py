@@ -85,14 +85,14 @@ def analyse(day, snapshots):
     # At most one change candidate per platform/day. Work chooses ONE existing
     # slot for an experiment; all sale/season/rotation/spacing rules still win.
     experiments = []
-    for service in ACCOUNTS:
+    for service in ('threads',):  # X history may be read, but never generates future experiments.
         choices = [c for c in candidates if c['service'] == service]
         if choices:
             experiments.append(dict(choices[0], max_changed_slots=1))
     return {'schema_version': 1, 'date': day, 'sources': sorted(set(sources)),
         'missing_sources': missing, 'measured_posts': len(latest), 'groups': summaries,
         'decision': 'small_experiment_candidates' if experiments else 'keep_baseline_insufficient_evidence',
-        'experiments': experiments, 'daily_counts': {'threads': 10, 'x': 10},
+        'experiments': experiments, 'daily_counts': {'threads': 10, 'x': 0},
         'sales_policy': 'Use observed LINE item revenue separately; never infer sales from revenue/52 or assign to an SNS post.',
         'external_policy': 'Optional structural inspiration only; no fabricated views, copied text/images, or assumed sales.',
         'applied_changes': []}
