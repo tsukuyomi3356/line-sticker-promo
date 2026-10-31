@@ -20,6 +20,15 @@
 6. 23:00 JSTの既存 `main/.github/workflows/line-nightly-reservation.yml` は運用ブランチ `feature/safe-daily-promo-20261021` をcheckoutする。翌日リクエストと `operations/execute-daily.json` の `date=翌日,next_day=true,write=true,verify_only=false`、同日分析ファイル等すべて揃ったときだけ予約を実行する。それ以外は安全スキップ。
 7. 結果は `ledger/reservations-YYYY-MM-DD.json` のBuffer予約ID、チャンネル、日時、親・返信、一覧画像＋mainの順序が読戻し一致した `verified` の件数だけを予約完了と報告。公開成功は予約時刻後に別確認。
 
+## 通常日の所要時間短縮（初回テストと分離）
+
+- 初回の1作品テスト、手動の認証調査、日付限定ワークフローは**通常日には再実施しない**。変更・障害発生時だけ行う。
+- 画像は10作品を単一の公開リポジトリActionでバッチ作成。個別のGitHub画面操作を要求しない。
+- LINE STOREの商品の実在・枚数、画像のSHA256、日次台帳、Bufferの重複/予約枠は毎回検査するが、既存の成功した画像や変わらないソースを無駄に再生成・再調査しない。
+- Buffer作成・読戻しは順序を守り直列実行する。速度優先で並列化、再送、検証省略は行わない。
+- 22:30にChatで翌日分を準備し、既存の23:00 JST cronでGitHubが予約する。GitHubやBufferによる遅延はあり得るため、完了時刻を保証しない。
+- `line-sticker-promo` は予約コード・台帳・23:00スケジューラの現行リポジトリであり削除対象ではない。 `line-sticker-promo-assets` はBufferから画像を取得させる公開保管庫。どちらも必要。
+
 ## トラブル時
 
 - `ASSETS_REPO_TOKEN_MISSING` はprivate→publicの旧テスト専用の認証不足。まず **public assets repo自身の標準Action**を使う。
