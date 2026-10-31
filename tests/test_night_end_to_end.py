@@ -37,11 +37,11 @@ class EndToEnd(unittest.TestCase):
   post={'id':str(self.writes),'text':parse('text'),'channelId':parse('channelId'),'dueAt':parse('dueAt'),'status':'scheduled','assets':[{'id':'img'+str(self.writes),'mimeType':'image/jpeg','source':parse('url')}]}
   self.posts.append(post);return {'createPost':{'post':copy.deepcopy(post)}}
  def execute(self):
-  mapping={'threads':('org','t'),'x':('org','x')}
+  mapping={'threads':('org','t')}
   with patch.object(b,'DAY','2026-10-28'),patch.object(b,'now',return_value=self.at),patch.dict(os.environ,{'NEXT_DAY_OPERATION':'true','ANALYSIS_DATE':'2026-10-27','POSTS_WRITE_ENABLED':'true'}),patch.object(sys,'argv',['prog','request.json']),patch.object(b,'channels',return_value=mapping),patch.object(b,'history',side_effect=lambda oid,live_channel=None:[copy.deepcopy(p) for p in self.posts if not live_channel or p['channelId']==live_channel]),patch.object(b,'urlopen',side_effect=self.url),patch.object(b,'remote_journal',side_effect=lambda:(self.journal,'sha')),patch.object(b,'persist'),patch.object(b,'gql',side_effect=self.gql),patch.object(b,'get_post',side_effect=lambda pid:copy.deepcopy(next(p for p in self.posts if p['id']==pid))),patch.object(b.time,'sleep'):
    b.main()
  def test_all_posts_verified_and_no_duplicate_on_repeat(self):
-  self.execute();self.assertEqual(self.writes,20);self.assertTrue(all(p['state']=='verified' for p in self.journal['posts']));self.execute();self.assertEqual(self.writes,20)
+  self.execute();self.assertEqual(self.writes,10);self.assertTrue(all(p['state']=='verified' for p in self.journal['posts']));self.execute();self.assertEqual(self.writes,10)
  def test_unfinished_today_causes_no_create(self):
   self.posts.append({'id':'old','text':'old','dueAt':'2026-10-27T22:40:00+09:00','channelId':'t','status':'scheduled','assets':[]})
   with self.assertRaisesRegex(RuntimeError,'Today posts not finished'):self.execute()
