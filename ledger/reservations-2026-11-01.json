@@ -219,12 +219,17 @@
       "pattern": "共感・質問親＋用途返信",
       "opener": "ありがとうを伝える言葉って、少し変えるだけで印象が違いますよね。",
       "scheduled_at": "2026-11-01T21:24:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "京都弁・京ことばでお礼や気づかいを伝えるスタンプです。\n\n💬「おおきに！」\n💬「ほんま助かったわ」\n💬「かまへんよ」\n\n家族や友達へのお礼、やさしい返事に。 全16種類。\n\nhttps://line.me/S/sticker/37635385",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162857/android/sticker.png?v=1",
       "threads_main_image_sha256": "52df58b576bd580c77c3ab89a7590df126090a31629f7c6a61b250fa74838b30",
       "time_reason": "夜のゆっくりしたお礼と気づかいのやり取り",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae615cb21c807e9d572f318",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ]
 }
