@@ -127,12 +127,17 @@
       "pattern": "共感・質問親＋用途返信",
       "opener": "静かな場所でおもしろいメッセージが来たら、笑いをこらえるのが大変。",
       "scheduled_at": "2026-11-01T12:05:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "笑いをこらえたいときや不意打ちで吹き出したときのリアクションスタンプです。\n\n💬「真顔のつもり」\n💬「声出さずに爆笑」\n💬「不意打ちは反則！」\n\n昼休みや友達との気軽な雑談に。 全16種類。\n\nhttps://line.me/S/sticker/37644101",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923398609/android/sticker.png?v=1",
       "threads_main_image_sha256": "77ae845256cd25475394f1283ba1528a416373856f1affbe85516bf8ab2653bc",
       "time_reason": "昼休みの友達との面白いやり取り",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae61565cf3a3112f3b0dc91",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ]
 }
