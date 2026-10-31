@@ -92,6 +92,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-01:threads:37657805",
+      "service": "threads",
+      "sticker_id": "37657805",
+      "title": "手が離せない時の返事｜あとで連絡する",
+      "text": "料理中や仕事中、メッセージを読んでもすぐには返せないことってありますよね。\n\n無視じゃなくて、あとで返すことだけ伝えたい。\n\nそんなとき、いつもどう返していますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/fd0e6bc96080cbc43d7bf2fae8736af097dc319b/stamps/daily-20261101-37657805.jpg",
+      "image_sha256": "86edc94a32a171c181ed734fbf2ebfcae866c1ccbc4b9343d5799e68c758f7fc",
+      "pattern": "共感・質問親＋用途返信",
+      "opener": "料理中や仕事中、メッセージを読んでもすぐには返せないことってありますよね。",
+      "scheduled_at": "2026-11-01T10:24:00+09:00",
+      "state": "attempting",
+      "thread_reply": "タコくんが『あとで返すね』を伝えるスタンプです。\n\n💬「今ちょっと手が離せない！」\n💬「あとでちゃんと読むね」\n💬「電話はあとで！」\n\n仕事・家事などで手が離せないときの返事に。 全16種類。\n\nhttps://line.me/S/sticker/37657805",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714145/android/sticker.png?v=1",
+      "threads_main_image_sha256": "9a13ff5b2b230f01baa8e908aa8f6623aa0baa732e3d7e3af9ef9fdc62d50935",
+      "time_reason": "仕事・家事の最中で返答を保留したい午前",
+      "timing_fallback": false
     }
   ]
 }
