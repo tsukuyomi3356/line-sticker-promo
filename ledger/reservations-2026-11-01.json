@@ -81,12 +81,17 @@
       "pattern": "共感・質問親＋用途返信",
       "opener": "図書館の仕事、返却や予約本の確認など短い連絡が多そうですよね。",
       "scheduled_at": "2026-11-01T09:03:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "図書館スタッフや司書の業務連絡向けのスタンプです。\n\n💬「返却処理、完了です」\n💬「予約本を確認します」\n💬「書架整理中です」\n\n返却・貸出・予約本の確認を同僚に伝えるときに。 全24種類。\n\nhttps://line.me/S/sticker/37635386",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162873/android/sticker.png?v=1",
       "threads_main_image_sha256": "49e2cecaa8c89400555ca0adfb8885df329bc71208565599b72ee417b46bfdba",
       "time_reason": "図書館の朝の業務連絡が始まる時間帯",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae61532f0984eef331be560",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ]
 }
