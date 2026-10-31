@@ -150,12 +150,17 @@
       "pattern": "共感・質問親＋用途返信",
       "opener": "普段の返事を、地元の言葉で伝えたくなることありませんか？",
       "scheduled_at": "2026-11-01T12:36:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "りんごのキャラクターが津軽弁で驚きやお礼を伝えるスタンプです。\n\n💬「おろ〜！」\n💬「めぐせぇ！」\n💬「じゃわめぐ！」\n\n青森・津軽の言葉で気持ちを伝えたいときに。 全16種類。\n\nhttps://line.me/S/sticker/37635387",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162897/android/sticker.png?v=1",
       "threads_main_image_sha256": "dacea2bb8a35285814a7c8fc1d0cc481911ed807094b4f2cba38268bbb61523b",
       "time_reason": "昼休みの気軽な方言の返事",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae6157e21c807e9d572e1ea",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ]
 }
