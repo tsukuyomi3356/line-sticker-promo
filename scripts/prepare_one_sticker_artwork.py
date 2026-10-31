@@ -10,7 +10,8 @@ import html
 import io
 import json
 import re
-from datetime import datetime, timezone
+from datetime import datetime
+from zoneinfo import ZoneInfo
 from urllib.error import HTTPError
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
@@ -76,9 +77,9 @@ def render(urls):
 
 
 def publish(sid, raw, token):
-    date = datetime.now(timezone.utc).strftime("%Y%m%d")
+    date = datetime.now(ZoneInfo("Asia/Tokyo")).strftime("%Y%m%d")
     digest = hashlib.sha256(raw).hexdigest()
-    path = f"stamps/daily-{date}-{sid}-{digest[:12]}.jpg"
+    path = f"stamps/daily-{date}-{sid}.jpg"
     api = f"https://api.github.com/repos/{ASSET_REPO}/contents/{path}"
     payload = json.dumps({"message": f"Add verified LINE sticker collage {sid}",
                           "content": base64.b64encode(raw).decode(), "branch": "main"}).encode()
