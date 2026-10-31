@@ -36,8 +36,8 @@ def download(url):
         raise ValueError("Unreadable image") from exc
 
 def collage(images):
-    if len(images) not in (8,16,24):
-        raise ValueError("Only 8, 16 or 24 sticker sets are supported")
+    if len(images) not in (8,16,24,32,40):
+        raise ValueError("Only 8, 16, 24, 32 or 40 sticker sets are supported")
     cell_w,cell_h,pad=400,350,20
     rows=len(images)//4
     sheet=Image.new("RGB",(4*cell_w,rows*cell_h),"white")
@@ -53,7 +53,7 @@ def main():
         sys.exit("Usage: python3 scripts/create_collage.py manifest.json output.jpg")
     data=json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
     urls=data.get("images")
-    if not isinstance(urls,list) or len(urls) not in (8,16,24) or len(set(urls))!=len(urls):
+    if not isinstance(urls,list) or len(urls) not in (8,16,24,32,40) or len(set(urls))!=len(urls):
         sys.exit("INVALID_IMAGE_MANIFEST: count or duplicates")
     images=[download(u) for u in urls]
     out=Path(sys.argv[2])
