@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-01",
+  "posts": [
+    {
+      "key": "2026-11-01:threads:37658242",
+      "service": "threads",
+      "sticker_id": "37658242",
+      "title": "草野球の出欠・集合連絡｜たぬきのポン塁",
+      "text": "草野球の出欠確認、毎回メンバーに聞き直していませんか？\n\n集合や雨天中止の連絡も、短いひと言で伝えたいですよね。\n\nみなさんのチームで、一番よく使う連絡は何ですか？",
+      "thread_reply": "草野球チームの出欠・集合・遅刻連絡や雨天中止の連絡に使う、たぬきのポン塁のLINEスタンプです。\n\n⚾「ナイバッチ」\n⚾「ドンマイ」\n⚾「肩ができてない」\n\nチーム仲間への連絡や野球あるあるの返事に使える全32種類。\n\nhttps://line.me/S/sticker/37658242",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/7ddd1e1a84594e29b4a9801678aec1b1d1334bfc/stamps/daily-20261101-37658242.jpg",
+      "image_sha256": "a8b409aa31862cbaa19cf6f039edc0b6316caf3cb7be152b013365c5c51bc7d2",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923723881/android/sticker.png?v=1",
+      "threads_main_image_sha256": "c8cab358af7ac0d938a882e93870f2f62ac1bc786ff6a939cb241684913204d6",
+      "pattern": "共感・質問親＋用途返信",
+      "opener": "草野球の出欠確認、毎回メンバーに聞き直していませんか？",
+      "scheduled_at": "2026-11-01T15:34:00+09:00",
+      "state": "attempting",
+      "time_reason": "週末の草野球チームで次回の出欠や集合を相談する午後",
+      "timing_fallback": false
+    }
+  ]
+}
