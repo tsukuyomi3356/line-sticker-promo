@@ -184,6 +184,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-01:threads:37635392",
+      "service": "threads",
+      "sticker_id": "37635392",
+      "title": "銭湯巡りの誘い・お風呂仲間の待ち合わせ",
+      "text": "銭湯に行く約束、集合場所や時間の確認が何往復にもなりませんか？\n\n気軽なお誘いから入浴後の感想まで、ひと言で伝えたい。\n\n今夜行くなら、何時に集合しますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/fd0e6bc96080cbc43d7bf2fae8736af097dc319b/stamps/daily-20261101-37635392.jpg",
+      "image_sha256": "1448b43af6dc9ce2fe5ddf9135d8b2ccad13a0bed442a67b74b4c65220b21a2b",
+      "pattern": "共感・質問親＋用途返信",
+      "opener": "銭湯に行く約束、集合場所や時間の確認が何往復にもなりませんか？",
+      "scheduled_at": "2026-11-01T19:17:00+09:00",
+      "state": "attempting",
+      "thread_reply": "銭湯仲間へのお誘い・集合・到着・遅刻連絡に使うスタンプです。\n\n💬「今日、銭湯行かない？」\n💬「何時に集合？」\n💬「入口で待ってる！」\n\nお風呂仲間との待ち合わせや入浴後の連絡に。 全24種類。\n\nhttps://line.me/S/sticker/37635392",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163017/android/sticker.png?v=1",
+      "threads_main_image_sha256": "79164697d42b8996056b3fc4b51019f54b1c6e3c485bae5cf041aa5c45c77064",
+      "time_reason": "夜の銭湯への誘い・待ち合わせ時間帯",
+      "timing_fallback": false
     }
   ]
 }
