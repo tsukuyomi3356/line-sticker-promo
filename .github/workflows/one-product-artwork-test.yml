@@ -1,0 +1,38 @@
+name: LINE one-product artwork preflight (no Buffer writes)
+on:
+  workflow_dispatch:
+    inputs:
+      sticker_id:
+        description: "Official LINE STORE sticker product ID"
+        required: true
+        default: "37658242"
+      publish:
+        description: "Publish verified collage to public assets repo"
+        required: true
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  artwork:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/safe-daily-promo-20261021
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pillow==11.3.0
+      - name: Verify and optionally publish one official sticker collage
+        env:
+          ASSETS_REPO_TOKEN: ${{ secrets.ASSETS_REPO_TOKEN }}
+          STICKER_ID: ${{ inputs.sticker_id }}
+          PUBLISH: ${{ inputs.publish }}
+        run: |
+          if [ "$PUBLISH" = "true" ]; then
+            python scripts/prepare_one_sticker_artwork.py --sticker-id "$STICKER_ID" --publish
+          else
+            python scripts/prepare_one_sticker_artwork.py --sticker-id "$STICKER_ID"
+          fi
