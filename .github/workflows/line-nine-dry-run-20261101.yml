@@ -1,0 +1,25 @@
+name: LINE 2026-11-01 nine-post dry run (no Buffer mutation)
+on:
+  push:
+    branches:
+      - feature/safe-daily-promo-20261021
+    paths:
+      - requests/daily-2026-11-01.json
+permissions:
+  contents: read
+jobs:
+  dry_run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate full ten-piece plan without creating any Buffer post
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          PROMO_DATE: "2026-11-01"
+          POSTS_WRITE_ENABLED: "false"
+          NEXT_DAY_OPERATION: "false"
+        run: python scripts/buffer_reserve_daily.py requests/daily-2026-11-01.json
