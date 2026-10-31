@@ -8,7 +8,7 @@ from urllib.error import HTTPError, URLError
 from zoneinfo import ZoneInfo
 
 API="https://api.buffer.com"
-EXPECTED={"x":"netasama5","threads":"tsukuyomi3356"}
+EXPECTED={"threads":"tsukuyomi3356"}  # X disconnected; do not require or schedule X
 JST=ZoneInfo("Asia/Tokyo")
 TOKEN=os.environ.get("BUFFER_API_KEY","").strip()
 
@@ -52,7 +52,7 @@ def main():
     for channel, matches in matched.items():
         print("CHANNEL_MATCH_COUNT "+channel+"="+str(len(matches)),flush=True)
     if any(len(matches)!=1 for matches in matched.values()):
-        fail("Cannot uniquely match both expected X and Threads channels; read diagnostics above")
+        fail("Cannot uniquely match the expected Threads channel; read diagnostics above")
     today=datetime.now(JST).date()
     print("PRECHECK_DAY="+today.isoformat())
     for service, entries in matched.items():
@@ -81,7 +81,7 @@ def main():
         print(service.upper()+"_TODAY_SCHEDULED_COUNT="+str(today_count))
         print(service.upper()+"_ESTIMATED_WAITING_ROOM="+str(max(0,10-len(edges))))
     print("READ_ONLY_SUCCESS: no posts created, edited or deleted")
-    print("NOT_VERIFIED: ledger, image integrity, 20-post writer")
+    print("NOT_VERIFIED: ledger, image integrity, Threads-only 10-set writer")
     if os.environ.get("INCLUDE_FULL_HISTORY")!="true":
         return
     for organization in organizations:
