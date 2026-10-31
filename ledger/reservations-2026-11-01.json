@@ -46,6 +46,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-01:threads:37657809",
+      "service": "threads",
+      "sticker_id": "37657809",
+      "title": "褒められて照れる返事｜かわいいアザラシ",
+      "text": "褒めてもらってうれしいのに、なんて返せばいいか迷うことありませんか？\n\n照れくさい気持ちも、かわいく伝えられたらいいですよね。\n\n褒められたとき、素直に『ありがとう』って言えますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/fd0e6bc96080cbc43d7bf2fae8736af097dc319b/stamps/daily-20261101-37657809.jpg",
+      "image_sha256": "cc1f9ef9bd3067e7c73630ca847c09a0295467560afeb3bd998ee756969ee87c",
+      "pattern": "共感・質問親＋用途返信",
+      "opener": "褒めてもらってうれしいのに、なんて返せばいいか迷うことありませんか？",
+      "scheduled_at": "2026-11-01T07:29:00+09:00",
+      "state": "attempting",
+      "thread_reply": "白アザラシが照れながら感謝や喜びを伝えるスタンプです。\n\n💬「えっ、うれしい！」\n💬「ほめすぎだよ〜」\n💬「ありがとう、ほんとに」\n\n友達や家族から褒めてもらったときの返事に。 全16種類。\n\nhttps://line.me/S/sticker/37657809",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714233/android/sticker.png?v=1",
+      "threads_main_image_sha256": "244887f6be8ffd2dde2c5b794f8972ae5a6cfe01c7477f153aec2a8694e5b079",
+      "time_reason": "朝のメッセージへのお礼や照れた返事",
+      "timing_fallback": false
     }
   ]
 }
