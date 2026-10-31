@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-01",
+  "write": true,
+  "dry_run_run_id": 41218880081,
+  "already_reserved_sticker_id": "37658242",
+  "remaining_ids": [
+    "37657820",
+    "37657809",
+    "37657805",
+    "37644101",
+    "37635402",
+    "37635392",
+    "37635386",
+    "37635387",
+    "37635385"
+  ],
+  "note": "User explicitly requested booking remaining nine; dry run verified plan of nine plus one existing. One-time push trigger; never retry ambiguous mutations."
+}
