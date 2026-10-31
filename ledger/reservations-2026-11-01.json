@@ -173,12 +173,17 @@
       "pattern": "共感・質問親＋用途返信",
       "opener": "遊んだ帰り道、『今日はありがとう』だけじゃちょっと物足りないときありませんか？",
       "scheduled_at": "2026-11-01T17:08:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "遊んだ後のお礼、無事の帰宅、写真共有などの連絡に使うスタンプです。\n\n💬「今日はありがとう！」\n💬「無事に帰ったよ」\n💬「写真、あとで送るね」\n\n友達とのお出かけや帰宅後の連絡に。 全16種類。\n\nhttps://line.me/S/sticker/37635402",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163217/android/sticker.png?v=1",
       "threads_main_image_sha256": "6f2c800891cb30953cc13caf38d161b8215bc6b61263b3824de2db6233d3791d",
       "time_reason": "遊びの後のお礼・帰宅報告を送る夕方",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae615971ee172cd6daff24f",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ]
 }
