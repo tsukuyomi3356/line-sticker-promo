@@ -20,6 +20,7 @@ jobs:
       - name: Validate full ten-piece plan without creating any Buffer post
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
           PROMO_DATE: "2026-11-01"
           POSTS_WRITE_ENABLED: "false"
           NEXT_DAY_OPERATION: "false"
