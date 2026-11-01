@@ -1,0 +1,8 @@
+{
+  "target_date": "2026-11-02",
+  "account": "tsukuyomi3356",
+  "purpose": "user_requested_safe_single_Threads_reservation",
+  "authorization": "2026-11-01 23:47 JST user explicitly requested all pending reservations",
+  "mode": "use_existing_prepared_request_and_journal_no_retry",
+  "notes": "Do not change prior posts; rely on existing workflow gate."
+}
