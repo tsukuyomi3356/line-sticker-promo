@@ -35,3 +35,8 @@
 - `PREPARED_NOT_BUFFER_RESERVED` / `ARTWORK_READY_NOT_BUFFER_RESERVED` は画像準備段階で、Buffer予約ではない。
 - `STOPPED_SAFE`、Buffer readback不一致、投稿ID不明、画像の枚数・ハッシュ不一致のときは安全停止。原因・段階・既存成功件数を記録し、同じキューをそのまま再送しない。
 - Work/Cloud Browserには自動切替しない。Xを復活させない。日付を越えた旧リクエストは繰越しない。
+
+## 2026-11-01 安全例外：公式説明のみ確認できる場合の引用省略
+- 公式画像の枚数・順序・SHA・同一作品は検証しても、画像内の個々の日本語文言を読めない場合がある。その場合、**未確認の文言を創作して2〜3例を引用しない**。返信には公式販売ページの説明で確認できる用途・キャラクター・正確な収録枚数のみを独自文で記載し、実例の「」引用は省略する。
+- この場合のみ `verified_examples.method=official_description_no_unverified_quotes`、`words=[]`、`source=公式商品URL`、`description_excerpt=公式商品ページに現存する12文字以上の抜粋`、`image_sha256=一覧画像SHA` を必須とし、`scripts/buffer_reserve_daily.py` がBuffer書込前に公式商品ページの原文との一致を再確認する。公式画像の生成/実枚数/URL/SHA/同一作品照合は従来どおり必須。文言未確認を「確認済み」と報告しない。
+- 公式説明からも用途を確認できない場合は保留。これは未検証文言の捏造を防ぐ限定措置で、画像なし投稿・別作品画像・URL推測を許可するものではない。
