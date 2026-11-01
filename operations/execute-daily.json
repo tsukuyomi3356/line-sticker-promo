@@ -1,10 +1,13 @@
 {
-  "date": "2026-10-30",
-  "next_day": false,
-  "write": false,
+  "date": "2026-11-02",
+  "next_day": true,
+  "write": true,
   "verify_only": false,
-  "completed": true,
-  "verified_count": 20,
-  "run_id": 40916443287,
-  "note": "All 10 X posts and 10 Threads parent/reply sets have Buffer IDs and exact readback. Disarmed; do not reprocess."
+  "completed": false,
+  "service": "threads",
+  "target_count": 10,
+  "authorization": "2026-11-01 22:30 JST scheduled Chat user-authorized next-day LINE Threads-only batch; official description without unverified sticker quotes",
+  "request": "requests/daily-2026-11-02.json",
+  "assets_action_run_id": 41311848467,
+  "assets_commit": "f585d7ff7a9856c6439438af709bd158b6860300"
 }
