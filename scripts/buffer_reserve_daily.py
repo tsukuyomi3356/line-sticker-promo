@@ -122,6 +122,18 @@ def validate_post_format(product, service):
     check(len(reply.split('\n\n'))>=3 and all(b.strip() for b in reply.split('\n\n')),
           'Require readable reply paragraphs')
     words=evidence.get('words',[])
+    if evidence.get('method')=='official_description_no_unverified_quotes':
+        # Safer than inventing sticker text when only the official description
+        # (not individual lettering) has been verified.
+        check(words==[] and '「' not in reply and '」' not in reply,
+              'No unverified quoted sticker words allowed')
+        check(evidence.get('source')==product['product_url'] and
+              evidence.get('image_sha256')==product['image_sha256'] and
+              isinstance(evidence.get('description_excerpt'),str) and
+              len(evidence['description_excerpt'])>=12,
+              'Official description evidence required')
+        check(str(product['count']) in reply,'Count missing from reply')
+        return
     check(2<=len(words)<=3,'Need verified example words')
     check(evidence.get('source')==product['product_url'] and
           evidence.get('image_sha256')==product['image_sha256'],'Example evidence mismatch')
@@ -233,6 +245,10 @@ def main():
         check('/stickershop/author/242076/ja' in source and '購入する' in source,'Sale or author unverified')
         title=html.unescape(re.search(r'data-test="sticker-name-title">(.*?)</',source).group(1))
         check(title==p['title'],'Product title changed')
+        ev=p.get('verified_examples',{})
+        if ev.get('method')=='official_description_no_unverified_quotes':
+            check(ev['description_excerpt'] in html.unescape(source),
+                  'Official description no longer supports this caption')
         parsed=[json.loads(html.unescape(x)) for x in re.findall(r"data-preview='(.*?)'",source,re.S)]
         pics=[x for x in parsed if '/v1/sticker/' in x.get('staticUrl','')]
         check(len(pics)==p['count'],'Product image count changed')
