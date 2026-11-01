@@ -173,12 +173,17 @@
       "pattern": "共感・質問＋公式説明に基づく用途",
       "opener": "朝、服を決めたあとに天気が気になることありませんか？",
       "scheduled_at": "2026-11-02T06:24:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "服装相談やコーデ選びを、ハンガーのキャラクターが伝えるLINEスタンプです。\n\n上着の有無、重ね着、雨の日の靴、色合わせや外出準備など、友達と相談する場面を想定しています。\n\n全16種類。お出かけ前のやり取りに。\n\nhttps://line.me/S/sticker/37603655",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/922389377/android/sticker.png?v=1",
       "threads_main_image_sha256": "215436b17b8d5a111495493de8ad6ac6daa78e77581f8f990fd65888b952d246",
       "time_reason": "朝の外出前の服装相談",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae75294cd0d0de2bf803ae3",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
