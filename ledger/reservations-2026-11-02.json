@@ -207,6 +207,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-02:threads:37582445",
+      "service": "threads",
+      "sticker_id": "37582445",
+      "title": "家電のように例える面白い返事・日常会話",
+      "text": "今日の自分を家電にたとえるなら、何になりますか？\n\n頭がぐるぐるする日も、ちょっとクールダウンしたい日もありますよね。",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f585d7ff7a9856c6439438af709bd158b6860300/stamps/daily-20261102-37582445.jpg",
+      "image_sha256": "ceaa5881aa5a326fb2cc31fdbc78ad7859843cbe0ea1b792e1225142eb0dd8bc",
+      "pattern": "共感・質問＋公式説明に基づく用途",
+      "opener": "今日の自分を家電にたとえるなら、何になりますか？",
+      "scheduled_at": "2026-11-02T21:14:00+09:00",
+      "state": "attempting",
+      "thread_reply": "洗濯機や冷蔵庫など、家電の動きに気持ちをたとえたLINEスタンプです。\n\n疲れ、気分転換、応援、普段の返事などをユーモラスに伝える使い方を想定しています。\n\n全16種類。友達とのちょっと変わった会話に。\n\nhttps://line.me/S/sticker/37582445",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853537/android/sticker.png?v=1",
+      "threads_main_image_sha256": "7005b4edba1e2044731f1f785e10f623275793e2372711f88c321fb35aaf2bbc",
+      "time_reason": "一日の終わりの気分共有",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
