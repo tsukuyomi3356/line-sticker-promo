@@ -12,12 +12,17 @@
       "pattern": "共感・質問＋公式説明に基づく用途",
       "opener": "習い事の送り迎え、連絡が重なる日ってありませんか？",
       "scheduled_at": "2026-11-02T10:34:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "習い事の送迎や出欠連絡をまとめたLINEスタンプです。\n\nお迎え、遅れる連絡、欠席や振替確認など、先生や家族とのやり取りを想定しています。\n\n全16種類。送迎の連絡が多いご家庭に。\n\nhttps://line.me/S/sticker/37657806",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714161/android/sticker.png?v=1",
       "threads_main_image_sha256": "20fe959bbcdb0a1de7e6a074c24404e1e58baf101ff3de95fc2944619535e59f",
       "time_reason": "午前中の送迎・振替相談",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae751e07924eda132cf58b4",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
