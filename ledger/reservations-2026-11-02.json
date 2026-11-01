@@ -161,6 +161,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-02:threads:37603655",
+      "service": "threads",
+      "sticker_id": "37603655",
+      "title": "今日なに着る？服装相談・コーデ選びの返事",
+      "text": "朝、服を決めたあとに天気が気になることありませんか？\n\n上着や靴で迷ったとき、誰に相談しますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f585d7ff7a9856c6439438af709bd158b6860300/stamps/daily-20261102-37603655.jpg",
+      "image_sha256": "1d3e115ca5715ca89a0cb6acdfa5ed4496c128ebeea8010ce9c49a04ca84a710",
+      "pattern": "共感・質問＋公式説明に基づく用途",
+      "opener": "朝、服を決めたあとに天気が気になることありませんか？",
+      "scheduled_at": "2026-11-02T06:24:00+09:00",
+      "state": "attempting",
+      "thread_reply": "服装相談やコーデ選びを、ハンガーのキャラクターが伝えるLINEスタンプです。\n\n上着の有無、重ね着、雨の日の靴、色合わせや外出準備など、友達と相談する場面を想定しています。\n\n全16種類。お出かけ前のやり取りに。\n\nhttps://line.me/S/sticker/37603655",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/922389377/android/sticker.png?v=1",
+      "threads_main_image_sha256": "215436b17b8d5a111495493de8ad6ac6daa78e77581f8f990fd65888b952d246",
+      "time_reason": "朝の外出前の服装相談",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
