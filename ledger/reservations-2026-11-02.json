@@ -92,6 +92,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-02:threads:37610773",
+      "service": "threads",
+      "sticker_id": "37610773",
+      "title": "引っ越し準備と荷造り・家族の手伝い連絡",
+      "text": "引っ越し前って、段ボールより連絡事項が増えていく気がしませんか？\n\n手伝いのお願いや集合時間、どう共有していますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f585d7ff7a9856c6439438af709bd158b6860300/stamps/daily-20261102-37610773.jpg",
+      "image_sha256": "6960ebad16c062aaae89e0078ab1a49fc66c80907689aa3e0165705ffea5a6eb",
+      "pattern": "共感・質問＋公式説明に基づく用途",
+      "opener": "引っ越し前って、段ボールより連絡事項が増えていく気がしませんか？",
+      "scheduled_at": "2026-11-02T12:12:00+09:00",
+      "state": "attempting",
+      "thread_reply": "引っ越し準備や荷造りをカタツムリが伝えるLINEスタンプです。\n\n家具のサイズ、粗大ごみ、手伝いのお願い、鍵の確認、新居への到着など、家族で共有する場面を想定しています。\n\n全16種類。引っ越し前後の段取り連絡に。\n\nhttps://line.me/S/sticker/37610773",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/922563065/android/sticker.png?v=1",
+      "threads_main_image_sha256": "e2c6022d5272407acba821ab05a04dbbbad9fe2eacdc0b0631e18cc8863349ba",
+      "time_reason": "昼休みの引っ越し段取り確認",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
