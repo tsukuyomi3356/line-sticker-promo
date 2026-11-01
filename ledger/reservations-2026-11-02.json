@@ -46,6 +46,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-02:threads:37634056",
+      "service": "threads",
+      "sticker_id": "37634056",
+      "title": "グループ連絡の意見整理・決定事項共有",
+      "text": "グループの話し合い、意見が増えるほど結論が見えなくなることありませんか？\n\n確認中なのか決定済みなのか、短く共有できたら便利ですよね。",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f585d7ff7a9856c6439438af709bd158b6860300/stamps/daily-20261102-37634056.jpg",
+      "image_sha256": "ed175cd348dc1fe2cd2620a80b1fd0e3272edf49f18e659c50e0340781968635",
+      "pattern": "共感・質問＋公式説明に基づく用途",
+      "opener": "グループの話し合い、意見が増えるほど結論が見えなくなることありませんか？",
+      "scheduled_at": "2026-11-02T08:02:00+09:00",
+      "state": "attempting",
+      "thread_reply": "グループの意見整理や決定事項の共有をテーマにしたLINEスタンプです。\n\n確認依頼、返信保留、期限決め、役割分担など、職場や地域の連絡に使う場面を想定しています。\n\n全24種類。話し合いの進行役にも。\n\nhttps://line.me/S/sticker/37634056",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923136849/android/sticker.png?v=1",
+      "threads_main_image_sha256": "a79d6c7a6e50ebc679603d459d92dd0b4c352af3b5363eb74a3d5bb66591f979",
+      "time_reason": "平日の朝の段取り共有",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
