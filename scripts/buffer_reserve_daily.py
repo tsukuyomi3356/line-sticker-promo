@@ -62,8 +62,10 @@ def post_texts(p):
 def validate(req):
     at=now()
     night=os.environ.get('NEXT_DAY_OPERATION')=='true'
-    target=(at.date()+timedelta(days=1) if night else at.date()).isoformat()
-    check(req['date']==DAY==target and (not night or at.hour>=23),'Invalid target date or night window')
+    late_night=night and 0<=at.hour<5 and req['date']==at.date().isoformat()
+    target=(at.date() if late_night else at.date()+timedelta(days=1) if night else at.date()).isoformat()
+    check(req['date']==DAY==target and (not night or at.hour>=23 or late_night),
+          'Invalid target date or night window')
     check(len(req['products'])==10 and len({p['sticker_id'] for p in req['products']})==10,'Need ten unique products')
     for p in req['products']:
         sid=p['sticker_id']; check(re.fullmatch(r'\d{7,12}',sid),'Invalid product ID')
