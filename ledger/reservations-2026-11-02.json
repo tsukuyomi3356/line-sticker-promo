@@ -196,12 +196,17 @@
       "pattern": "共感・質問＋公式説明に基づく用途",
       "opener": "お疲れさまの気持ちはあるのに、渡し方が雑すぎる。",
       "scheduled_at": "2026-11-02T19:02:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "ハシビロコウがケーキやお茶、ごほうびを豪快に届ける、笑えるねぎらいのLINEスタンプです。\n\n頑張った人を労いたいときや、友達にひと休みをすすめたいときに使う場面を想定しています。\n\n全16種類。まじめすぎないお疲れさま連絡に。\n\nhttps://line.me/S/sticker/37582450",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853617/android/sticker.png?v=1",
       "threads_main_image_sha256": "90e795b5148d8ceb982f7775b451baddaefa3d3568205413b85a826980629f3f",
       "time_reason": "夕方以降のねぎらい連絡",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae752adfa39ab5d4d7dc05e",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
