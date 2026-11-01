@@ -138,6 +138,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-02:threads:37610765",
+      "service": "threads",
+      "sticker_id": "37610765",
+      "title": "街の設備で面白い例え｜日常の返事",
+      "text": "今の気分、街の設備にたとえると何でしょう？\n\nエレベーターみたいに上向きの日も、自動ドアみたいに立ち止まる日もありますよね。",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f585d7ff7a9856c6439438af709bd158b6860300/stamps/daily-20261102-37610765.jpg",
+      "image_sha256": "1245a00f5764c01630bdc89eaf161a5e4680003eca1456d1d5378e8651a9c5bf",
+      "pattern": "共感・質問＋公式説明に基づく用途",
+      "opener": "今の気分、街の設備にたとえると何でしょう？",
+      "scheduled_at": "2026-11-02T17:24:00+09:00",
+      "state": "attempting",
+      "thread_reply": "信号機や自動ドア、エレベーターなどを擬人化した、日常リアクションのLINEスタンプです。\n\n待ってほしいとき、気分が上がったとき、ひと休みしたいときなどを面白い例えで伝えます。\n\n全16種類。友達との軽いやり取りに。\n\nhttps://line.me/S/sticker/37610765",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562929/android/sticker.png?v=1",
+      "threads_main_image_sha256": "9acefb896d240ba0d385998d25338495e4142f413ac235a6c0d01732a6c9ba39",
+      "time_reason": "帰宅前の気軽なリアクション",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
