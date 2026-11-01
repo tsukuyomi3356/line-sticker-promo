@@ -1,5 +1,9 @@
 name: LINE next-day Buffer reservations (default-branch scheduler)
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'operations/line-nightly-trigger.json'
   schedule:
     - cron: '0 14 * * *' # 23:00 JST
   workflow_dispatch:
