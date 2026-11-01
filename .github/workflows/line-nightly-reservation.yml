@@ -35,7 +35,13 @@ jobs:
               op = json.loads(file.read_text(encoding='utf-8'))
           except (OSError, ValueError):
               op = {}
-          approved = (at.hour >= 23 and op.get('date') == date and
+          # GitHub scheduled runs may arrive hours late. Only 00:00-04:59 JST
+          # may recover the *same* target date; downstream enforces ten future
+          # slots and no duplicate/unknown writes.
+          late = 0 <= at.hour < 5 and op.get('date') == at.date().isoformat()
+          if late:
+              date = at.date().isoformat()
+          approved = ((at.hour >= 23 or late) and op.get('date') == date and
                       op.get('write') is True and op.get('next_day') is True and
                       op.get('verify_only') is not True and
                       Path('requests/daily-' + date + '.json').is_file())
