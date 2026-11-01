@@ -184,6 +184,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-02:threads:37582450",
+      "service": "threads",
+      "sticker_id": "37582450",
+      "title": "雑なお疲れ様・笑えるねぎらいと返事",
+      "text": "お疲れさまの気持ちはあるのに、渡し方が雑すぎる。\n\nそんなハシビロコウのねぎらい、ちょっと笑えませんか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/f585d7ff7a9856c6439438af709bd158b6860300/stamps/daily-20261102-37582450.jpg",
+      "image_sha256": "407a0c39f7a37e731e29b54b8b748f8c55535157cafbdebcf67d22260f097421",
+      "pattern": "共感・質問＋公式説明に基づく用途",
+      "opener": "お疲れさまの気持ちはあるのに、渡し方が雑すぎる。",
+      "scheduled_at": "2026-11-02T19:02:00+09:00",
+      "state": "attempting",
+      "thread_reply": "ハシビロコウがケーキやお茶、ごほうびを豪快に届ける、笑えるねぎらいのLINEスタンプです。\n\n頑張った人を労いたいときや、友達にひと休みをすすめたいときに使う場面を想定しています。\n\n全16種類。まじめすぎないお疲れさま連絡に。\n\nhttps://line.me/S/sticker/37582450",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853617/android/sticker.png?v=1",
+      "threads_main_image_sha256": "90e795b5148d8ceb982f7775b451baddaefa3d3568205413b85a826980629f3f",
+      "time_reason": "夕方以降のねぎらい連絡",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
