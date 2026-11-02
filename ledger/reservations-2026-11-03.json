@@ -173,12 +173,17 @@
       "pattern": "共感・使用場面の問い＋公式説明に基づく用途",
       "opener": "今日の気分を楽器でたとえたら、どんな音？",
       "scheduled_at": "2026-11-03T17:32:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "楽器を擬人化したキャラクターが、気分や応援を面白く伝えるLINEスタンプです。\n\nお祝い、拍手、励まし、気分転換など、友達や家族との軽いやり取りに使う想定です。\n\n全16種類。いつもの返事を楽器の例えに変えたいときに。\n\nhttps://line.me/S/sticker/37492877",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/919674697/android/sticker.png?v=1",
       "threads_main_image_sha256": "bbe25d801f8885d4aef8aa61210bc4e17deb0c61b13a751ae6f39179b2fb52c7",
       "time_reason": "仕事後の気分転換・友達への返信",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae8afc631e164b233eefb4c",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
