@@ -138,6 +138,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-03:threads:37582442",
+      "service": "threads",
+      "sticker_id": "37582442",
+      "title": "宅配便の受け取り・再配達・置き配の連絡",
+      "text": "荷物が届く日、誰が受け取るかで連絡が増えませんか？\n\n置き配や再配達の相談、家族とはどう共有していますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37582442.jpg",
+      "image_sha256": "700cec65244e8c8c1b07ff78162c3c87e9896d24c16ba8e448fb896e68e71727",
+      "pattern": "共感・使用場面の問い＋公式説明に基づく用途",
+      "opener": "荷物が届く日、誰が受け取るかで連絡が増えませんか？",
+      "scheduled_at": "2026-11-03T15:08:00+09:00",
+      "state": "attempting",
+      "thread_reply": "宅配便や荷物の受け取りを家族に伝えるLINEスタンプです。\n\n置き配、宅配ボックス、不在票、再配達、配達時間の変更、代理受け取りなどの連絡を想定しています。\n\n全16種類。荷物の受け取り連絡に使えるか見てみてください。\n\nhttps://line.me/S/sticker/37582442",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853465/android/sticker.png?v=1",
+      "threads_main_image_sha256": "d0ecf7b53dab5f7c4bc9d4e59dede55eb9310242163ce82241a4fbfe524c8b71",
+      "time_reason": "午後の荷物配達・受け取り連絡",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
