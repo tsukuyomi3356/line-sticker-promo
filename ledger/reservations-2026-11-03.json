@@ -150,12 +150,17 @@
       "pattern": "共感・使用場面の問い＋公式説明に基づく用途",
       "opener": "荷物が届く日、誰が受け取るかで連絡が増えませんか？",
       "scheduled_at": "2026-11-03T15:08:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "宅配便や荷物の受け取りを家族に伝えるLINEスタンプです。\n\n置き配、宅配ボックス、不在票、再配達、配達時間の変更、代理受け取りなどの連絡を想定しています。\n\n全16種類。荷物の受け取り連絡に使えるか見てみてください。\n\nhttps://line.me/S/sticker/37582442",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853465/android/sticker.png?v=1",
       "threads_main_image_sha256": "d0ecf7b53dab5f7c4bc9d4e59dede55eb9310242163ce82241a4fbfe524c8b71",
       "time_reason": "午後の荷物配達・受け取り連絡",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6ae8afad04fa73faa230af6f",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
