@@ -1,8 +1,8 @@
 {
-  "target_date": "2026-11-02",
+  "target_date": "2026-11-03",
   "account": "tsukuyomi3356",
-  "purpose": "user_requested_safe_single_Threads_reservation",
-  "authorization": "2026-11-01 23:47 JST user explicitly requested all pending reservations",
-  "mode": "use_existing_prepared_request_and_journal_no_retry",
-  "notes": "Do not change prior posts; rely on existing workflow gate."
+  "purpose": "user_requested_2026-11-03_LINE_Threads_reservations",
+  "authorization": "2026-11-03 00:39 JST user explicitly requested reservation completion; safe late recovery within 00:00-04:59 JST",
+  "mode": "existing_prepared_request_and_journal_no_retry",
+  "notes": "Do not change prior posts; rely on existing workflow gate, safety checks, and Buffer readback."
 }
