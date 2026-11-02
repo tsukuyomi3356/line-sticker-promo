@@ -23,6 +23,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-03:threads:37492838",
+      "service": "threads",
+      "sticker_id": "37492838",
+      "title": "予定変更も大丈夫！日程調整と返信",
+      "text": "予定を変更したいとき、言い方に迷うことありませんか？\n\n相手を急かさずに伝えたい。どんな返事がうれしいですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37492838.jpg",
+      "image_sha256": "96f02079cce1c9c5ed905f2a2f6a80909b1972acd392837425b5dbc1a3cecbdd",
+      "pattern": "共感・使用場面の問い＋公式説明に基づく用途",
+      "opener": "予定を変更したいとき、言い方に迷うことありませんか？",
+      "scheduled_at": "2026-11-03T07:49:00+09:00",
+      "state": "attempting",
+      "thread_reply": "予定変更や日程調整を、ラッコのキャラクターがやさしく伝えるLINEスタンプです。\n\n待ち合わせの変更や、別の日の提案、遅れる連絡などを友達とやり取りする場面に。\n\n全16種類。約束を調整するときの返事を確認してみてください。\n\nhttps://line.me/S/sticker/37492838",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673817/android/sticker.png?v=1",
+      "threads_main_image_sha256": "73d0736c014fec8c20751855fb12e0f6a9e65f750785af9b121653950453881f",
+      "time_reason": "仕事前・登校前の予定調整",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
