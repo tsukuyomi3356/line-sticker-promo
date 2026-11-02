@@ -207,6 +207,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-03:threads:37582430",
+      "service": "threads",
+      "sticker_id": "37582430",
+      "title": "予想外の返事・びっくりリアクション集",
+      "text": "予想外の返信が来て、思わず二度見。\n\nびっくりしたとき、言葉よりリアクションで返したくなりませんか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37582430.jpg",
+      "image_sha256": "989637b0bf4165c0c86f40558b94da15c5e66ac729c6ccf8ecfd386d9c8aa02f",
+      "pattern": "共感・使用場面の問い＋公式説明に基づく用途",
+      "opener": "予想外の返信が来て、思わず二度見。",
+      "scheduled_at": "2026-11-03T21:18:00+09:00",
+      "state": "attempting",
+      "thread_reply": "予想外の展開やびっくりした気持ちを伝える、面白いリアクションのLINEスタンプです。\n\n友達との雑談で驚いたとき、思いがけない返事が来たときなどに使うことを想定しています。\n\n全16種類。反応に迷ったときの候補として。\n\nhttps://line.me/S/sticker/37582430",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853113/android/sticker.png?v=1",
+      "threads_main_image_sha256": "584fc7356099ccf2f8ec9f9ccce3b31f0ce9b1bdd8a9d72305aacf80b23eaabe",
+      "time_reason": "夜の友達との雑談・リアクション",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
