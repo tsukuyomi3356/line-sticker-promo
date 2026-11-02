@@ -46,6 +46,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-03:threads:37582443",
+      "service": "threads",
+      "sticker_id": "37582443",
+      "title": "スーパーの品出し・発注・在庫確認の連絡",
+      "text": "品出し中にレジ応援、そこへ在庫確認も。\n\n売場の忙しい時間、どんな連絡を短く済ませたいですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37582443.jpg",
+      "image_sha256": "1a39acdcfbd8da1b6b03b7f092cf32a68febb478dbf337009a051c781e3a87ee",
+      "pattern": "共感・使用場面の問い＋公式説明に基づく用途",
+      "opener": "品出し中にレジ応援、そこへ在庫確認も。",
+      "scheduled_at": "2026-11-03T09:07:00+09:00",
+      "state": "attempting",
+      "thread_reply": "スーパーの品出し・発注・在庫確認をテーマにした業務用LINEスタンプです。\n\n商品補充、値札変更、納品チェック、レジ応援、引き継ぎなど、店舗スタッフ同士の連絡を想定しています。\n\n全24種類。お店の作業連絡に合うか販売ページで確認できます。\n\nhttps://line.me/S/sticker/37582443",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853481/android/sticker.png?v=1",
+      "threads_main_image_sha256": "2976b4d3bf12769b1bc6edf406afa285727b39906c1352c9a0f9a6ab19570c42",
+      "time_reason": "スーパーの開店後・品出し業務",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
