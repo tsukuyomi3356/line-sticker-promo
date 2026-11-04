@@ -1,13 +1,14 @@
 {
-  "date": "2026-11-04",
-  "next_day": false,
+  "date": "2026-11-05",
+  "next_day": true,
   "write": true,
   "verify_only": false,
   "completed": false,
   "service": "threads",
   "target_count": 10,
-  "authorization": "2026-11-04 user explicitly authorized same-day LINE Threads reservations, reuse Nov 3 verified product URLs and images with rewritten original copy; preserve safety validation",
-  "request": "requests/daily-2026-11-04.json",
-  "assets_action_run_id": 41454070683,
-  "assets_commit": "85ea6329e5aea294f915cbd4a074845ef7321ada"
+  "authorization": "2026-11-05 user explicitly requested recovery of failed 2026-11-04 22:30 Threads reservations to Buffer completion; no duplicate resending; keep full safety checks",
+  "request": "requests/daily-2026-11-05.json",
+  "asset_reuse": "ten 2026-11-01 verified products with immutable previously published authentic images, excluded Nov3-Nov4, recertify live in reservation engine",
+  "recovery_mode": "authorized_late_night_00_00_to_04_59",
+  "prepared_request_commit": "f13f78e73a111c11265a575762d9edae062f8713"
 }
