@@ -138,6 +138,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-04:threads:37582442",
+      "service": "threads",
+      "sticker_id": "37582442",
+      "title": "宅配便の受け取り・再配達・置き配の連絡",
+      "text": "宅配の受け取り、家にいる人との連絡が意外と大切。\n\n再配達や置き配、家族ではどう相談していますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37582442.jpg",
+      "image_sha256": "700cec65244e8c8c1b07ff78162c3c87e9896d24c16ba8e448fb896e68e71727",
+      "pattern": "共感・使用場面の問い＋公式説明に基づく用途",
+      "opener": "宅配の受け取り、家にいる人との連絡が意外と大切。",
+      "scheduled_at": "2026-11-04T19:13:00+09:00",
+      "state": "attempting",
+      "thread_reply": "受け取り予定を家族と共有したいときに。宅配、再配達、置き配にまつわる日常連絡の作品です。\n\n全16種類。用途や絵柄は販売ページで確認できます。\n\nhttps://line.me/S/sticker/37582442",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853465/android/sticker.png?v=1",
+      "threads_main_image_sha256": "d0ecf7b53dab5f7c4bc9d4e59dede55eb9310242163ce82241a4fbfe524c8b71",
+      "time_reason": "本日指定の残り時間に60分以上の間隔で予約",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
