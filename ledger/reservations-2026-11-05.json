@@ -127,12 +127,17 @@
       "pattern": "自然な問いから使用場面につなぐ／過去投稿と異なる原稿",
       "opener": "笑っちゃいけない場面ほど、表情に出てしまうことも。",
       "scheduled_at": "2026-11-05T12:38:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "笑いをこらえたい場面や、思わず吹き出したときに使うリアクションのスタンプです。\n\n「真顔のつもり」「声出さずに爆笑」「不意打ちは反則！」など、全16種類。\n\nhttps://line.me/S/sticker/37644101",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923398609/android/sticker.png?v=1",
       "threads_main_image_sha256": "77ae845256cd25475394f1283ba1528a416373856f1affbe85516bf8ab2653bc",
       "time_reason": "11月5日用。直近2日未投稿作品から選び、同一アカウント60分以上間隔",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6aeb4ea42652cc015f76882e",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
