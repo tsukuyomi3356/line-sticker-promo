@@ -46,6 +46,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-05:threads:37635386",
+      "service": "threads",
+      "sticker_id": "37635386",
+      "title": "図書館スタッフの業務連絡・返却貸出確認",
+      "text": "図書館の貸出・返却・予約本の確認は、スタッフ間の連携が欠かせない。\n\n業務のどんな連絡を短く共有したいですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/fd0e6bc96080cbc43d7bf2fae8736af097dc319b/stamps/daily-20261101-37635386.jpg",
+      "image_sha256": "b477a58240a5ad23eee4118d371925e4e2afac68e115b39eec571668af338742",
+      "pattern": "自然な問いから使用場面につなぐ／過去投稿と異なる原稿",
+      "opener": "図書館の貸出・返却・予約本の確認は、スタッフ間の連携が欠かせない。",
+      "scheduled_at": "2026-11-05T08:42:00+09:00",
+      "state": "attempting",
+      "thread_reply": "図書館のカウンターや書架での業務連絡を想定したスタンプです。返却・予約・書架整理の共有に。\n\n「返却処理、完了です」「予約本を確認します」「書架整理中です」など、全24種類。\n\nhttps://line.me/S/sticker/37635386",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162873/android/sticker.png?v=1",
+      "threads_main_image_sha256": "49e2cecaa8c89400555ca0adfb8885df329bc71208565599b72ee417b46bfdba",
+      "time_reason": "11月5日用。直近2日未投稿作品から選び、同一アカウント60分以上間隔",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
