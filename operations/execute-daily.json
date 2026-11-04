@@ -9,5 +9,6 @@
   "authorization": "2026-11-05 JST user explicitly requested full Buffer reservation for 2026-11-06; no duplicate writes; keep all official proof checks",
   "request": "requests/daily-2026-11-06.json",
   "asset_reuse": "ten official-author works verified on 2026-11-02, absent Nov3-Nov5 history; revalidate official sale, image SHA, URLs, Buffer state before write",
-  "prepared_request_commit": "1b21c5c8013a957dd10906d7f2d9e326d041a710"
+  "prepared_request_commit": "fddb2c18eddcb4115294156174185809e81f4627",
+  "asset_commit": "0fae27a4e27f1f3f59a27ac85b8e47d74ee37d8c"
 }
