@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-05",
+  "posts": [
+    {
+      "key": "2026-11-05:threads:37657820",
+      "service": "threads",
+      "sticker_id": "37657820",
+      "title": "通院付き添い｜病院の送迎・家族への連絡",
+      "text": "通院の送迎は、出発・到着・診察終了の連絡が大切。\n\n家族との待ち合わせ、どんな一言があると安心ですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/fd0e6bc96080cbc43d7bf2fae8736af097dc319b/stamps/daily-20261101-37657820.jpg",
+      "image_sha256": "05b671527b9db9ed9dcbd58c20f01b17d3697e1851fa2179d2142361423a6e32",
+      "pattern": "自然な問いから使用場面につなぐ／過去投稿と異なる原稿",
+      "opener": "通院の送迎は、出発・到着・診察終了の連絡が大切。",
+      "scheduled_at": "2026-11-05T06:14:00+09:00",
+      "state": "attempting",
+      "thread_reply": "病院への付き添いや送迎を家族に伝えるスタンプです。迎えに向かうときや診察後の連絡に。\n\n「いま迎えに行きます」「病院に着きました」「診察が終わりました」など、全16種類。\n\nhttps://line.me/S/sticker/37657820",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714441/android/sticker.png?v=1",
+      "threads_main_image_sha256": "43fad7aff9515661e44a8a9a906cc0801df7025a0025a4b02d72b2c688e4c018",
+      "time_reason": "11月5日用。直近2日未投稿作品から選び、同一アカウント60分以上間隔",
+      "timing_fallback": false
+    }
+  ],
+  "analysis_context": {
+    "reference": "data/line-optimization/2026-11-04.json",
+    "decision": "keep_baseline_insufficient_evidence",
+    "sources": [
+      "data/line-observations/2026-10-27.json",
+      "data/line-observations/2026-10-28.json"
+    ],
+    "missing_sources": [],
+    "experiments": [],
+    "applied_changes": []
+  }
+}
