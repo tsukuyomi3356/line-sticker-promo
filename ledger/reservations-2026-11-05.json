@@ -161,6 +161,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-05:threads:37658242",
+      "service": "threads",
+      "sticker_id": "37658242",
+      "title": "草野球の出欠・集合連絡｜たぬきのポン塁",
+      "text": "草野球の人数確認、直前になると連絡が増えがち。\n\n次の練習や試合、出欠はどうまとめていますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/7ddd1e1a84594e29b4a9801678aec1b1d1334bfc/stamps/daily-20261101-37658242.jpg",
+      "image_sha256": "a8b409aa31862cbaa19cf6f039edc0b6316caf3cb7be152b013365c5c51bc7d2",
+      "pattern": "自然な問いから使用場面につなぐ／過去投稿と異なる原稿",
+      "opener": "草野球の人数確認、直前になると連絡が増えがち。",
+      "scheduled_at": "2026-11-05T16:14:00+09:00",
+      "state": "attempting",
+      "thread_reply": "草野球の集合・出欠や試合中の声かけに。たぬきのポン塁がチームのやり取りを応援します。\n\n「ナイバッチ」「ドンマイ」「肩ができてない」など、全32種類。\n\nhttps://line.me/S/sticker/37658242",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923723881/android/sticker.png?v=1",
+      "threads_main_image_sha256": "c8cab358af7ac0d938a882e93870f2f62ac1bc786ff6a939cb241684913204d6",
+      "time_reason": "11月5日用。直近2日未投稿作品から選び、同一アカウント60分以上間隔",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
