@@ -1,14 +1,13 @@
 {
-  "date": "2026-11-05",
+  "date": "2026-11-06",
   "next_day": true,
   "write": true,
   "verify_only": false,
   "completed": false,
   "service": "threads",
   "target_count": 10,
-  "authorization": "2026-11-05 user explicitly requested recovery of failed 2026-11-04 22:30 Threads reservations to Buffer completion; no duplicate resending; keep full safety checks",
-  "request": "requests/daily-2026-11-05.json",
-  "asset_reuse": "ten 2026-11-01 verified products with immutable previously published authentic images, excluded Nov3-Nov4, recertify live in reservation engine",
-  "recovery_mode": "authorized_late_night_00_00_to_04_59",
-  "prepared_request_commit": "f13f78e73a111c11265a575762d9edae062f8713"
+  "authorization": "2026-11-05 JST user explicitly requested full Buffer reservation for 2026-11-06; no duplicate writes; keep all official proof checks",
+  "request": "requests/daily-2026-11-06.json",
+  "asset_reuse": "ten official-author works verified on 2026-11-02, absent Nov3-Nov5 history; revalidate official sale, image SHA, URLs, Buffer state before write",
+  "prepared_request_commit": "1b21c5c8013a957dd10906d7f2d9e326d041a710"
 }
