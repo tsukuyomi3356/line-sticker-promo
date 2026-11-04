@@ -12,7 +12,7 @@ at=datetime.now(ZoneInfo('Asia/Tokyo'))
 night=op.get('next_day') is True
 late_night=night and 0<=at.hour<5 and day==at.date().isoformat()
 expected=(at.date() if late_night else at.date()+timedelta(days=1) if night else at.date()).isoformat()
-if not re.fullmatch(r'\d{4}-\d{2}-\d{2}',day) or day!=expected or (night and at.hour<23 and not late_night):
+if not re.fullmatch(r'\d{4}-\d{2}-\d{2}',day) or day!=expected or (night and (at.hour,at.minute)<(22,30) and not late_night):
     raise RuntimeError('INVALID_TARGET_DATE_OR_NIGHT_WINDOW')
 analysis_day=(at.date()-timedelta(days=1)).isoformat() if late_night else at.date().isoformat() if night else day
 # Reuse a readable same-day decision; do not repeat completed analysis.
