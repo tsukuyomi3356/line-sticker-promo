@@ -92,6 +92,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-04:threads:37492839",
+      "service": "threads",
+      "sticker_id": "37492839",
+      "title": "迷い中！決められない時の面白い返事",
+      "text": "決めたいのに決められない、そんな日もある。\n\n迷っている気持ち、友達にはどう返していますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37492839.jpg",
+      "image_sha256": "820b3d769761ed1509ee7c990b685f3ec9ea3b883d3c5d243888bde1cf3adb34",
+      "pattern": "共感・使用場面の問い＋公式説明に基づく用途",
+      "opener": "決めたいのに決められない、そんな日もある。",
+      "scheduled_at": "2026-11-04T17:07:00+09:00",
+      "state": "attempting",
+      "thread_reply": "選ぶのに時間がかかる気持ちを楽しく伝えたいときに。矢印キャラの日常返信スタンプです。\n\n全16種類。用途や絵柄は販売ページで確認できます。\n\nhttps://line.me/S/sticker/37492839",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673833/android/sticker.png?v=1",
+      "threads_main_image_sha256": "12360a4898af60fe05cc392aad1cd80ae5d70733e7a3ff3888d814d67491ca25",
+      "time_reason": "本日指定の残り時間に60分以上の間隔で予約",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
