@@ -219,12 +219,17 @@
       "pattern": "共感・使用場面の問い＋公式説明に基づく用途",
       "opener": "思いがけない話を聞くと、返事の言葉が見つからない。",
       "scheduled_at": "2026-11-04T22:22:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "驚きや意外な気持ちを会話に添えたいときに。予想外の返事に使うリアクションを集めた作品です。\n\n全16種類。用途や絵柄は販売ページで確認できます。\n\nhttps://line.me/S/sticker/37582430",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853113/android/sticker.png?v=1",
       "threads_main_image_sha256": "584fc7356099ccf2f8ec9f9ccce3b31f0ce9b1bdd8a9d72305aacf80b23eaabe",
       "time_reason": "本日指定の残り時間に60分以上の間隔で予約",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6aeaa9644c41ba80aa5644ee",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
