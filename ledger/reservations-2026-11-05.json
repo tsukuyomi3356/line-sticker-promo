@@ -219,12 +219,17 @@
       "pattern": "自然な問いから使用場面につなぐ／過去投稿と異なる原稿",
       "opener": "一日の終わりに銭湯へ。誘うのも待ち合わせも気軽にしたい。",
       "scheduled_at": "2026-11-05T20:04:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "銭湯に誘ったり、集合場所・時間を決めたりする連絡に使えるスタンプです。\n\n「今日、銭湯行かない？」「何時に集合？」「入口で待ってる！」など、全24種類。\n\nhttps://line.me/S/sticker/37635392",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163017/android/sticker.png?v=1",
       "threads_main_image_sha256": "79164697d42b8996056b3fc4b51019f54b1c6e3c485bae5cf041aa5c45c77064",
       "time_reason": "11月5日用。直近2日未投稿作品から選び、同一アカウント60分以上間隔",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6aeb4f23e14da1e9430a66bd",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
