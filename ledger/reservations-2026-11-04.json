@@ -150,12 +150,17 @@
       "pattern": "共感・使用場面の問い＋公式説明に基づく用途",
       "opener": "宅配の受け取り、家にいる人との連絡が意外と大切。",
       "scheduled_at": "2026-11-04T19:13:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "受け取り予定を家族と共有したいときに。宅配、再配達、置き配にまつわる日常連絡の作品です。\n\n全16種類。用途や絵柄は販売ページで確認できます。\n\nhttps://line.me/S/sticker/37582442",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853465/android/sticker.png?v=1",
       "threads_main_image_sha256": "d0ecf7b53dab5f7c4bc9d4e59dede55eb9310242163ce82241a4fbfe524c8b71",
       "time_reason": "本日指定の残り時間に60分以上の間隔で予約",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6aeaa906ff887f055ce7485a",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
