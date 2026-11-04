@@ -1,13 +1,13 @@
 {
-  "date": "2026-11-03",
-  "next_day": true,
+  "date": "2026-11-04",
+  "next_day": false,
   "write": true,
   "verify_only": false,
   "completed": false,
   "service": "threads",
   "target_count": 10,
-  "authorization": "2026-11-02 22:30 JST scheduled Chat user-authorized next-day LINE Threads-only batch; official descriptions without unverified sticker quotes",
-  "request": "requests/daily-2026-11-03.json",
+  "authorization": "2026-11-04 user explicitly authorized same-day LINE Threads reservations, reuse Nov 3 verified product URLs and images with rewritten original copy; preserve safety validation",
+  "request": "requests/daily-2026-11-04.json",
   "assets_action_run_id": 41454070683,
   "assets_commit": "85ea6329e5aea294f915cbd4a074845ef7321ada"
 }
