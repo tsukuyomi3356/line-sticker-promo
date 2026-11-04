@@ -69,6 +69,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-05:threads:37635385",
+      "service": "threads",
+      "sticker_id": "37635385",
+      "title": "京都弁・京ことばのかわいいお礼と返信",
+      "text": "やわらかい方言で返事すると、いつものお礼もちょっと温かい。\n\n京都弁で伝えたい言葉は何ですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/fd0e6bc96080cbc43d7bf2fae8736af097dc319b/stamps/daily-20261101-37635385.jpg",
+      "image_sha256": "a1c0c1bb00d0239dce76789fba9e9c529222e9ed3bd3b6d4cf58b512412df66f",
+      "pattern": "自然な問いから使用場面につなぐ／過去投稿と異なる原稿",
+      "opener": "やわらかい方言で返事すると、いつものお礼もちょっと温かい。",
+      "scheduled_at": "2026-11-05T10:03:00+09:00",
+      "state": "attempting",
+      "thread_reply": "京都弁・京ことばで感謝や返事を伝えるLINEスタンプです。友達や家族とのやり取りに。\n\n「おおきに！」「ほんま助かったわ」「かまへんよ」など、全16種類。\n\nhttps://line.me/S/sticker/37635385",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162857/android/sticker.png?v=1",
+      "threads_main_image_sha256": "52df58b576bd580c77c3ab89a7590df126090a31629f7c6a61b250fa74838b30",
+      "time_reason": "11月5日用。直近2日未投稿作品から選び、同一アカウント60分以上間隔",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
