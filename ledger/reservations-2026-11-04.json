@@ -184,6 +184,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-04:threads:37570828",
+      "service": "threads",
+      "sticker_id": "37570828",
+      "title": "褒められた時の返事・照れるハリネズミ",
+      "text": "褒め言葉をもらったとき、うまく返せず照れてしまう。\n\nそんなとき、どんな反応を返したいですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37570828.jpg",
+      "image_sha256": "182eb68076fbcd5284bcaefe8d20fae2f53879fb42d99ca5fc49b5465517c185",
+      "pattern": "共感・使用場面の問い＋公式説明に基づく用途",
+      "opener": "褒め言葉をもらったとき、うまく返せず照れてしまう。",
+      "scheduled_at": "2026-11-04T21:19:00+09:00",
+      "state": "attempting",
+      "thread_reply": "照れながらも気持ちを返したいときに。褒められた場面をハリネズミがかわいく表現する作品です。\n\n全16種類。用途や絵柄は販売ページで確認できます。\n\nhttps://line.me/S/sticker/37570828",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921552649/android/sticker.png?v=1",
+      "threads_main_image_sha256": "a06b6987e7dc246ba014225ac7d10d3affa66b0e8b5128e31ece7bc51afe16fe",
+      "time_reason": "本日指定の残り時間に60分以上の間隔で予約",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
