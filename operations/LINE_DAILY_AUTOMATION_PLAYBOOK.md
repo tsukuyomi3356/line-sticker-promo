@@ -1,5 +1,8 @@
 # LINEスタンプ Threads｜翌日10セット自動予約の標準手順
 
+## 2026-11-04 最優先更新: 22:30準備完了後に起動
+運用ブランチはfeature/safe-daily-promo-20261021（このPlaybook、requests、operations/execute-daily.json、ledger）。mainからこれらを探さない。画像は公開assets/main。全10件の翌日requestとexecute-dailyを検証・保存読戻し後、mainのoperations/line-nightly-trigger.jsonを対象日と準備commitを付けて更新し既存予約Workflowを起動。予約許可を22:30以降に修正済みであり、23時cronを待つ必要はない。日付跨ぎ00:00〜04:59回復と全安全検査は維持。Action success/skipを予約成功とせずledgerのverified IDを照合する。楽天のリンク不足を理由にLINEの準備を中断しない。
+
 最終更新: 2026-11-01 JST。XはBuffer連携解除済みで一切予約しない。
 
 ## 成功記録（再発防止の基準）
