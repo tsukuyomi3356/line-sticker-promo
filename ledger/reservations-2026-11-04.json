@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-04",
+  "posts": [
+    {
+      "key": "2026-11-04:threads:37582437",
+      "service": "threads",
+      "sticker_id": "37582437",
+      "title": "忘れ物チェック・持ち物確認・外出前の連絡",
+      "text": "朝の持ち物確認、家族で分担すると少し安心。\n\n出発前のチェック、何を忘れやすいですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37582437.jpg",
+      "image_sha256": "042dba5d2f019f512296d72d798f91410b6aa08afd44f75943953d4e79afa7b5",
+      "pattern": "共感・使用場面の問い＋公式説明に基づく用途",
+      "opener": "朝の持ち物確認、家族で分担すると少し安心。",
+      "scheduled_at": "2026-11-04T12:55:00+09:00",
+      "state": "attempting",
+      "thread_reply": "家族に持ち物確認を送りたいときに。鍵、スマホ、財布、傘など外出準備の連絡を想定しています。\n\n全16種類。用途や絵柄は販売ページで確認できます。\n\nhttps://line.me/S/sticker/37582437",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853329/android/sticker.png?v=1",
+      "threads_main_image_sha256": "2766e065f6e75aadefbdf7ed062478bad07a8de75c1084318ad95af957a8212a",
+      "time_reason": "本日指定の残り時間に60分以上の間隔で予約",
+      "timing_fallback": false
+    }
+  ],
+  "analysis_context": {
+    "reference": "data/line-optimization/2026-11-04.json",
+    "decision": "keep_baseline_insufficient_evidence",
+    "sources": [
+      "data/line-observations/2026-10-27.json",
+      "data/line-observations/2026-10-28.json"
+    ],
+    "missing_sources": [],
+    "experiments": [],
+    "applied_changes": []
+  }
+}
