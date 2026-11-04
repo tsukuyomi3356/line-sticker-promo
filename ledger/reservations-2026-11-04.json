@@ -69,6 +69,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-04:threads:37500693",
+      "service": "threads",
+      "sticker_id": "37500693",
+      "title": "ネイルサロンの予約・接客・施術連絡",
+      "text": "ネイルサロンの予約確認、細かい連絡ほど丁寧にしたい。\n\nお客様への案内、どの項目を優先していますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37500693.jpg",
+      "image_sha256": "0544facb1484f3381e39aead1e034a32d298e2577b0e35b65da84867060a210d",
+      "pattern": "共感・使用場面の問い＋公式説明に基づく用途",
+      "opener": "ネイルサロンの予約確認、細かい連絡ほど丁寧にしたい。",
+      "scheduled_at": "2026-11-04T16:04:00+09:00",
+      "state": "attempting",
+      "thread_reply": "お客様との予約や施術前の確認に。ネイルサロンの接客連絡をテーマにした作品です。\n\n全24種類。用途や絵柄は販売ページで確認できます。\n\nhttps://line.me/S/sticker/37500693",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/919866161/android/sticker.png?v=1",
+      "threads_main_image_sha256": "4278f8c697308ec6507282d9553082eb24aebf41a0c2309ff789fc2a880ac7c6",
+      "time_reason": "本日指定の残り時間に60分以上の間隔で予約",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
