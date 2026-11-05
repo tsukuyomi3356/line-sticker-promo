@@ -196,12 +196,17 @@
       "pattern": "日常の場面から自然な問い＋公式説明に基づく用途",
       "opener": "お疲れさまを真面目に言うのもいいけれど、笑えるねぎらいも好き。",
       "scheduled_at": "2026-11-06T18:16:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "ハシビロコウがケーキやお茶、ごほうびを豪快に届けるLINEスタンプです。\n\n頑張った人へのねぎらいや、友達に休憩をすすめるような場面を想定しています。\n\n全16種類。ちょっと笑えるお疲れさま連絡に。\n\nhttps://line.me/S/sticker/37582450",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853617/android/sticker.png?v=1",
       "threads_main_image_sha256": "90e795b5148d8ceb982f7775b451baddaefa3d3568205413b85a826980629f3f",
       "time_reason": "過去3日未採用作品から選定。各枠60分以上を確保した11月6日用の用途別投稿",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6aec86349867519ea3ddd5bf",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
