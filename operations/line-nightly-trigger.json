@@ -1,10 +1,11 @@
 {
-  "target_date": "2026-11-05",
+  "target_date": "2026-11-06",
   "account": "tsukuyomi3356",
-  "purpose": "recover_failed_2026-11-04_22_30_nextday_LINE_Threads_reservations",
-  "authorization": "On 2026-11-05 JST user instructed continue until 28 Buffer reservations complete; safe attempt for LINE Nov 5 with no duplicate writes",
-  "mode": "safe_late_night_0000_0459_one_time",
-  "request_commit": "f13f78e73a111c11265a575762d9edae062f8713",
-  "prepared_feature_commit": "e2d33308392e1b3c57ce7f33b3ab79990c34ba4a",
-  "notes": "10 unique LINE items last verified Nov1, absent Nov3-4. Reservation engine revalidates official store, image SHA, Buffer channel/capacity/duplicates and commits journal prior to write. No manual reruns on unknown results."
+  "purpose": "authorized_2026_11_06_LINE_Threads_10_sets",
+  "authorization": "2026-11-05 JST user explicitly authorized LINE first for Nov 6, preflight and Buffer verified ID readback required",
+  "mode": "next_day_safe_once",
+  "request_commit": "fddb2c18eddcb4115294156174185809e81f4627",
+  "prepared_feature_commit": "4febf09f3da1bc1ab9228af1bed7d055ad8e4714",
+  "asset_commit": "0fae27a4e27f1f3f59a27ac85b8e47d74ee37d8c",
+  "notes": "Run existing workflow only; validate Buffer capacity, current sale, media SHA, duplicate and ledger states before any write. No retries on unknown."
 }
