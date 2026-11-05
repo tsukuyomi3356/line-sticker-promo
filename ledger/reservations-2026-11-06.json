@@ -150,12 +150,17 @@
       "pattern": "日常の場面から自然な問い＋公式説明に基づく用途",
       "opener": "いつもの返事を、街の設備にたとえたら少し面白いかも。",
       "scheduled_at": "2026-11-06T14:24:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "信号機や自動ドア、エレベーターなどを使った、ユーモラスな日常返信のLINEスタンプです。\n\n待ってほしいときや気分転換したいときなど、街の設備になぞらえたリアクションを想定しています。\n\n全16種類。友達との気軽なやり取りに。\n\nhttps://line.me/S/sticker/37610765",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562929/android/sticker.png?v=1",
       "threads_main_image_sha256": "9acefb896d240ba0d385998d25338495e4142f413ac235a6c0d01732a6c9ba39",
       "time_reason": "過去3日未採用作品から選定。各枠60分以上を確保した11月6日用の用途別投稿",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6aec85f49d6da0f8f4c93bad",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
