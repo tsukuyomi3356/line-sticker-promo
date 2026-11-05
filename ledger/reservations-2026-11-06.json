@@ -69,6 +69,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-06:threads:37610791",
+      "service": "threads",
+      "sticker_id": "37610791",
+      "title": "花屋の仕事連絡・花束制作と配達の業務用",
+      "text": "花束の準備が重なる時間、短い業務連絡が役立つことも。\n\nお店でよく交わす連絡は何ですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0fae27a4e27f1f3f59a27ac85b8e47d74ee37d8c/stamps/daily-20261106-37610791.jpg",
+      "image_sha256": "8a363a32946139510d6ff523710161737bb86944bee596db415fe979c9b69fce",
+      "pattern": "日常の場面から自然な問い＋公式説明に基づく用途",
+      "opener": "花束の準備が重なる時間、短い業務連絡が役立つことも。",
+      "scheduled_at": "2026-11-06T10:21:00+09:00",
+      "state": "attempting",
+      "thread_reply": "花屋スタッフの仕事中の連携をテーマにしたLINEスタンプです。\n\n入荷、水揚げ、花材の確認からラッピング、受け渡し、配達までの共有を想定しています。\n\n全24種類。店舗のチーム内連絡に。\n\nhttps://line.me/S/sticker/37610791",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/922563441/android/sticker.png?v=1",
+      "threads_main_image_sha256": "e8dc10081be59cc2ed12ffbf929e62b994b94a04bc3caca68dcfa05048dba62e",
+      "time_reason": "過去3日未採用作品から選定。各枠60分以上を確保した11月6日用の用途別投稿",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
