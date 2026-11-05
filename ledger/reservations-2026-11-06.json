@@ -115,6 +115,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-06:threads:37610772",
+      "service": "threads",
+      "sticker_id": "37610772",
+      "title": "初挑戦と練習・失敗の面白リアクション",
+      "text": "初めて挑戦するときは、うまくいかない日だってある。\n\n練習中の気持ち、どうやって伝えますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0fae27a4e27f1f3f59a27ac85b8e47d74ee37d8c/stamps/daily-20261106-37610772.jpg",
+      "image_sha256": "a1a77ffcba01fe62a9ee95cc9ad27cb9b514c34bb8609b94ae56ffa186f71a5c",
+      "pattern": "日常の場面から自然な問い＋公式説明に基づく用途",
+      "opener": "初めて挑戦するときは、うまくいかない日だってある。",
+      "scheduled_at": "2026-11-06T13:03:00+09:00",
+      "state": "attempting",
+      "thread_reply": "初心者マークのキャラクターが挑戦・練習・失敗・再挑戦を表すLINEスタンプです。\n\n取り組みの進捗を友達と共有したり、頑張る人を応援したりする場面を想定しています。\n\n全16種類。初挑戦の気持ちを軽く伝えたいときに。\n\nhttps://line.me/S/sticker/37610772",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/922563049/android/sticker.png?v=1",
+      "threads_main_image_sha256": "6b8a20ea309b368a12635e13e93f58c0ca53ac84c996525fac6344b83607689a",
+      "time_reason": "過去3日未採用作品から選定。各枠60分以上を確保した11月6日用の用途別投稿",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
