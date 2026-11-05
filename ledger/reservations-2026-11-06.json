@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-06",
+  "posts": [
+    {
+      "key": "2026-11-06:threads:37657806",
+      "service": "threads",
+      "sticker_id": "37657806",
+      "title": "習い事の送迎連絡｜お迎え・欠席・振替",
+      "text": "習い事の連絡、帰りの時間だけでも一言あると安心。\n\n送迎と欠席連絡、どちらを送ることが多いですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0fae27a4e27f1f3f59a27ac85b8e47d74ee37d8c/stamps/daily-20261106-37657806.jpg",
+      "image_sha256": "7be08ba8589267d68a7f487d41bb17627833d6a706e7762bb0263027e9bc36d5",
+      "pattern": "日常の場面から自然な問い＋公式説明に基づく用途",
+      "opener": "習い事の連絡、帰りの時間だけでも一言あると安心。",
+      "scheduled_at": "2026-11-06T06:17:00+09:00",
+      "state": "attempting",
+      "thread_reply": "習い事の送迎や出欠を短く伝えるLINEスタンプです。\n\n先生や家族へのお迎え・遅れ・欠席・振替の連絡に使う場面を想定しています。\n\n全16種類。忙しい日の連絡を整理したいときに。\n\nhttps://line.me/S/sticker/37657806",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714161/android/sticker.png?v=1",
+      "threads_main_image_sha256": "20fe959bbcdb0a1de7e6a074c24404e1e58baf101ff3de95fc2944619535e59f",
+      "time_reason": "過去3日未採用作品から選定。各枠60分以上を確保した11月6日用の用途別投稿",
+      "timing_fallback": false
+    }
+  ],
+  "analysis_context": {
+    "reference": "data/line-optimization/2026-11-05.json",
+    "decision": "keep_baseline_insufficient_evidence",
+    "sources": [
+      "data/line-observations/2026-10-27.json",
+      "data/line-observations/2026-10-28.json"
+    ],
+    "missing_sources": [],
+    "experiments": [],
+    "applied_changes": []
+  }
+}
