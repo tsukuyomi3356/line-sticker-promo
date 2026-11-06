@@ -138,6 +138,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-07:threads:37554938",
+      "service": "threads",
+      "sticker_id": "37554938",
+      "title": "今夜のごはん相談｜家族・夫婦の夕食連絡",
+      "text": "夕飯の献立が決まらない日ほど、家族の希望を先に聞きたくなる。\n\n今夜のごはん、迷ったら誰に相談しますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/173a0d8d62a6cac0fb4924b5af23e933f74fb094/stamps/daily-20261107-37554938.jpg",
+      "image_sha256": "a38e0a921aa895daca885d3633800ea40a0e81b6ebdb696cf4fdf00af7b64239",
+      "pattern": "生活のひとこま＋自然な質問、返信で実在フレーズ・用途・枚数を伝える",
+      "opener": "夕飯の献立が決まらない日ほど、家族の希望を先に聞きたくなる。",
+      "scheduled_at": "2026-11-07T14:32:00+09:00",
+      "state": "attempting",
+      "thread_reply": "今夜のごはん相談｜家族・夫婦の夕食連絡（全16種類）のLINEスタンプです。\n\n作品にある言葉の例：「今夜なに食べたい？」、「今日は片付けも少なめにしたい…」。\n\n夕食についての相談に使える内容です。\n\nhttps://line.me/S/sticker/37554938",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174281/android/sticker.png?v=1",
+      "threads_main_image_sha256": "46d355fd435bc0f9e8663612afdbf34642f75804e8bb050dc631503f8bc4b2b2",
+      "time_reason": "2026年11月7日の時間帯を分散、前3日未使用作品を再検証し各投稿間隔80分以上",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
