@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-06",
+  "date": "2026-11-07",
   "next_day": true,
   "write": true,
   "verify_only": false,
   "completed": false,
   "service": "threads",
   "target_count": 10,
-  "authorization": "2026-11-05 JST user explicitly requested full Buffer reservation for 2026-11-06; no duplicate writes; keep all official proof checks",
-  "request": "requests/daily-2026-11-06.json",
-  "asset_reuse": "ten official-author works verified on 2026-11-02, absent Nov3-Nov5 history; revalidate official sale, image SHA, URLs, Buffer state before write",
-  "prepared_request_commit": "fddb2c18eddcb4115294156174185809e81f4627",
-  "asset_commit": "0fae27a4e27f1f3f59a27ac85b8e47d74ee37d8c"
+  "authorization": "2026-11-06 JST user explicitly requested investigate reservation failures and complete next-day Threads scheduling; preserve existing reservations and verify Buffer IDs",
+  "request": "requests/daily-2026-11-07.json",
+  "asset_reuse": "ten official-author works last promoted 2026-10-29/30, absent 2026-11-04/05/06; brand-new verified official artwork 2026-11-07; revalidate authorship, sale, image SHA, URLs and Buffer state before write",
+  "prepared_request_commit": "595d169e59ed61ef906171e590d042963d7a657a",
+  "asset_commit": "173a0d8d62a6cac0fb4924b5af23e933f74fb094"
 }
