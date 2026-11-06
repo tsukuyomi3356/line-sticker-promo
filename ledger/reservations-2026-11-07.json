@@ -219,12 +219,17 @@
       "pattern": "生活のひとこま＋自然な質問、返信で実在フレーズ・用途・枚数を伝える",
       "opener": "ゴルフコンペの幹事、受付や集合の連絡が重なると慌ただしい。",
       "scheduled_at": "2026-11-07T19:22:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "ゴルフコンペ｜幹事・受付・結果連絡・出欠（全24種類）のLINEスタンプです。\n\n作品にある言葉の例：「参加受付中です！」、「スタート時間確認！」、「結果発表します！」。\n\nコンペの参加連絡や結果共有に使える内容です。\n\nhttps://line.me/S/sticker/37344350",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/916105409/android/sticker.png?v=1",
       "threads_main_image_sha256": "5c613ecbbbae8c971225b4f23af5579243f5bac4457e491574c55de11272dbaa",
       "time_reason": "2026年11月7日の時間帯を分散、前3日未使用作品を再検証し各投稿間隔80分以上",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6aede51cbbaeea3ce9f17832",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
