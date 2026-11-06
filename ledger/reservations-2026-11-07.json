@@ -115,6 +115,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-07:threads:37554864",
+      "service": "threads",
+      "sticker_id": "37554864",
+      "title": "〇〇のように18｜自然の面白い例え",
+      "text": "自然の風景みたいに気持ちを表せたら、返事が少し柔らかくなりそう。\n\n今日の心の景色は、湖・山・空のどれに近いですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/173a0d8d62a6cac0fb4924b5af23e933f74fb094/stamps/daily-20261107-37554864.jpg",
+      "image_sha256": "96a52124fab73986705009134375b88041c0d9edbcef6625681828147081158b",
+      "pattern": "生活のひとこま＋自然な質問、返信で実在フレーズ・用途・枚数を伝える",
+      "opener": "自然の風景みたいに気持ちを表せたら、返事が少し柔らかくなりそう。",
+      "scheduled_at": "2026-11-07T13:09:00+09:00",
+      "state": "attempting",
+      "thread_reply": "〇〇のように18｜自然の面白い例え（全16種類）のLINEスタンプです。\n\n作品にある言葉の例：「湖のように心は穏やかです」、「氷河のようにゆっくり進んでる」。\n\nいつもの返信を面白い例えで伝えたい場面に使える内容です。\n\nhttps://line.me/S/sticker/37554864",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921172585/android/sticker.png?v=1",
+      "threads_main_image_sha256": "27d8f440d5f0d7abd8c0484b64cc94caa5d5da867064a2a0b456f92f72a93819",
+      "time_reason": "2026年11月7日の時間帯を分散、前3日未使用作品を再検証し各投稿間隔80分以上",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
