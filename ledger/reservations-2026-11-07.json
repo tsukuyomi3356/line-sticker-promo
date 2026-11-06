@@ -12,12 +12,17 @@
       "pattern": "生活のひとこま＋自然な質問、返信で実在フレーズ・用途・枚数を伝える",
       "opener": "収穫や選果が始まると、作業の手を止めて長文を打つのは難しい。",
       "scheduled_at": "2026-11-07T06:17:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "農家の収穫・選果・出荷｜作業連絡（全24種類）のLINEスタンプです。\n\n作品にある言葉の例：「これから収穫始めます！」、「本日の出荷完了です！」。\n\n収穫や出荷の作業連絡に使える内容です。\n\nhttps://line.me/S/sticker/37554995",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921175513/android/sticker.png?v=1",
       "threads_main_image_sha256": "d7ce1b591990fb91f1bcdd2954fdd90ad6bd62f6d9ba4660a50969a9ad8a8874",
       "time_reason": "2026年11月7日の時間帯を分散、前3日未使用作品を再検証し各投稿間隔80分以上",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6aede3fe0b0f6e64a0c6cac6",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
