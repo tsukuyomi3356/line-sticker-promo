@@ -1,12 +1,12 @@
 {
-  "target_date": "2026-11-06",
+  "target_date": "2026-11-07",
   "account": "tsukuyomi3356",
-  "purpose": "authorized_2026_11_06_LINE_Threads_10_sets",
-  "authorization": "2026-11-05 JST user explicitly authorized LINE first for Nov 6, preflight and Buffer verified ID readback required",
+  "purpose": "authorized_2026_11_07_LINE_Threads_10_sets",
+  "authorization": "2026-11-06 JST user requested fix reservation failures and schedule next-day Threads posts; existing reservations must remain untouched; verify IDs",
   "mode": "next_day_safe_once",
-  "request_commit": "fddb2c18eddcb4115294156174185809e81f4627",
-  "prepared_feature_commit": "4febf09f3da1bc1ab9228af1bed7d055ad8e4714",
-  "asset_commit": "0fae27a4e27f1f3f59a27ac85b8e47d74ee37d8c",
-  "notes": "Run existing workflow only; validate Buffer capacity, current sale, media SHA, duplicate and ledger states before any write. No retries on unknown. Previous push at 22:29:45 JST safely skipped; this is first authorized after-gate execution, no Buffer write occurred.",
-  "trigger_after_jst": "2026-11-05T22:30:06+09:00"
+  "request_commit": "595d169e59ed61ef906171e590d042963d7a657a",
+  "prepared_feature_commit": "565ded3a7c23553dda70350a0a302ef52ee8c63e",
+  "asset_commit": "173a0d8d62a6cac0fb4924b5af23e933f74fb094",
+  "notes": "Trigger existing single-shot workflow after 22:30. Validate author, active sale, 10 original collages plus main images/SHA, URL, current Buffer queue capacity, duplicates and ledger. No mutation retries if unknown.",
+  "trigger_after_jst": "2026-11-06T22:30:06+09:00"
 }
