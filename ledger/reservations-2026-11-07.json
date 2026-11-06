@@ -23,6 +23,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-07:threads:37554954",
+      "service": "threads",
+      "sticker_id": "37554954",
+      "title": "ママからパパへ｜育児のお願い・連絡",
+      "text": "育児中のお願い、言い方がきつくならないよう少し気をつけたい日もあります。\n\nママからパパへ、いちばん送りたい連絡は何ですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/173a0d8d62a6cac0fb4924b5af23e933f74fb094/stamps/daily-20261107-37554954.jpg",
+      "image_sha256": "9b25e9a3984c77d7726510e372c18dbec42709f6e4caf8a7e90e1474504a1161",
+      "pattern": "生活のひとこま＋自然な質問、返信で実在フレーズ・用途・枚数を伝える",
+      "opener": "育児中のお願い、言い方がきつくならないよう少し気をつけたい日もあります。",
+      "scheduled_at": "2026-11-07T07:38:00+09:00",
+      "state": "attempting",
+      "thread_reply": "ママからパパへ｜育児のお願い・連絡（全16種類）のLINEスタンプです。\n\n作品にある言葉の例：「次のミルクお願いね！」、「交代ありがとう助かった！」。\n\n家族間の育児のお願いやお礼に使える内容です。\n\nhttps://line.me/S/sticker/37554954",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174705/android/sticker.png?v=1",
+      "threads_main_image_sha256": "df1eb4a9650a99ce7a414ee8e28b3285aed9fc3689778f37d78605c2382f6617",
+      "time_reason": "2026年11月7日の時間帯を分散、前3日未使用作品を再検証し各投稿間隔80分以上",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
