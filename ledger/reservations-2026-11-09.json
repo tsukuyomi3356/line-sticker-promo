@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-09",
+  "posts": [
+    {
+      "key": "2026-11-09:threads:37582437",
+      "service": "threads",
+      "sticker_id": "37582437",
+      "title": "忘れ物チェック・持ち物確認・外出前の連絡",
+      "text": "出かけてから「あれ持った？」って聞くと、だいたい返事は駅に着いてから。\n\n朝の持ち物、家を出る前にひと声かけるなら何を確認しますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37582437.jpg",
+      "image_sha256": "042dba5d2f019f512296d72d798f91410b6aa08afd44f75943953d4e79afa7b5",
+      "pattern": "日常場面の導入と問い、返信は公式説明に基づく用途と枚数",
+      "opener": "出かけてから「あれ持った？」って聞くと、だいたい返事は駅に着いてから。",
+      "scheduled_at": "2026-11-09T07:12:00+09:00",
+      "state": "attempting",
+      "thread_reply": "忘れ物チェック・持ち物確認・外出前の連絡のLINEスタンプです。\n\n鍵や水筒など、外出前に家族と持ち物を確認するときに使える全16種類です。\n\nhttps://line.me/S/sticker/37582437",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853329/android/sticker.png?v=1",
+      "threads_main_image_sha256": "2766e065f6e75aadefbdf7ed062478bad07a8de75c1084318ad95af957a8212a",
+      "time_reason": "朝の外出準備に合わせる",
+      "timing_fallback": false
+    }
+  ],
+  "analysis_context": {
+    "reference": "data/line-optimization/2026-11-08.json",
+    "decision": "keep_baseline_insufficient_evidence",
+    "sources": [
+      "data/line-observations/2026-10-27.json",
+      "data/line-observations/2026-10-28.json"
+    ],
+    "missing_sources": [],
+    "experiments": [],
+    "applied_changes": []
+  }
+}
