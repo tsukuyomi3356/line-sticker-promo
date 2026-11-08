@@ -127,12 +127,17 @@
       "pattern": "日常場面の導入と問い、返信は公式説明に基づく用途と枚数",
       "opener": "夕飯の候補が二つに絞れたのに、ここからが長い。",
       "scheduled_at": "2026-11-09T17:37:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "迷い中！決められない時の面白い返事のLINEスタンプです。\n\nすぐに決められない気持ちを、矢印のキャラクターで返せる全16種類です。\n\nhttps://line.me/S/sticker/37492839",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673833/android/sticker.png?v=1",
       "threads_main_image_sha256": "12360a4898af60fe05cc392aad1cd80ae5d70733e7a3ff3888d814d67491ca25",
       "time_reason": "夕方の食事相談に合わせる",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6af0ba5c229bf05dafc88cbe",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
