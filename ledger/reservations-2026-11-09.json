@@ -184,6 +184,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-09:threads:37570828",
+      "service": "threads",
+      "sticker_id": "37570828",
+      "title": "褒められた時の返事・照れるハリネズミ",
+      "text": "褒められてうれしいのに、照れて一回スマホを伏せることがあります。\n\n素直にありがとうって言えるほうですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37570828.jpg",
+      "image_sha256": "182eb68076fbcd5284bcaefe8d20fae2f53879fb42d99ca5fc49b5465517c185",
+      "pattern": "日常場面の導入と問い、返信は公式説明に基づく用途と枚数",
+      "opener": "褒められてうれしいのに、照れて一回スマホを伏せることがあります。",
+      "scheduled_at": "2026-11-09T21:17:00+09:00",
+      "state": "attempting",
+      "thread_reply": "褒められた時の返事・照れるハリネズミのLINEスタンプです。\n\n褒められたときのお礼や、照れた気持ちをハリネズミで返せる全16種類です。\n\nhttps://line.me/S/sticker/37570828",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921552649/android/sticker.png?v=1",
+      "threads_main_image_sha256": "a06b6987e7dc246ba014225ac7d10d3affa66b0e8b5128e31ece7bc51afe16fe",
+      "time_reason": "夜の気軽なやり取りに合わせる",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
