@@ -92,6 +92,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-09:threads:37492850",
+      "service": "threads",
+      "sticker_id": "37492850",
+      "title": "車検・自動車整備の予約と作業連絡",
+      "text": "車を預けている間、作業の進み具合がひと言わかるだけでも予定を立てやすい。\n\n整備工場から連絡が来るなら、何を先に知りたいですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37492850.jpg",
+      "image_sha256": "64a411eb18a47c24759630b5dc68ca0b8917a44e2f94d17645000fb612284d8b",
+      "pattern": "日常場面の導入と問い、返信は公式説明に基づく用途と枚数",
+      "opener": "車を預けている間、作業の進み具合がひと言わかるだけでも予定を立てやすい。",
+      "scheduled_at": "2026-11-09T15:42:00+09:00",
+      "state": "attempting",
+      "thread_reply": "車検・自動車整備の予約と作業連絡のLINEスタンプです。\n\n車検や点検、修理の予約と、見積もりや作業完了のお知らせに使える全24種類です。\n\nhttps://line.me/S/sticker/37492850",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/919674105/android/sticker.png?v=1",
+      "threads_main_image_sha256": "f010c9f1ac2f0c1674eddb0fe513f790f1c441799f1abe4b22c534553f122a20",
+      "time_reason": "午後の整備・引き取り連絡に合わせる",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
