@@ -207,6 +207,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-09:threads:37582430",
+      "service": "threads",
+      "sticker_id": "37582430",
+      "title": "予想外の返事・びっくりリアクション集",
+      "text": "寝る前に何気なく開いたグループLINEに、今日いちばん驚く話が来ていた。\n\n予想外の話を聞いたとき、最初にどんな返事をしますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37582430.jpg",
+      "image_sha256": "989637b0bf4165c0c86f40558b94da15c5e66ac729c6ccf8ecfd386d9c8aa02f",
+      "pattern": "日常場面の導入と問い、返信は公式説明に基づく用途と枚数",
+      "opener": "寝る前に何気なく開いたグループLINEに、今日いちばん驚く話が来ていた。",
+      "scheduled_at": "2026-11-09T22:26:00+09:00",
+      "state": "attempting",
+      "thread_reply": "予想外の返事・びっくりリアクション集のLINEスタンプです。\n\n意外な返事やびっくりした場面に使えるリアクションを集めた全16種類です。\n\nhttps://line.me/S/sticker/37582430",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853113/android/sticker.png?v=1",
+      "threads_main_image_sha256": "584fc7356099ccf2f8ec9f9ccce3b31f0ce9b1bdd8a9d72305aacf80b23eaabe",
+      "time_reason": "就寝前のグループ会話に合わせる",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
