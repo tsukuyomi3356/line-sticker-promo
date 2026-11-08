@@ -58,12 +58,17 @@
       "pattern": "日常場面の導入と問い、返信は公式説明に基づく用途と枚数",
       "opener": "集合時間を変えたいけど、相手も予定を組んでいると思うと切り出しにくい。",
       "scheduled_at": "2026-11-09T11:24:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "予定変更も大丈夫！日程調整と返信のLINEスタンプです。\n\n予定変更を伝えたり、別の日を相談したりするときのラッコのスタンプ。全16種類です。\n\nhttps://line.me/S/sticker/37492838",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673817/android/sticker.png?v=1",
       "threads_main_image_sha256": "73d0736c014fec8c20751855fb12e0f6a9e65f750785af9b121653950453881f",
       "time_reason": "昼休みの日程連絡に合わせる",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6af0b9fd51492b796e52707d",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
