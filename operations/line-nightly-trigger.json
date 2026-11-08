@@ -1,12 +1,11 @@
 {
-  "target_date": "2026-11-07",
+  "target_date": "2026-11-09",
   "account": "tsukuyomi3356",
-  "purpose": "authorized_2026_11_07_LINE_Threads_10_sets",
-  "authorization": "2026-11-06 JST user requested fix reservation failures and schedule next-day Threads posts; existing reservations must remain untouched; verify IDs",
+  "purpose": "2026-11-09 LINE Threads reservations requested by user",
+  "authorization": "2026-11-09 JST user explicitly requested Threads reservations in Buffer for November 9. Use the existing late-night recovery and all live validation.",
   "mode": "next_day_safe_once",
-  "request_commit": "595d169e59ed61ef906171e590d042963d7a657a",
-  "prepared_feature_commit": "565ded3a7c23553dda70350a0a302ef52ee8c63e",
-  "asset_commit": "173a0d8d62a6cac0fb4924b5af23e933f74fb094",
-  "notes": "Trigger existing single-shot workflow after 22:30. Validate author, active sale, 10 original collages plus main images/SHA, URL, current Buffer queue capacity, duplicates and ledger. No mutation retries if unknown.",
-  "trigger_after_jst": "2026-11-06T22:30:06+09:00"
+  "request_commit": "e71264f0a5298e7c7d38696b3f938565c07c64ba",
+  "prepared_feature_commit": "bc63b80946c85ca99ad8b1f7e661b82c0e469236",
+  "asset_commit": "85ea6329e5aea294f915cbd4a074845ef7321ada",
+  "notes": "Use official sale and artwork checks, live queue and duplicate verification, and existing journal readback. No mutation retry if unknown."
 }
