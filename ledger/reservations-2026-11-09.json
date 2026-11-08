@@ -69,6 +69,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-09:threads:37500693",
+      "service": "threads",
+      "sticker_id": "37500693",
+      "title": "ネイルサロンの予約・接客・施術連絡",
+      "text": "予約が決まった後も、来店前に確認しておきたいことって意外とありますよね。\n\nサロンから予約確認が届くとき、どんな案内があるとうれしいですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37500693.jpg",
+      "image_sha256": "0544facb1484f3381e39aead1e034a32d298e2577b0e35b65da84867060a210d",
+      "pattern": "日常場面の導入と問い、返信は公式説明に基づく用途と枚数",
+      "opener": "予約が決まった後も、来店前に確認しておきたいことって意外とありますよね。",
+      "scheduled_at": "2026-11-09T14:18:00+09:00",
+      "state": "attempting",
+      "thread_reply": "ネイルサロンの予約・接客・施術連絡のLINEスタンプです。\n\nネイルサロンからお客様に予約や来店の案内を送るときに使える全24種類です。\n\nhttps://line.me/S/sticker/37500693",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/919866161/android/sticker.png?v=1",
+      "threads_main_image_sha256": "4278f8c697308ec6507282d9553082eb24aebf41a0c2309ff789fc2a880ac7c6",
+      "time_reason": "午後の接客と予約確認に合わせる",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
