@@ -138,6 +138,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-09:threads:37582442",
+      "service": "threads",
+      "sticker_id": "37582442",
+      "title": "宅配便の受け取り・再配達・置き配の連絡",
+      "text": "玄関に荷物が届いていたら、家族に先に知らせておくと探す手間が減りますよね。\n\n置き配の場所、家族にはどう伝えていますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37582442.jpg",
+      "image_sha256": "700cec65244e8c8c1b07ff78162c3c87e9896d24c16ba8e448fb896e68e71727",
+      "pattern": "日常場面の導入と問い、返信は公式説明に基づく用途と枚数",
+      "opener": "玄関に荷物が届いていたら、家族に先に知らせておくと探す手間が減りますよね。",
+      "scheduled_at": "2026-11-09T18:54:00+09:00",
+      "state": "attempting",
+      "thread_reply": "宅配便の受け取り・再配達・置き配の連絡のLINEスタンプです。\n\n荷物の受け取りや再配達、置き配について家族と連絡するときに使える全16種類です。\n\nhttps://line.me/S/sticker/37582442",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853465/android/sticker.png?v=1",
+      "threads_main_image_sha256": "d0ecf7b53dab5f7c4bc9d4e59dede55eb9310242163ce82241a4fbfe524c8b71",
+      "time_reason": "帰宅時の荷物確認に合わせる",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
