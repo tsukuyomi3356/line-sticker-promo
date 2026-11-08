@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-07",
+  "date": "2026-11-09",
   "next_day": true,
   "write": true,
   "verify_only": false,
   "completed": false,
   "service": "threads",
   "target_count": 10,
-  "authorization": "2026-11-06 JST user explicitly requested investigate reservation failures and complete next-day Threads scheduling; preserve existing reservations and verify Buffer IDs",
-  "request": "requests/daily-2026-11-07.json",
-  "asset_reuse": "ten official-author works last promoted 2026-10-29/30, absent 2026-11-04/05/06; brand-new verified official artwork 2026-11-07; revalidate authorship, sale, image SHA, URLs and Buffer state before write",
-  "prepared_request_commit": "595d169e59ed61ef906171e590d042963d7a657a",
-  "asset_commit": "173a0d8d62a6cac0fb4924b5af23e933f74fb094"
+  "authorization": "2026-11-09 JST user explicitly requested Threads reservations in Buffer for November 9. Use the existing late-night recovery and all live validation.",
+  "request": "requests/daily-2026-11-09.json",
+  "asset_reuse": "2026-11-04 verified reservation artwork. No selected product is listed in November 5–7 verified ledgers. November 8 ledger is unavailable; existing writer checks live Buffer queue and same-date collisions before writing.",
+  "prepared_request_commit": "e71264f0a5298e7c7d38696b3f938565c07c64ba",
+  "asset_commit": "85ea6329e5aea294f915cbd4a074845ef7321ada"
 }
