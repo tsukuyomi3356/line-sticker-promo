@@ -35,12 +35,17 @@
       "pattern": "日常場面の導入と問い、返信は公式説明に基づく用途と枚数",
       "opener": "売り場の補充をお願いしたいとき、手がふさがっていると長文を打つのが大変。",
       "scheduled_at": "2026-11-09T09:36:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "スーパーの品出し・発注・在庫確認の連絡のLINEスタンプです。\n\n品出しや在庫確認、追加発注など、スーパーのスタッフ間の連絡に使える全24種類です。\n\nhttps://line.me/S/sticker/37582443",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853481/android/sticker.png?v=1",
       "threads_main_image_sha256": "2976b4d3bf12769b1bc6edf406afa285727b39906c1352c9a0f9a6ab19570c42",
       "time_reason": "午前の売り場準備に合わせる",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6af0b9dd229bf05dafc856c1",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
