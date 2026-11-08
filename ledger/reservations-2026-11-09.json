@@ -161,6 +161,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-09:threads:37492877",
+      "service": "threads",
+      "sticker_id": "37492877",
+      "title": "楽器のように！面白い例えと日常返信",
+      "text": "友達のいい知らせに、拍手だけじゃ足りないくらい喜びたい日があります。\n\n楽器の音でお祝いするとしたら、何を鳴らしたいですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37492877.jpg",
+      "image_sha256": "42cc786e7d88de923e5806124da1acdba47087f849a6b443f2924c80a3485a1e",
+      "pattern": "日常場面の導入と問い、返信は公式説明に基づく用途と枚数",
+      "opener": "友達のいい知らせに、拍手だけじゃ足りないくらい喜びたい日があります。",
+      "scheduled_at": "2026-11-09T20:06:00+09:00",
+      "state": "attempting",
+      "thread_reply": "楽器のように！面白い例えと日常返信のLINEスタンプです。\n\n楽器をキャラクターにした全16種類。お祝いの返事や、応援のひと言に使えるスタンプです。\n\nhttps://line.me/S/sticker/37492877",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/919674697/android/sticker.png?v=1",
+      "threads_main_image_sha256": "bbe25d801f8885d4aef8aa61210bc4e17deb0c61b13a751ae6f39179b2fb52c7",
+      "time_reason": "夜の友人との会話に合わせる",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
