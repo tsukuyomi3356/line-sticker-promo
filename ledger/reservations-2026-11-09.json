@@ -12,12 +12,17 @@
       "pattern": "日常場面の導入と問い、返信は公式説明に基づく用途と枚数",
       "opener": "出かけてから「あれ持った？」って聞くと、だいたい返事は駅に着いてから。",
       "scheduled_at": "2026-11-09T07:12:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "忘れ物チェック・持ち物確認・外出前の連絡のLINEスタンプです。\n\n鍵や水筒など、外出前に家族と持ち物を確認するときに使える全16種類です。\n\nhttps://line.me/S/sticker/37582437",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853329/android/sticker.png?v=1",
       "threads_main_image_sha256": "2766e065f6e75aadefbdf7ed062478bad07a8de75c1084318ad95af957a8212a",
       "time_reason": "朝の外出準備に合わせる",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6af0b9be51492b796e524d8f",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
