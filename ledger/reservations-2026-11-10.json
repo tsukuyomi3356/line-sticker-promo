@@ -46,6 +46,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-10:threads:37610791",
+      "service": "threads",
+      "sticker_id": "37610791",
+      "title": "花屋の仕事連絡・花束制作と配達の業務用",
+      "text": "花材の入荷が予定と違ったら、制作と配達の両方に伝えたいですよね。\n\nお店でいち早く共有したいのはどんな連絡ですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0fae27a4e27f1f3f59a27ac85b8e47d74ee37d8c/stamps/daily-20261106-37610791.jpg",
+      "image_sha256": "8a363a32946139510d6ff523710161737bb86944bee596db415fe979c9b69fce",
+      "pattern": "用途に沿った問いと公式説明に基づく紹介",
+      "opener": "花材の入荷が予定と違ったら、制作と配達の両方に伝えたいですよね。",
+      "scheduled_at": "2026-11-10T09:38:00+09:00",
+      "state": "attempting",
+      "thread_reply": "花屋の仕事連絡・花束制作と配達の業務用のLINEスタンプです。全24種類。\n\n花屋のスタッフ間の連絡に。入荷や水揚げ、花材の不足、花束の制作や配達がテーマです。\n\nhttps://line.me/S/sticker/37610791",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/922563441/android/sticker.png?v=1",
+      "threads_main_image_sha256": "e8dc10081be59cc2ed12ffbf929e62b994b94a04bc3caca68dcfa05048dba62e",
+      "time_reason": "用途に合わせた11月10日JST枠",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
