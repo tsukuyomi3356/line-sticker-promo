@@ -1,14 +1,13 @@
 {
-  "date": "2026-11-09",
+  "date": "2026-11-10",
   "next_day": true,
   "write": true,
   "verify_only": false,
   "completed": false,
   "service": "threads",
   "target_count": 10,
-  "authorization": "2026-11-09 JST user explicitly requested Threads reservations in Buffer for November 9. Use the existing late-night recovery and all live validation.",
-  "request": "requests/daily-2026-11-09.json",
-  "asset_reuse": "2026-11-04 verified reservation artwork. No selected product is listed in November 5–7 verified ledgers. November 8 ledger is unavailable; existing writer checks live Buffer queue and same-date collisions before writing.",
-  "prepared_request_commit": "e71264f0a5298e7c7d38696b3f938565c07c64ba",
-  "asset_commit": "85ea6329e5aea294f915cbd4a074845ef7321ada"
+  "authorization": "User explicitly requested the November 10 Threads reservations in Buffer.",
+  "request": "requests/daily-2026-11-10.json",
+  "prepared_request_commit": "274cc3673cc4ca8180a789d24e4efea48541537a",
+  "asset_commit": "0fae27a4e27f1f3f59a27ac85b8e47d74ee37d8c"
 }
