@@ -115,6 +115,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-10:threads:37635376",
+      "service": "threads",
+      "sticker_id": "37635376",
+      "title": "保護猫譲渡会の運営連絡・ボランティア",
+      "text": "イベント当日は、それぞれ持ち場があるぶん、短い連絡でも助かりますよね。\n\n運営の連絡で先に共有しておきたいのは何ですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0fae27a4e27f1f3f59a27ac85b8e47d74ee37d8c/stamps/daily-20261106-37635376.jpg",
+      "image_sha256": "aa843cd44aa858e0415275a6a2d1a4320df9a362cfb1242101ffa3f96c8dadaf",
+      "pattern": "用途に沿った問いと公式説明に基づく紹介",
+      "opener": "イベント当日は、それぞれ持ち場があるぶん、短い連絡でも助かりますよね。",
+      "scheduled_at": "2026-11-10T15:34:00+09:00",
+      "state": "attempting",
+      "thread_reply": "保護猫譲渡会の運営連絡・ボランティアのLINEスタンプです。全24種類。\n\n保護猫譲渡会の会場準備、来場者案内、消毒用品の補充などに使えるスタッフ・ボランティア向けのセットです。\n\nhttps://line.me/S/sticker/37635376",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162617/android/sticker.png?v=1",
+      "threads_main_image_sha256": "8a7623afbc1997a12780d90694dc1984f781c6a552f1a4aeecd4b01197c56add",
+      "time_reason": "用途に合わせた11月10日JST枠",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
