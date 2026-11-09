@@ -150,12 +150,17 @@
       "pattern": "用途に沿った問いと公式説明に基づく紹介",
       "opener": "疲れている相手に、丁寧にねぎらうより、ちょっと笑ってもらいたい日もありますよね。",
       "scheduled_at": "2026-11-10T18:04:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "雑なお疲れ様・笑えるねぎらいと返事のLINEスタンプです。全16種類。\n\nハシビロコウがケーキやお茶、ごほうびを投げながら、ひと言でねぎらうスタンプです。\n\nhttps://line.me/S/sticker/37582450",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853617/android/sticker.png?v=1",
       "threads_main_image_sha256": "90e795b5148d8ceb982f7775b451baddaefa3d3568205413b85a826980629f3f",
       "time_reason": "用途に合わせた11月10日JST枠",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6af1cfd937d8d906e7c079ae",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
