@@ -207,6 +207,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-10:threads:37610765",
+      "service": "threads",
+      "sticker_id": "37610765",
+      "title": "街の設備で面白い例え｜日常の返事",
+      "text": "返信しようとして、頭の中では信号待ちみたいに止まることがあります。\n\n今の気分を街の設備にたとえるなら何ですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0fae27a4e27f1f3f59a27ac85b8e47d74ee37d8c/stamps/daily-20261106-37610765.jpg",
+      "image_sha256": "1245a00f5764c01630bdc89eaf161a5e4680003eca1456d1d5378e8651a9c5bf",
+      "pattern": "用途に沿った問いと公式説明に基づく紹介",
+      "opener": "返信しようとして、頭の中では信号待ちみたいに止まることがあります。",
+      "scheduled_at": "2026-11-10T21:51:00+09:00",
+      "state": "attempting",
+      "thread_reply": "街の設備で面白い例え｜日常の返事のLINEスタンプです。全16種類。\n\n信号機や自動ドアなど、街で見かける設備を日常の返事に置き換えたセットです。\n\nhttps://line.me/S/sticker/37610765",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562929/android/sticker.png?v=1",
+      "threads_main_image_sha256": "9acefb896d240ba0d385998d25338495e4142f413ac235a6c0d01732a6c9ba39",
+      "time_reason": "用途に合わせた11月10日JST枠",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
