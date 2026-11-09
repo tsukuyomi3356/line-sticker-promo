@@ -23,6 +23,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-10:threads:37603655",
+      "service": "threads",
+      "sticker_id": "37603655",
+      "title": "今日なに着る？服装相談・コーデ選びの返事",
+      "text": "朝晩と昼で気温が違う日は、何を羽織るかだけで時間が過ぎていきますよね。\n\n服装が決まらない日は誰に相談しますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0fae27a4e27f1f3f59a27ac85b8e47d74ee37d8c/stamps/daily-20261106-37603655.jpg",
+      "image_sha256": "1d3e115ca5715ca89a0cb6acdfa5ed4496c128ebeea8010ce9c49a04ca84a710",
+      "pattern": "用途に沿った問いと公式説明に基づく紹介",
+      "opener": "朝晩と昼で気温が違う日は、何を羽織るかだけで時間が過ぎていきますよね。",
+      "scheduled_at": "2026-11-10T08:27:00+09:00",
+      "state": "attempting",
+      "thread_reply": "今日なに着る？服装相談・コーデ選びの返事のLINEスタンプです。全16種類。\n\n友達と服装やコーデを相談したいときの、短いやり取りに使えます。\n\nhttps://line.me/S/sticker/37603655",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/922389377/android/sticker.png?v=1",
+      "threads_main_image_sha256": "215436b17b8d5a111495493de8ad6ac6daa78e77581f8f990fd65888b952d246",
+      "time_reason": "用途に合わせた11月10日JST枠",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
