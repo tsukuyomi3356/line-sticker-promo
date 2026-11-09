@@ -12,12 +12,17 @@
       "pattern": "用途に沿った問いと公式説明に基づく紹介",
       "opener": "送りはできるけど、迎えが少し遅れそう。",
       "scheduled_at": "2026-11-10T07:16:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "習い事の送迎連絡｜お迎え・欠席・振替のLINEスタンプです。全16種類。\n\n送迎や欠席、振替の連絡に。迎えに行く人が変わるときなど、先生や家族に伝えたい場面で使えます。\n\nhttps://line.me/S/sticker/37657806",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714161/android/sticker.png?v=1",
       "threads_main_image_sha256": "20fe959bbcdb0a1de7e6a074c24404e1e58baf101ff3de95fc2944619535e59f",
       "time_reason": "用途に合わせた11月10日JST枠",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6af1cf1cfdb073c5c69925e5",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
