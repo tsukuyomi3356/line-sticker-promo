@@ -1,11 +1,10 @@
 {
-  "target_date": "2026-11-09",
+  "target_date": "2026-11-10",
   "account": "tsukuyomi3356",
-  "purpose": "2026-11-09 LINE Threads reservations requested by user",
-  "authorization": "2026-11-09 JST user explicitly requested Threads reservations in Buffer for November 9. Use the existing late-night recovery and all live validation.",
+  "purpose": "User-requested 10 LINE Threads posts for November 10",
+  "authorization": "User explicitly requested the November 10 Threads reservations in Buffer.",
   "mode": "next_day_safe_once",
-  "request_commit": "e71264f0a5298e7c7d38696b3f938565c07c64ba",
-  "prepared_feature_commit": "bc63b80946c85ca99ad8b1f7e661b82c0e469236",
-  "asset_commit": "85ea6329e5aea294f915cbd4a074845ef7321ada",
-  "notes": "Use official sale and artwork checks, live queue and duplicate verification, and existing journal readback. No mutation retry if unknown."
+  "request_commit": "274cc3673cc4ca8180a789d24e4efea48541537a",
+  "prepared_feature_commit": "6b9796178e1387b7e6ae307be061f9d142a2fe36",
+  "asset_commit": "0fae27a4e27f1f3f59a27ac85b8e47d74ee37d8c"
 }
