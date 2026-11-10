@@ -35,12 +35,17 @@
       "pattern": "使用場面に合わせた独自の親文・質問。再紹介は前回投稿と異なる文章",
       "opener": "朝の支度が重なると、家族への小さなお願いほど伝え忘れがち。",
       "scheduled_at": "2026-11-11T07:43:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "ママからパパへ育児のお願いやお礼を伝えるLINEスタンプです。全16種類。\n\n作品にある言葉の例：「次のミルクお願いね！」、「交代ありがとう助かった！」。\n\n家族間の育児のお願いやお礼に使える内容です。\n\nhttps://line.me/S/sticker/37554954",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174705/android/sticker.png?v=1",
       "threads_main_image_sha256": "df1eb4a9650a99ce7a414ee8e28b3285aed9fc3689778f37d78605c2382f6617",
       "time_reason": "2026-11-11 JST、直近投稿と重ならず使う時間帯に分散",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6af340fca9f33a390a4cdc54",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
