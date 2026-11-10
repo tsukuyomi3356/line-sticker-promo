@@ -161,6 +161,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-11:threads:37635385",
+      "service": "threads",
+      "sticker_id": "37635385",
+      "title": "京都弁・京ことばのかわいいお礼と返信",
+      "text": "一日の終わり、ありがとうの気持ちを少しやわらかく伝えたいとき。\n\nお礼の言葉を方言で送ったことはありますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/fd0e6bc96080cbc43d7bf2fae8736af097dc319b/stamps/daily-20261101-37635385.jpg",
+      "image_sha256": "a1c0c1bb00d0239dce76789fba9e9c529222e9ed3bd3b6d4cf58b512412df66f",
+      "pattern": "使用場面に合わせた独自の親文・質問。再紹介は前回投稿と異なる文章",
+      "opener": "一日の終わり、ありがとうの気持ちを少しやわらかく伝えたいとき。",
+      "scheduled_at": "2026-11-11T18:39:00+09:00",
+      "state": "attempting",
+      "thread_reply": "京都弁や京ことばでお礼・返信を伝えるLINEスタンプです。\n\n「おおきに！」「ほんま助かったわ」「かまへんよ」など、全16種類。\n\nhttps://line.me/S/sticker/37635385",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162857/android/sticker.png?v=1",
+      "threads_main_image_sha256": "52df58b576bd580c77c3ab89a7590df126090a31629f7c6a61b250fa74838b30",
+      "time_reason": "2026-11-11 JST、直近投稿と重ならず使う時間帯に分散",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
