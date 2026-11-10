@@ -173,12 +173,17 @@
       "pattern": "使用場面に合わせた独自の親文・質問。再紹介は前回投稿と異なる文章",
       "opener": "一日の終わり、ありがとうの気持ちを少しやわらかく伝えたいとき。",
       "scheduled_at": "2026-11-11T18:39:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "京都弁や京ことばでお礼・返信を伝えるLINEスタンプです。\n\n「おおきに！」「ほんま助かったわ」「かまへんよ」など、全16種類。\n\nhttps://line.me/S/sticker/37635385",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162857/android/sticker.png?v=1",
       "threads_main_image_sha256": "52df58b576bd580c77c3ab89a7590df126090a31629f7c6a61b250fa74838b30",
       "time_reason": "2026-11-11 JST、直近投稿と重ならず使う時間帯に分散",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6af341c02d2fdb3b7de82df2",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
