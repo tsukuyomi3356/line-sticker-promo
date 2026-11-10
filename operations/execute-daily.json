@@ -1,13 +1,13 @@
 {
-  "date": "2026-11-10",
+  "date": "2026-11-11",
   "next_day": true,
   "write": true,
   "verify_only": false,
   "completed": false,
   "service": "threads",
   "target_count": 10,
-  "authorization": "User explicitly requested the November 10 Threads reservations in Buffer.",
-  "request": "requests/daily-2026-11-10.json",
-  "prepared_request_commit": "274cc3673cc4ca8180a789d24e4efea48541537a",
-  "asset_commit": "0fae27a4e27f1f3f59a27ac85b8e47d74ee37d8c"
+  "authorization": "User explicitly requested all November 11 Threads reservations on 2026-11-11 JST; this operation is scoped to the LINE sticker account only.",
+  "request": "requests/daily-2026-11-11.json",
+  "prepared_request_commit": "592f100e94b683dba0a5f292975820f5fb183f35",
+  "asset_commit": "fd0e6bc96080cbc43d7bf2fae8736af097dc319b + 173a0d8d62a6cac0fb4924b5af23e933f74fb094"
 }
