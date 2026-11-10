@@ -23,6 +23,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-11:threads:37554954",
+      "service": "threads",
+      "sticker_id": "37554954",
+      "title": "ママからパパへ｜育児のお願い・連絡",
+      "text": "朝の支度が重なると、家族への小さなお願いほど伝え忘れがち。\n\n育児の交代をお願いするとき、どんな言い方にしていますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/173a0d8d62a6cac0fb4924b5af23e933f74fb094/stamps/daily-20261107-37554954.jpg",
+      "image_sha256": "9b25e9a3984c77d7726510e372c18dbec42709f6e4caf8a7e90e1474504a1161",
+      "pattern": "使用場面に合わせた独自の親文・質問。再紹介は前回投稿と異なる文章",
+      "opener": "朝の支度が重なると、家族への小さなお願いほど伝え忘れがち。",
+      "scheduled_at": "2026-11-11T07:43:00+09:00",
+      "state": "attempting",
+      "thread_reply": "ママからパパへ育児のお願いやお礼を伝えるLINEスタンプです。全16種類。\n\n作品にある言葉の例：「次のミルクお願いね！」、「交代ありがとう助かった！」。\n\n家族間の育児のお願いやお礼に使える内容です。\n\nhttps://line.me/S/sticker/37554954",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174705/android/sticker.png?v=1",
+      "threads_main_image_sha256": "df1eb4a9650a99ce7a414ee8e28b3285aed9fc3689778f37d78605c2382f6617",
+      "time_reason": "2026-11-11 JST、直近投稿と重ならず使う時間帯に分散",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
