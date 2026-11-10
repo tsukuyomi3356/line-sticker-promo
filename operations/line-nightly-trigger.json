@@ -1,10 +1,10 @@
 {
-  "target_date": "2026-11-10",
+  "target_date": "2026-11-11",
   "account": "tsukuyomi3356",
-  "purpose": "User-requested 10 LINE Threads posts for November 10",
-  "authorization": "User explicitly requested the November 10 Threads reservations in Buffer.",
+  "purpose": "User requested all November 11 Threads posts. Trigger safe LINE-sticker-only ten-post queue; other accounts remain unarmed.",
+  "authorization": "User explicitly requested all the November 11 Threads reservations in Buffer.",
   "mode": "next_day_safe_once",
-  "request_commit": "274cc3673cc4ca8180a789d24e4efea48541537a",
-  "prepared_feature_commit": "6b9796178e1387b7e6ae307be061f9d142a2fe36",
-  "asset_commit": "0fae27a4e27f1f3f59a27ac85b8e47d74ee37d8c"
+  "request_commit": "f905c9a4fabd13e950943652b1488bc81b33923a",
+  "prepared_feature_commit": "f905c9a4fabd13e950943652b1488bc81b33923a",
+  "asset_commit": "verified prior official LINE stamp art in 11/01 and 11/07 asset commits"
 }
