@@ -1,10 +1,10 @@
 {
   "target_date": "2026-11-11",
   "account": "tsukuyomi3356",
-  "purpose": "User requested all November 11 Threads posts. Trigger safe LINE-sticker-only ten-post queue; other accounts remain unarmed.",
+  "purpose": "Second guarded booking attempt for November 11 after correcting count validation. First run failed before Buffer create.",
   "authorization": "User explicitly requested all the November 11 Threads reservations in Buffer.",
   "mode": "next_day_safe_once",
-  "request_commit": "f905c9a4fabd13e950943652b1488bc81b33923a",
-  "prepared_feature_commit": "f905c9a4fabd13e950943652b1488bc81b33923a",
+  "request_commit": "3478cdcc3369cd0c6875e9a48b09fd1f59c4d8c6",
+  "prepared_feature_commit": "3478cdcc3369cd0c6875e9a48b09fd1f59c4d8c6",
   "asset_commit": "verified prior official LINE stamp art in 11/01 and 11/07 asset commits"
 }
