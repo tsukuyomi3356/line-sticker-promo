@@ -196,12 +196,17 @@
       "pattern": "使用場面に合わせた独自の親文・質問。再紹介は前回投稿と異なる文章",
       "opener": "褒めてもらうとうれしいのに、照れて何と返すか迷うことがあります。",
       "scheduled_at": "2026-11-11T20:04:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "褒められて照れる気持ちをアザラシで伝えるLINEスタンプです。\n\n「えっ、うれしい！」「ほめすぎだよ〜」「ありがとう、ほんとに」など、全16種類。\n\nhttps://line.me/S/sticker/37657809",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714233/android/sticker.png?v=1",
       "threads_main_image_sha256": "244887f6be8ffd2dde2c5b794f8972ae5a6cfe01c7477f153aec2a8694e5b079",
       "time_reason": "2026-11-11 JST、直近投稿と重ならず使う時間帯に分散",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6af341dfe9e4a87f7b501839",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
