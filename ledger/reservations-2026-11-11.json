@@ -115,6 +115,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-11:threads:37545584",
+      "service": "threads",
+      "sticker_id": "37545584",
+      "title": "〇〇のように17｜海の生き物の面白い例え",
+      "text": "日常の返事をちょっと変わった例えにすると、会話が和らぐことも。\n\n海の生き物で今の気分を表すなら、何を選びますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/173a0d8d62a6cac0fb4924b5af23e933f74fb094/stamps/daily-20261107-37545584.jpg",
+      "image_sha256": "72f7cc8fea2aa85058834837f90b7864b5b7ec33e2ea67e44eb2bcf010cfa771",
+      "pattern": "使用場面に合わせた独自の親文・質問。再紹介は前回投稿と異なる文章",
+      "opener": "日常の返事をちょっと変わった例えにすると、会話が和らぐことも。",
+      "scheduled_at": "2026-11-11T15:06:00+09:00",
+      "state": "attempting",
+      "thread_reply": "海の生き物を使った面白い例えのLINEスタンプです。全16種類。\n\n作品にある言葉の例：「クラゲのようにふわふわしてる」、「貝のようにだんまり中」。\n\nいつもの返信を面白い例えで伝えたい場面に使える内容です。\n\nhttps://line.me/S/sticker/37545584",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/920947833/android/sticker.png?v=1",
+      "threads_main_image_sha256": "8d26612e40734cdfab5635b5a59f643943e1bef9971f28e125c66adba85ca398",
+      "time_reason": "2026-11-11 JST、直近投稿と重ならず使う時間帯に分散",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
