@@ -58,7 +58,7 @@
       "pattern": "使用場面に合わせた独自の親文・質問。再紹介は前回投稿と異なる文章",
       "opener": "貸出や返却の対応中、スタッフ同士の連絡は短く正確にしたいですね。",
       "scheduled_at": "2026-11-11T09:12:00+09:00",
-      "state": "created",
+      "state": "verified",
       "thread_reply": "図書館スタッフの業務連絡に使えるLINEスタンプです。\n\n「返却処理、完了です」「予約本を確認します」「書架整理中です」など、全24種類。\n\nhttps://line.me/S/sticker/37635386",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162873/android/sticker.png?v=1",
       "threads_main_image_sha256": "49e2cecaa8c89400555ca0adfb8885df329bc71208565599b72ee417b46bfdba",
