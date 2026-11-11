@@ -1,10 +1,10 @@
 {
-  "target_date": "2026-11-11",
+  "target_date": "2026-11-12",
   "account": "tsukuyomi3356",
-  "purpose": "Second guarded booking attempt for November 11 after correcting count validation. First run failed before Buffer create.",
-  "authorization": "User explicitly requested all the November 11 Threads reservations in Buffer.",
+  "purpose": "Trigger one guarded booking attempt for 10 verified historical official sticker assets, Nov 12. No resends on unknown outcomes.",
+  "authorization": "User explicitly requested Nov 12 Threads reservations in current chat, scoped to LINE sticker account only.",
   "mode": "next_day_safe_once",
-  "request_commit": "3478cdcc3369cd0c6875e9a48b09fd1f59c4d8c6",
-  "prepared_feature_commit": "3478cdcc3369cd0c6875e9a48b09fd1f59c4d8c6",
-  "asset_commit": "verified prior official LINE stamp art in 11/01 and 11/07 asset commits"
+  "request_commit": "59d89ffa3083d30834cf83f44ea078b24c4f1e2d",
+  "prepared_feature_commit": "ac421927fe28567bd6e89b8e92979cfcbc3f956e",
+  "asset_commit": "Immutable public assets recorded per product (2026-11-01/07)"
 }
