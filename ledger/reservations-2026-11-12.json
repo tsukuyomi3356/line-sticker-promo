@@ -92,6 +92,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-12:threads:37644101",
+      "service": "threads",
+      "sticker_id": "37644101",
+      "title": "笑いをこらえる返事・爆笑リアクション",
+      "text": "お昼休みの何気ないやり取りで、笑いをこらえるのが大変なとき。\n\n思わず吹き出した話、最近ありましたか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/fd0e6bc96080cbc43d7bf2fae8736af097dc319b/stamps/daily-20261101-37644101.jpg",
+      "image_sha256": "737773f43d26a3637fcc8547a39c4fe751ff3ca14640e03f8716495c8fa4c560",
+      "pattern": "自然な問いから使用場面につなぐ／過去投稿と異なる原稿",
+      "opener": "お昼休みの何気ないやり取りで、笑いをこらえるのが大変なとき。",
+      "scheduled_at": "2026-11-12T12:20:00+09:00",
+      "state": "attempting",
+      "thread_reply": "笑いをこらえたい場面や、思わず吹き出したときに使うリアクションのスタンプです。\n\n「真顔のつもり」「声出さずに爆笑」「不意打ちは反則！」など、全16種類。\n\nhttps://line.me/S/sticker/37644101",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923398609/android/sticker.png?v=1",
+      "threads_main_image_sha256": "77ae845256cd25475394f1283ba1528a416373856f1affbe85516bf8ab2653bc",
+      "time_reason": "2026-11-12 JST、利用場面と直近予約間隔を考慮した1時間以上の分散",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
