@@ -23,6 +23,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-12:threads:37281057",
+      "service": "threads",
+      "sticker_id": "37281057",
+      "title": "家庭菜園仲間｜水やり・収穫・園芸連絡",
+      "text": "水やりをお願いしたい朝、文章だけだと少し堅くなりがち。\n\n家庭菜園の作業は、誰と分担していますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/173a0d8d62a6cac0fb4924b5af23e933f74fb094/stamps/daily-20261107-37281057.jpg",
+      "image_sha256": "69d42f5eb4b40ba8c570f4f759d81bd1a8fd3e981417c5cc0b421b9cbd102e43",
+      "pattern": "生活のひとこま＋自然な質問、返信で実在フレーズ・用途・枚数を伝える",
+      "opener": "水やりをお願いしたい朝、文章だけだと少し堅くなりがち。",
+      "scheduled_at": "2026-11-12T08:28:00+09:00",
+      "state": "attempting",
+      "thread_reply": "家庭菜園仲間｜水やり・収穫・園芸連絡（全16種類）のLINEスタンプです。\n\n作品にある言葉の例：「水やりお願い」、「収穫したよ！」。\n\n水やりや収穫の報告に使える内容です。\n\nhttps://line.me/S/sticker/37281057",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/914603953/android/sticker.png?v=1",
+      "threads_main_image_sha256": "797f6d9ea7cc318e222942e3b28a7cb6ac571d6b15dca87a65b3853fcc914523",
+      "time_reason": "2026-11-12 JST、利用場面と直近予約間隔を考慮した1時間以上の分散",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
