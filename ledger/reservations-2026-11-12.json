@@ -207,6 +207,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-12:threads:37635392",
+      "service": "threads",
+      "sticker_id": "37635392",
+      "title": "銭湯巡りの誘い・お風呂仲間の待ち合わせ",
+      "text": "お風呂で一息つきたい夜、誰かを銭湯に誘うのもいいですね。\n\n行きつけの銭湯はありますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/fd0e6bc96080cbc43d7bf2fae8736af097dc319b/stamps/daily-20261101-37635392.jpg",
+      "image_sha256": "1448b43af6dc9ce2fe5ddf9135d8b2ccad13a0bed442a67b74b4c65220b21a2b",
+      "pattern": "自然な問いから使用場面につなぐ／過去投稿と異なる原稿",
+      "opener": "お風呂で一息つきたい夜、誰かを銭湯に誘うのもいいですね。",
+      "scheduled_at": "2026-11-12T20:36:00+09:00",
+      "state": "attempting",
+      "thread_reply": "銭湯に誘ったり、集合場所・時間を決めたりする連絡に使えるスタンプです。\n\n「今日、銭湯行かない？」「何時に集合？」「入口で待ってる！」など、全24種類。\n\nhttps://line.me/S/sticker/37635392",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163017/android/sticker.png?v=1",
+      "threads_main_image_sha256": "79164697d42b8996056b3fc4b51019f54b1c6e3c485bae5cf041aa5c45c77064",
+      "time_reason": "2026-11-12 JST、利用場面と直近予約間隔を考慮した1時間以上の分散",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
