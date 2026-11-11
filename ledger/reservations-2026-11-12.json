@@ -196,12 +196,17 @@
       "pattern": "自然な問いから使用場面につなぐ／過去投稿と異なる原稿",
       "opener": "楽しかった集まりの後、帰宅したことをひと言伝えると安心です。",
       "scheduled_at": "2026-11-12T19:06:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "遊んだ後の感謝、帰宅報告、写真の共有など、友達とのやり取りに使えるLINEスタンプです。\n\n「今日はありがとう！」「無事に帰ったよ」「写真、あとで送るね」など、全16種類。\n\nhttps://line.me/S/sticker/37635402",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163217/android/sticker.png?v=1",
       "threads_main_image_sha256": "6f2c800891cb30953cc13caf38d161b8215bc6b61263b3824de2db6233d3791d",
       "time_reason": "2026-11-12 JST、利用場面と直近予約間隔を考慮した1時間以上の分散",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6af47da7c57daf339c7a369d",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
