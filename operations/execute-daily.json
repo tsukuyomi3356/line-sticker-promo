@@ -1,13 +1,13 @@
 {
-  "date": "2026-11-11",
+  "date": "2026-11-12",
   "next_day": true,
   "write": true,
   "verify_only": false,
   "completed": false,
   "service": "threads",
   "target_count": 10,
-  "authorization": "User explicitly requested all November 11 Threads reservations on 2026-11-11 JST; this operation is scoped to the LINE sticker account only.",
-  "request": "requests/daily-2026-11-11.json",
-  "prepared_request_commit": "262e0a0d92e61c5ab38c5790212ff201f6c07d9d",
-  "asset_commit": "fd0e6bc96080cbc43d7bf2fae8736af097dc319b + 173a0d8d62a6cac0fb4924b5af23e933f74fb094"
+  "authorization": "User explicitly requested November 12, 2026 Threads reservations in current chat. This operation is scoped to LINE sticker @tsukuyomi3356 only.",
+  "request": "requests/daily-2026-11-12.json",
+  "prepared_request_commit": "59d89ffa3083d30834cf83f44ea078b24c4f1e2d",
+  "asset_commit": "Previously verified immutable artwork URLs from 2026-11-01 and 2026-11-07 requests; exact URLs and SHA256 in products."
 }
