@@ -35,12 +35,17 @@
       "pattern": "実在する使用場面の共感・自然な質問／返信は確認済みの用途・種類数・販売URL",
       "opener": "週末のお出かけ前、上着を持つかどうか悩む日もあります。",
       "scheduled_at": "2026-11-14T07:38:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "今日なに着る？服装相談・コーデ選びの返事のLINEスタンプ、全16種類です。\n\n友達との服装相談やコーデ選びのやり取りをテーマにしています。\n\nhttps://line.me/S/sticker/37603655",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/922389377/android/sticker.png?v=1",
       "threads_main_image_sha256": "215436b17b8d5a111495493de8ad6ac6daa78e77581f8f990fd65888b952d246",
       "time_reason": "2026-11-14 土曜日。午前・昼・午後・夜に分散し、各投稿60分以上の間隔を確保",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6af720decf244326fbf5ce47",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
