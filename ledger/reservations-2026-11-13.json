@@ -150,7 +150,7 @@
       "pattern": "確認済み作品の使用場面＋自然な問いかけ／返信に正確な販売リンク",
       "opener": "帰宅前、宅配便が届いたか家族に確認したいときがあります。",
       "scheduled_at": "2026-11-13T19:49:00+09:00",
-      "state": "created",
+      "state": "verified",
       "thread_reply": "宅配便の受け取り・再配達・置き配用LINEスタンプ、全16種類です。\n\n受け取り状況や荷物の置き場所を伝える際に使える作品です。\n\nhttps://line.me/S/sticker/37582442",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853465/android/sticker.png?v=1",
       "threads_main_image_sha256": "d0ecf7b53dab5f7c4bc9d4e59dede55eb9310242163ce82241a4fbfe524c8b71",
