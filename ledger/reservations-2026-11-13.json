@@ -58,7 +58,7 @@
       "pattern": "確認済み作品の使用場面＋自然な問いかけ／返信に正確な販売リンク",
       "opener": "予定の時間を変えたいとき、相手の都合も考えると文面に迷います。",
       "scheduled_at": "2026-11-13T15:49:00+09:00",
-      "state": "created",
+      "state": "verified",
       "thread_reply": "予定変更や日程調整の返事に使えるLINEスタンプ、全16種類です。\n\nラッコのキャラクターで別の日の相談や変更連絡ができます。\n\nhttps://line.me/S/sticker/37492838",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673817/android/sticker.png?v=1",
       "threads_main_image_sha256": "73d0736c014fec8c20751855fb12e0f6a9e65f750785af9b121653950453881f",
