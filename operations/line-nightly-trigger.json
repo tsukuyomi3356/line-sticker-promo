@@ -1,10 +1,10 @@
 {
-  "target_date": "2026-11-12",
+  "target_date": "2026-11-14",
   "account": "tsukuyomi3356",
-  "purpose": "Trigger one guarded booking attempt for 10 verified historical official sticker assets, Nov 12. No resends on unknown outcomes.",
-  "authorization": "User explicitly requested Nov 12 Threads reservations in current chat, scoped to LINE sticker account only.",
+  "purpose": "Book exactly ten next-day LINE sticker Threads parent/reply pairs with verified historical official sticker assets, no duplicate/unknown resend.",
+  "authorization": "User explicitly requested Nov 14 LINE Threads reservation on Nov 13 2026 at 23:34 JST; LINE Threads only, no paid external services.",
   "mode": "next_day_safe_once",
-  "request_commit": "59d89ffa3083d30834cf83f44ea078b24c4f1e2d",
-  "prepared_feature_commit": "ac421927fe28567bd6e89b8e92979cfcbc3f956e",
-  "asset_commit": "Immutable public assets recorded per product (2026-11-01/07)"
+  "request_commit": "de4f5f9a078eff0ddfaed6252cc5422003bfa782",
+  "prepared_feature_commit": "e94568959957231f8fa9023fd06541e446266af2",
+  "asset_commit": "Per-product immutable public art URLs and SHA in requests/daily-2026-11-14.json. Do not regenerate assets."
 }
