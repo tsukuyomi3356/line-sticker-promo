@@ -138,6 +138,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-13:threads:37582442",
+      "service": "threads",
+      "sticker_id": "37582442",
+      "title": "宅配便の受け取り・再配達・置き配の連絡",
+      "text": "帰宅前、宅配便が届いたか家族に確認したいときがあります。\n\n荷物の受け取りや置き配、どう共有していますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37582442.jpg",
+      "image_sha256": "700cec65244e8c8c1b07ff78162c3c87e9896d24c16ba8e448fb896e68e71727",
+      "pattern": "確認済み作品の使用場面＋自然な問いかけ／返信に正確な販売リンク",
+      "opener": "帰宅前、宅配便が届いたか家族に確認したいときがあります。",
+      "scheduled_at": "2026-11-13T19:49:00+09:00",
+      "state": "attempting",
+      "thread_reply": "宅配便の受け取り・再配達・置き配用LINEスタンプ、全16種類です。\n\n受け取り状況や荷物の置き場所を伝える際に使える作品です。\n\nhttps://line.me/S/sticker/37582442",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853465/android/sticker.png?v=1",
+      "threads_main_image_sha256": "d0ecf7b53dab5f7c4bc9d4e59dede55eb9310242163ce82241a4fbfe524c8b71",
+      "time_reason": "ユーザーの2026-11-13当日復旧依頼、約60分間隔で当日の残り時間に10枠を確保",
+      "timing_fallback": false
     }
   ]
 }
