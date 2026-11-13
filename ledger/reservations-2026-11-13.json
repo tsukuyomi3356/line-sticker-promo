@@ -69,6 +69,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-13:threads:37500693",
+      "service": "threads",
+      "sticker_id": "37500693",
+      "title": "ネイルサロンの予約・接客・施術連絡",
+      "text": "ネイルの予約が決まった後も、来店前に確認したいことがあります。\n\nサロンからの連絡で、どんな案内があるとうれしいですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37500693.jpg",
+      "image_sha256": "0544facb1484f3381e39aead1e034a32d298e2577b0e35b65da84867060a210d",
+      "pattern": "確認済み作品の使用場面＋自然な問いかけ／返信に正確な販売リンク",
+      "opener": "ネイルの予約が決まった後も、来店前に確認したいことがあります。",
+      "scheduled_at": "2026-11-13T16:49:00+09:00",
+      "state": "attempting",
+      "thread_reply": "ネイルサロンの予約・接客・施術連絡用LINEスタンプ、全24種類です。\n\n予約確認や来店の案内など、お客様との連絡を想定した作品です。\n\nhttps://line.me/S/sticker/37500693",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/919866161/android/sticker.png?v=1",
+      "threads_main_image_sha256": "4278f8c697308ec6507282d9553082eb24aebf41a0c2309ff789fc2a880ac7c6",
+      "time_reason": "ユーザーの2026-11-13当日復旧依頼、約60分間隔で当日の残り時間に10枠を確保",
+      "timing_fallback": false
     }
   ]
 }
