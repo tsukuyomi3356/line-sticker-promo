@@ -92,6 +92,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-14:threads:37610773",
+      "service": "threads",
+      "sticker_id": "37610773",
+      "title": "引っ越し準備と荷造り・家族の手伝い連絡",
+      "text": "引っ越しの荷造りは、家族と作業を分担できると進めやすいですね。\n\n段ボール詰めで最初に手を付けたい場所はどこですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0fae27a4e27f1f3f59a27ac85b8e47d74ee37d8c/stamps/daily-20261106-37610773.jpg",
+      "image_sha256": "6960ebad16c062aaae89e0078ab1a49fc66c80907689aa3e0165705ffea5a6eb",
+      "pattern": "実在する使用場面の共感・自然な質問／返信は確認済みの用途・種類数・販売URL",
+      "opener": "引っ越しの荷造りは、家族と作業を分担できると進めやすいですね。",
+      "scheduled_at": "2026-11-14T12:01:00+09:00",
+      "state": "attempting",
+      "thread_reply": "引っ越し準備と荷造り・家族の手伝い連絡のLINEスタンプ、全16種類です。\n\n荷造りの段取りや手伝いをお願いする家族間の連絡向けです。\n\nhttps://line.me/S/sticker/37610773",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/922563065/android/sticker.png?v=1",
+      "threads_main_image_sha256": "e2c6022d5272407acba821ab05a04dbbbad9fe2eacdc0b0631e18cc8863349ba",
+      "time_reason": "2026-11-14 土曜日。午前・昼・午後・夜に分散し、各投稿60分以上の間隔を確保",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
