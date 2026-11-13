@@ -58,12 +58,17 @@
       "pattern": "実在する使用場面の共感・自然な質問／返信は確認済みの用途・種類数・販売URL",
       "opener": "花束の制作が進む中で、配達の予定も同時に動くことがあります。",
       "scheduled_at": "2026-11-14T09:02:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "花屋の仕事連絡・花束制作と配達の業務用のLINEスタンプ、全24種類です。\n\n入荷や水揚げ、花材不足、花束づくり、配達の連絡をテーマにしています。\n\nhttps://line.me/S/sticker/37610791",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/922563441/android/sticker.png?v=1",
       "threads_main_image_sha256": "e8dc10081be59cc2ed12ffbf929e62b994b94a04bc3caca68dcfa05048dba62e",
       "time_reason": "2026-11-14 土曜日。午前・昼・午後・夜に分散し、各投稿60分以上の間隔を確保",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6af720ff999051dc87f1f055",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
