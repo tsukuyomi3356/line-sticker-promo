@@ -138,6 +138,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-14:threads:37582450",
+      "service": "threads",
+      "sticker_id": "37582450",
+      "title": "雑なお疲れ様・笑えるねぎらいと返事",
+      "text": "がんばった人に、かしこまらず少し笑える返事を届けたい午後。\n\nどんなねぎらい方なら気軽に受け取れますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0fae27a4e27f1f3f59a27ac85b8e47d74ee37d8c/stamps/daily-20261106-37582450.jpg",
+      "image_sha256": "407a0c39f7a37e731e29b54b8b748f8c55535157cafbdebcf67d22260f097421",
+      "pattern": "実在する使用場面の共感・自然な質問／返信は確認済みの用途・種類数・販売URL",
+      "opener": "がんばった人に、かしこまらず少し笑える返事を届けたい午後。",
+      "scheduled_at": "2026-11-14T15:04:00+09:00",
+      "state": "attempting",
+      "thread_reply": "雑なお疲れ様・笑えるねぎらいと返事のLINEスタンプ、全16種類です。\n\nハシビロコウのキャラクターで、ユーモアのあるねぎらいを伝える作品です。\n\nhttps://line.me/S/sticker/37582450",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853617/android/sticker.png?v=1",
+      "threads_main_image_sha256": "90e795b5148d8ceb982f7775b451baddaefa3d3568205413b85a826980629f3f",
+      "time_reason": "2026-11-14 土曜日。午前・昼・午後・夜に分散し、各投稿60分以上の間隔を確保",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
