@@ -1,0 +1,51 @@
+name: One-off 2026-11-13 LINE Threads same-day recovery
+on:
+  push:
+    branches: [main]
+    paths: ['operations/line-sameday-trigger-2026-11-13.json']
+permissions:
+  contents: write
+concurrency:
+  group: buffer-reservation-writer
+  cancel-in-progress: false
+jobs:
+  reserve_today:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/safe-daily-promo-20261021
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify calendar date and one-day file
+        run: |
+          python - <<'PY'
+          import json
+          from datetime import datetime
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          day = datetime.now(ZoneInfo('Asia/Tokyo')).date().isoformat()
+          assert day == '2026-11-13', 'Same-day authorization has expired'
+          request = json.loads(Path('requests/daily-2026-11-13.json').read_text())
+          assert request['date'] == day
+          assert request['author_id'] == '242076'
+          assert request['booking_mode'] == 'same_day_explicit_user_request'
+          assert len(request['products']) == len({p['sticker_id'] for p in request['products']}) == 10
+          PY
+      - name: Existing bounded safety tests
+        run: |
+          PYTHONPATH=scripts python -m unittest discover -s tests -p test_rate_limits.py -v
+          PYTHONPATH=scripts python -m unittest discover -s tests -p test_daily_recovery.py -v
+          PYTHONPATH=scripts python -m unittest discover -s tests -p test_reservations_20261021.py -v
+          PYTHONPATH=scripts python -m unittest discover -s tests -p test_usage_times.py -v
+      - name: Verify and reserve today's LINE Threads only
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          PROMO_DATE: "2026-11-13"
+          NEXT_DAY_OPERATION: "false"
+          POSTS_WRITE_ENABLED: "true"
+          ANALYSIS_DATE: "2026-11-13"
+        run: python scripts/buffer_reserve_daily.py requests/daily-2026-11-13.json
