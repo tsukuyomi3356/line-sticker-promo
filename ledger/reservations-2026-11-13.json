@@ -161,6 +161,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-13:threads:37492877",
+      "service": "threads",
+      "sticker_id": "37492877",
+      "title": "楽器のように！面白い例えと日常返信",
+      "text": "今日のお疲れさまを、いつもより楽しい雰囲気で伝えたい夜。\n\n気分を楽器の音に例えるなら、どんな音ですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37492877.jpg",
+      "image_sha256": "42cc786e7d88de923e5806124da1acdba47087f849a6b443f2924c80a3485a1e",
+      "pattern": "確認済み作品の使用場面＋自然な問いかけ／返信に正確な販売リンク",
+      "opener": "今日のお疲れさまを、いつもより楽しい雰囲気で伝えたい夜。",
+      "scheduled_at": "2026-11-13T20:49:00+09:00",
+      "state": "attempting",
+      "thread_reply": "楽器をモチーフにした面白い例えと日常返信のLINEスタンプ、全16種類です。\n\n応援やお祝い、ねぎらいの返事にも使える作品です。\n\nhttps://line.me/S/sticker/37492877",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/919674697/android/sticker.png?v=1",
+      "threads_main_image_sha256": "bbe25d801f8885d4aef8aa61210bc4e17deb0c61b13a751ae6f39179b2fb52c7",
+      "time_reason": "ユーザーの2026-11-13当日復旧依頼、約60分間隔で当日の残り時間に10枠を確保",
+      "timing_fallback": false
     }
   ]
 }
