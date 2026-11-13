@@ -173,12 +173,17 @@
       "pattern": "実在する使用場面の共感・自然な質問／返信は確認済みの用途・種類数・販売URL",
       "opener": "グループの話し合いで決まったこと、後から探すのは大変ですよね。",
       "scheduled_at": "2026-11-14T17:03:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "グループ連絡の意見整理・決定事項共有のLINEスタンプ、全24種類です。\n\n複数人の意見整理や、決まった内容を共有するときに使う作品です。\n\nhttps://line.me/S/sticker/37634056",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923136849/android/sticker.png?v=1",
       "threads_main_image_sha256": "a79d6c7a6e50ebc679603d459d92dd0b4c352af3b5363eb74a3d5bb66591f979",
       "time_reason": "2026-11-14 土曜日。午前・昼・午後・夜に分散し、各投稿60分以上の間隔を確保",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6af721a2999051dc87f22892",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
