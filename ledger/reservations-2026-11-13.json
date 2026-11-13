@@ -207,6 +207,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-13:threads:37582430",
+      "service": "threads",
+      "sticker_id": "37582430",
+      "title": "予想外の返事・びっくりリアクション集",
+      "text": "夜に届いた思いがけない知らせに、思わず画面を二度見。\n\n驚いたとき、最初に何と返信していますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37582430.jpg",
+      "image_sha256": "989637b0bf4165c0c86f40558b94da15c5e66ac729c6ccf8ecfd386d9c8aa02f",
+      "pattern": "確認済み作品の使用場面＋自然な問いかけ／返信に正確な販売リンク",
+      "opener": "夜に届いた思いがけない知らせに、思わず画面を二度見。",
+      "scheduled_at": "2026-11-13T22:49:00+09:00",
+      "state": "attempting",
+      "thread_reply": "予想外の返事やびっくりリアクション用LINEスタンプ、全16種類です。\n\n意外な知らせへの反応に使える作品です。\n\nhttps://line.me/S/sticker/37582430",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853113/android/sticker.png?v=1",
+      "threads_main_image_sha256": "584fc7356099ccf2f8ec9f9ccce3b31f0ce9b1bdd8a9d72305aacf80b23eaabe",
+      "time_reason": "ユーザーの2026-11-13当日復旧依頼、約60分間隔で当日の残り時間に10枠を確保",
+      "timing_fallback": false
     }
   ]
 }
