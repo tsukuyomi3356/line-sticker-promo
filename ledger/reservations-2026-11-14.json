@@ -207,6 +207,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-14:threads:37610765",
+      "service": "threads",
+      "sticker_id": "37610765",
+      "title": "街の設備で面白い例え｜日常の返事",
+      "text": "一日の終わり、頭の中は信号待ち、それともエレベーターで上昇中？\n\n今の気分を街の設備にたとえると何ですか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0fae27a4e27f1f3f59a27ac85b8e47d74ee37d8c/stamps/daily-20261106-37610765.jpg",
+      "image_sha256": "1245a00f5764c01630bdc89eaf161a5e4680003eca1456d1d5378e8651a9c5bf",
+      "pattern": "実在する使用場面の共感・自然な質問／返信は確認済みの用途・種類数・販売URL",
+      "opener": "一日の終わり、頭の中は信号待ち、それともエレベーターで上昇中？",
+      "scheduled_at": "2026-11-14T21:16:00+09:00",
+      "state": "attempting",
+      "thread_reply": "街の設備で面白い例え｜日常の返事のLINEスタンプ、全16種類です。\n\n信号機や自動ドア、エレベーターなどを例えに使う日常返信向けです。\n\nhttps://line.me/S/sticker/37610765",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562929/android/sticker.png?v=1",
+      "threads_main_image_sha256": "9acefb896d240ba0d385998d25338495e4142f413ac235a6c0d01732a6c9ba39",
+      "time_reason": "2026-11-14 土曜日。午前・昼・午後・夜に分散し、各投稿60分以上の間隔を確保",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
