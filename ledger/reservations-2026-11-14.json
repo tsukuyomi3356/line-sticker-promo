@@ -184,6 +184,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-14:threads:37610772",
+      "service": "threads",
+      "sticker_id": "37610772",
+      "title": "初挑戦と練習・失敗の面白リアクション",
+      "text": "初めてのことに挑戦すると、失敗した場面もあとで笑い話になったりします。\n\n最近挑戦してみたことはありますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/0fae27a4e27f1f3f59a27ac85b8e47d74ee37d8c/stamps/daily-20261106-37610772.jpg",
+      "image_sha256": "a1a77ffcba01fe62a9ee95cc9ad27cb9b514c34bb8609b94ae56ffa186f71a5c",
+      "pattern": "実在する使用場面の共感・自然な質問／返信は確認済みの用途・種類数・販売URL",
+      "opener": "初めてのことに挑戦すると、失敗した場面もあとで笑い話になったりします。",
+      "scheduled_at": "2026-11-14T19:01:00+09:00",
+      "state": "attempting",
+      "thread_reply": "初挑戦と練習・失敗の面白リアクションのLINEスタンプ、全16種類です。\n\n初心者マークのキャラクターが、練習や再挑戦などに反応する作品です。\n\nhttps://line.me/S/sticker/37610772",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/922563049/android/sticker.png?v=1",
+      "threads_main_image_sha256": "6b8a20ea309b368a12635e13e93f58c0ca53ac84c996525fac6344b83607689a",
+      "time_reason": "2026-11-14 土曜日。午前・昼・午後・夜に分散し、各投稿60分以上の間隔を確保",
+      "timing_fallback": false
     }
   ],
   "analysis_context": {
