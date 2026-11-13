@@ -104,12 +104,17 @@
       "pattern": "実在する使用場面の共感・自然な質問／返信は確認済みの用途・種類数・販売URL",
       "opener": "引っ越しの荷造りは、家族と作業を分担できると進めやすいですね。",
       "scheduled_at": "2026-11-14T12:01:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "引っ越し準備と荷造り・家族の手伝い連絡のLINEスタンプ、全16種類です。\n\n荷造りの段取りや手伝いをお願いする家族間の連絡向けです。\n\nhttps://line.me/S/sticker/37610773",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/922563065/android/sticker.png?v=1",
       "threads_main_image_sha256": "e2c6022d5272407acba821ab05a04dbbbad9fe2eacdc0b0631e18cc8863349ba",
       "time_reason": "2026-11-14 土曜日。午前・昼・午後・夜に分散し、各投稿60分以上の間隔を確保",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6af7213f999051dc87f201fe",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
