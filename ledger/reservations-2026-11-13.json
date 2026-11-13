@@ -127,12 +127,17 @@
       "pattern": "確認済み作品の使用場面＋自然な問いかけ／返信に正確な販売リンク",
       "opener": "夕飯の候補を二つまで絞ったのに、最後が決められないことがあります。",
       "scheduled_at": "2026-11-13T18:49:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "迷った気持ちを表す面白い返事のLINEスタンプ、全16種類です。\n\n矢印のキャラクターが決めきれない気分を楽しく伝えます。\n\nhttps://line.me/S/sticker/37492839",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673833/android/sticker.png?v=1",
       "threads_main_image_sha256": "12360a4898af60fe05cc392aad1cd80ae5d70733e7a3ff3888d814d67491ca25",
       "time_reason": "ユーザーの2026-11-13当日復旧依頼、約60分間隔で当日の残り時間に10枠を確保",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6af692ebda25c4db3e957521",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ]
 }
