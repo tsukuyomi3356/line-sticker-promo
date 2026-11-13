@@ -12,12 +12,17 @@
       "pattern": "実在する使用場面の共感・自然な質問／返信は確認済みの用途・種類数・販売URL",
       "opener": "土曜日の習い事、送迎する人が変わるだけでも連絡が必要ですね。",
       "scheduled_at": "2026-11-14T06:21:00+09:00",
-      "state": "attempting",
+      "state": "created",
       "thread_reply": "習い事の送迎連絡｜お迎え・欠席・振替のLINEスタンプ、全16種類です。\n\nお迎えの担当変更や欠席・振替の相談など、家族や先生とのやり取りを想定した内容です。\n\nhttps://line.me/S/sticker/37657806",
       "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714161/android/sticker.png?v=1",
       "threads_main_image_sha256": "20fe959bbcdb0a1de7e6a074c24404e1e58baf101ff3de95fc2944619535e59f",
       "time_reason": "2026-11-14 土曜日。午前・昼・午後・夜に分散し、各投稿60分以上の間隔を確保",
-      "timing_fallback": false
+      "timing_fallback": false,
+      "post_id": "6af720be22fdd0eb2edfa5b9",
+      "asset_ids": [
+        null,
+        null
+      ]
     }
   ],
   "analysis_context": {
