@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-13",
+  "account": "tsukuyomi3356",
+  "service": "threads",
+  "operation": "same_day_guarded_once",
+  "user_authorization": "2026-11-13 user request to first reserve LINE posts today",
+  "request_path": "requests/daily-2026-11-13.json",
+  "request_blob_sha": "be2ae998a14dd77ff0d70f155669952a8dbbf3c9",
+  "feature_ref": "feature/safe-daily-promo-20261021",
+  "no_retry_unknown": true,
+  "expected_new_posts": 10
+}
