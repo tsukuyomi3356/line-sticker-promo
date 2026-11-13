@@ -184,6 +184,24 @@
         null,
         null
       ]
+    },
+    {
+      "key": "2026-11-13:threads:37570828",
+      "service": "threads",
+      "sticker_id": "37570828",
+      "title": "褒められた時の返事・照れるハリネズミ",
+      "text": "褒められてうれしいのに、照れてすぐに言葉が出てこないことも。\n\n照れた気持ちはどんな返事で伝えますか？",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/85ea6329e5aea294f915cbd4a074845ef7321ada/stamps/daily-20261103-37570828.jpg",
+      "image_sha256": "182eb68076fbcd5284bcaefe8d20fae2f53879fb42d99ca5fc49b5465517c185",
+      "pattern": "確認済み作品の使用場面＋自然な問いかけ／返信に正確な販売リンク",
+      "opener": "褒められてうれしいのに、照れてすぐに言葉が出てこないことも。",
+      "scheduled_at": "2026-11-13T21:49:00+09:00",
+      "state": "attempting",
+      "thread_reply": "褒められた時の返事に使えるハリネズミのLINEスタンプ、全16種類です。\n\nお礼や照れた気持ちをかわいく伝えるリアクション集です。\n\nhttps://line.me/S/sticker/37570828",
+      "threads_main_image_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/921552649/android/sticker.png?v=1",
+      "threads_main_image_sha256": "a06b6987e7dc246ba014225ac7d10d3affa66b0e8b5128e31ece7bc51afe16fe",
+      "time_reason": "ユーザーの2026-11-13当日復旧依頼、約60分間隔で当日の残り時間に10枠を確保",
+      "timing_fallback": false
     }
   ]
 }
