@@ -1,0 +1,259 @@
+{
+  "target_date": "2026-11-15",
+  "account": "tsukuyomi3356",
+  "status": "NOT_BOOKING_READY_5_OF_10_CONVERSATION_ASSETS_ONLY",
+  "found": 5,
+  "ready_unique_non_recent": 4,
+  "required_unique": 10,
+  "all_posts_authorized": false,
+  "buffer_readback_available_in_chat": false,
+  "note": "Only 5 work-matched conversation assets exist on assets main, one was also used Nov14. Do not mix legacy main stickers with conversation. Existing writer requires ten complete independent products; no trigger writes.",
+  "items": [
+    {
+      "sticker_id": "37610765",
+      "title": "街の設備で面白い例え｜日常の返事",
+      "sale_url": "https://store.line.me/stickershop/product/37610765/ja",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/daily-20261106-37610765.jpg",
+      "image_sha256": "1245a00f5764c01630bdc89eaf161a5e4680003eca1456d1d5378e8651a9c5bf",
+      "threads_main_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/conversation-20261114-37610765.jpg",
+      "threads_main_image_sha256": "c22b38c4d8bb76e746882b9f2487ff2810da168d1e2be326f647e8024ac0fd8f",
+      "threads_image_layout": "conversation_then_catalogue",
+      "threads_conversation_evidence": {
+        "sticker_id": "37610765",
+        "image_sha256": "c22b38c4d8bb76e746882b9f2487ff2810da168d1e2be326f647e8024ac0fd8f",
+        "visually_verified": true,
+        "reviewed_at_jst": "2026-11-14T18:30:00+09:00",
+        "official_sources": [
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562929/android/sticker.png?v=1",
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562933/android/sticker.png?v=1"
+        ],
+        "source_sha256": [
+          "9acefb896d240ba0d385998d25338495e4142f413ac235a6c0d01732a6c9ba39",
+          "7fd293ed0dc96420e153c0620227e848f4ab71445acd6b3aed8dd1bc11ef670a"
+        ],
+        "method": "imagegen_reference_composite",
+        "words": [
+          "信号機のようにちょっと待った！",
+          "改札のようにスムーズにOK！"
+        ]
+      },
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562929/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562930/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562931/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562932/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562933/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562934/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562935/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562936/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562937/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562938/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562939/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562940/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562941/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562942/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562943/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562944/android/sticker.png?v=1"
+      ],
+      "eligible_since": "defer_recent_2026-11-14_post",
+      "verified_from": "stamps/manifests/conversation-20261114-37610765.json"
+    },
+    {
+      "sticker_id": "37635402",
+      "title": "遊んだ後のお礼・帰宅連絡・また会おう",
+      "sale_url": "https://store.line.me/stickershop/product/37635402/ja",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/daily-20261101-37635402.jpg",
+      "image_sha256": "8c25013913e7b1733ef70fe9cfcb2b5cb62f1ae5a68843d61f7b8499e076ec68",
+      "threads_main_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/conversation-20261114-37635402.jpg",
+      "threads_main_image_sha256": "3939d5e3f19036f67c101a411db08c2610228d82df63e29f18ecd59f63777aa3",
+      "threads_image_layout": "conversation_then_catalogue",
+      "threads_conversation_evidence": {
+        "sticker_id": "37635402",
+        "image_sha256": "3939d5e3f19036f67c101a411db08c2610228d82df63e29f18ecd59f63777aa3",
+        "visually_verified": true,
+        "reviewed_at_jst": "2026-11-14T18:30:00+09:00",
+        "official_sources": [
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163217/android/sticker.png?v=1",
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163226/android/sticker.png?v=1"
+        ],
+        "source_sha256": [
+          "6f2c800891cb30953cc13caf38d161b8215bc6b61263b3824de2db6233d3791d",
+          "a557bdb6f3c296d90e48109ac505d6ae399288dd62b10d098ba252507bd8dbed"
+        ],
+        "method": "imagegen_reference_composite",
+        "words": [
+          "今日はありがとう！",
+          "また集まろうね"
+        ]
+      },
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163217/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163218/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163219/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163220/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163221/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163222/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163223/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163224/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163225/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163226/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163227/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163228/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163229/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163230/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163231/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163232/android/sticker.png?v=1"
+      ],
+      "eligible_since": "possible_candidate_pending_live_buffer_dedupe",
+      "verified_from": "stamps/manifests/conversation-20261114-37635402.json"
+    },
+    {
+      "sticker_id": "37657805",
+      "title": "手が離せない時の返事｜あとで連絡する",
+      "sale_url": "https://store.line.me/stickershop/product/37657805/ja",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/daily-20261101-37657805.jpg",
+      "image_sha256": "86edc94a32a171c181ed734fbf2ebfcae866c1ccbc4b9343d5799e68c758f7fc",
+      "threads_main_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/conversation-20261114-37657805.jpg",
+      "threads_main_image_sha256": "7eb428fc2f7b1c1c8e6569f78bb641a5545a493e8ca5f9917d3c52fca9a353e5",
+      "threads_image_layout": "conversation_then_catalogue",
+      "threads_conversation_evidence": {
+        "sticker_id": "37657805",
+        "image_sha256": "7eb428fc2f7b1c1c8e6569f78bb641a5545a493e8ca5f9917d3c52fca9a353e5",
+        "visually_verified": true,
+        "reviewed_at_jst": "2026-11-14T18:30:00+09:00",
+        "official_sources": [
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714145/android/sticker.png?v=1",
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714159/android/sticker.png?v=1"
+        ],
+        "source_sha256": [
+          "9a13ff5b2b230f01baa8e908aa8f6623aa0baa732e3d7e3af9ef9fdc62d50935",
+          "73f2dc6e387f82df933951f031d843e652efaae63076b79feca2ef99ba14ec82"
+        ],
+        "method": "imagegen_reference_composite",
+        "words": [
+          "今ちょっと手が離せない！",
+          "ひと段落したよ！"
+        ]
+      },
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714145/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714146/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714147/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714148/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714149/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714150/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714151/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714152/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714153/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714154/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714155/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714156/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714157/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714158/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714159/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714160/android/sticker.png?v=1"
+      ],
+      "eligible_since": "possible_candidate_pending_live_buffer_dedupe",
+      "verified_from": "stamps/manifests/conversation-20261114-37657805.json"
+    },
+    {
+      "sticker_id": "37657809",
+      "title": "褒められて照れる返事｜かわいいアザラシ",
+      "sale_url": "https://store.line.me/stickershop/product/37657809/ja",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/daily-20261101-37657809.jpg",
+      "image_sha256": "cc1f9ef9bd3067e7c73630ca847c09a0295467560afeb3bd998ee756969ee87c",
+      "threads_main_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/conversation-20261114-37657809.jpg",
+      "threads_main_image_sha256": "48dcd8122760559bd976363b9b8884aca6a36790fc2ad2ec76773aa5ec4eea6c",
+      "threads_image_layout": "conversation_then_catalogue",
+      "threads_conversation_evidence": {
+        "sticker_id": "37657809",
+        "image_sha256": "48dcd8122760559bd976363b9b8884aca6a36790fc2ad2ec76773aa5ec4eea6c",
+        "visually_verified": true,
+        "reviewed_at_jst": "2026-11-14T18:30:00+09:00",
+        "official_sources": [
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714233/android/sticker.png?v=1",
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714235/android/sticker.png?v=1"
+        ],
+        "source_sha256": [
+          "244887f6be8ffd2dde2c5b794f8972ae5a6cfe01c7477f153aec2a8694e5b079",
+          "8c295585af94f9f759dcd799c9e5391b11c7afdec140e48f6705c4cb2e737bf8"
+        ],
+        "method": "imagegen_reference_composite",
+        "words": [
+          "えっ、うれしい！",
+          "ちょっと照れる"
+        ]
+      },
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714233/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714234/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714235/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714236/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714237/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714238/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714239/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714240/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714241/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714242/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714243/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714244/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714245/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714246/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714247/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714248/android/sticker.png?v=1"
+      ],
+      "eligible_since": "possible_candidate_pending_live_buffer_dedupe",
+      "verified_from": "stamps/manifests/conversation-20261114-37657809.json"
+    },
+    {
+      "sticker_id": "37701264",
+      "title": "今から帰る・帰宅連絡｜家族へ毎日使える",
+      "sale_url": "https://store.line.me/stickershop/product/37701264/ja",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/undefined",
+      "image_sha256": "b01e4453045af883c70099f30cb28ccfe298ef5174ea237cd9962a8e52a4518f",
+      "threads_main_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/conversation-20261114-37701264.jpg",
+      "threads_main_image_sha256": "8b4f50f13e6953a65606c488f6879f7994f181449d981a0e37e5df9ec5ac8e17",
+      "threads_image_layout": "conversation_then_catalogue",
+      "threads_conversation_evidence": {
+        "sticker_id": "37701264",
+        "image_sha256": "8b4f50f13e6953a65606c488f6879f7994f181449d981a0e37e5df9ec5ac8e17",
+        "visually_verified": true,
+        "reviewed_at_jst": "2026-11-14T16:35:00+09:00",
+        "official_sources": [
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775281/android/sticker.png?v=1",
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775294/android/sticker.png?v=1"
+        ],
+        "source_sha256": [
+          "c03ca51b56541d60b58d3788654207f8f0dea6a182148ea418b308955557f88f",
+          "a573e2c195dd6c90823a9a475ce3b81d947ecde6f6d388aacd8034975a17d418"
+        ],
+        "words": [
+          "今から帰るね！",
+          "気をつけて帰ってね"
+        ],
+        "method": "imagegen_reference_composite",
+        "notes": "対象作品の公式画像2点を参照し、絵柄・色・元文言と架空の会話を目視確認。"
+      },
+      "official_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775281/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775282/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775283/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775284/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775285/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775286/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775287/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775288/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775289/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775290/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775291/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775292/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775293/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775294/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775295/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775296/android/sticker.png?v=1"
+      ],
+      "eligible_since": "possible_candidate_pending_live_buffer_dedupe",
+      "verified_from": "stamps/manifests/conversation-20261114-37701264.json"
+    }
+  ]
+}
