@@ -7,3 +7,7 @@
 - 入力互換のため image_url/image_sha256 は一覧、threads_main_image_url/threads_main_image_sha256 はトーク例を格納し、threads_image_layout=conversation_then_catalogue と threads_conversation_evidence を必須にする。mainという旧フィールド名は表示順を意味しない。送信時とreadback時は必ず [トーク例,一覧] に並べる。トーク例URLをofficial_sourcesに偽装せず、同配列には公式スタンプURLだけを残す。
 - 親文・返信1件、返信末尾の正しい販売URL、親画像2件・返信画像0件、二重予約防止、既存予約保護は維持。予約前のプレビューと予約後のBuffer読戻しで順番・作品・画像枚数・本文・返信・JST時刻・予約IDを確認する。
 - 本日のユーザー依頼による1件の手動Buffer予約テストは通常夜間バッチと区別して許可。方針とタスクを更新してから、既存予約と通常間隔・空き枠を確認し1セットのみ新規予約。テストID/時刻/画像/返信をGitHubへ記録し、夜間処理で重複作成しない。既存予約の差替えや残り9件の予約はこのテストに含めない。
+
+## 2026-11-14 追加の個別依頼・完了記録
+
+ユーザーの後続依頼により、21:16の既存予約は時刻・親文・返信を維持してトーク例→一覧へ画像のみ変更し、21:39・22:03・22:27に各1セット追加した。今回は指定された22:30までの枠内に3件を収めるため23〜24分間隔を採用。通常日の60分間隔や日次10件は変更しない。Bufferの4件は予約ID・時刻・2画像・画像順・返信URLを画面から読戻し済み。詳細は operations/manual/2026-11-14-evening-conversation-reservations.json と日次ledgerのmanual_tests/manual_image_revisionsを参照し、再送しない。
