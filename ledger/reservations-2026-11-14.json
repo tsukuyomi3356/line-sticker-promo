@@ -242,5 +242,18 @@
     "missing_sources": [],
     "experiments": [],
     "applied_changes": []
-  }
+  },
+  "manual_tests": [
+    {
+      "key": "2026-11-14:threads:37701264:conversation-test",
+      "service": "threads",
+      "sticker_id": "37701264",
+      "post_id": "6af80f3b8332318759d4b04a",
+      "state": "verified_ui",
+      "scheduled_at": "2026-11-14T20:09:00+09:00",
+      "threads_image_layout": "conversation_then_catalogue",
+      "record": "operations/tests/2026-11-14-conversation-first-buffer-test.json",
+      "do_not_resend": true
+    }
+  ]
 }
