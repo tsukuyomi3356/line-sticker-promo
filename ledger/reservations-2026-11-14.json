@@ -254,6 +254,50 @@
       "threads_image_layout": "conversation_then_catalogue",
       "record": "operations/tests/2026-11-14-conversation-first-buffer-test.json",
       "do_not_resend": true
+    },
+    {
+      "key": "2026-11-14:threads:37635402:evening-addition",
+      "service": "threads",
+      "sticker_id": "37635402",
+      "post_id": "6af82f421afd544a8a5fedc8",
+      "state": "verified_ui",
+      "scheduled_at": "2026-11-14T21:39:00+09:00",
+      "threads_image_layout": "conversation_then_catalogue",
+      "record": "operations/manual/2026-11-14-evening-conversation-reservations.json",
+      "do_not_resend": true
+    },
+    {
+      "key": "2026-11-14:threads:37657805:evening-addition",
+      "service": "threads",
+      "sticker_id": "37657805",
+      "post_id": "6af82f9613aa022725fcf9de",
+      "state": "verified_ui",
+      "scheduled_at": "2026-11-14T22:03:00+09:00",
+      "threads_image_layout": "conversation_then_catalogue",
+      "record": "operations/manual/2026-11-14-evening-conversation-reservations.json",
+      "do_not_resend": true
+    },
+    {
+      "key": "2026-11-14:threads:37657809:evening-addition",
+      "service": "threads",
+      "sticker_id": "37657809",
+      "post_id": "6af82fe41afd544a8a60064b",
+      "state": "verified_ui",
+      "scheduled_at": "2026-11-14T22:27:00+09:00",
+      "threads_image_layout": "conversation_then_catalogue",
+      "record": "operations/manual/2026-11-14-evening-conversation-reservations.json",
+      "do_not_resend": true
+    }
+  ],
+  "manual_image_revisions": [
+    {
+      "post_id": "6af721e088f57d6580cf2be0",
+      "sticker_id": "37610765",
+      "scheduled_at": "2026-11-14T21:16:00+09:00",
+      "state": "verified_ui",
+      "threads_image_layout": "conversation_then_catalogue",
+      "record": "operations/manual/2026-11-14-evening-conversation-reservations.json",
+      "preserved_parent_reply_time": true
     }
   ]
 }
