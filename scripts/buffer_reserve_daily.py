@@ -59,6 +59,43 @@ def post_texts(p):
     meta=p.get('metadata') or {}
     return '\n'.join([p.get('text',''),p.get('thread_reply','')]+[e.get('text','') for e in meta.get('thread',[])])
 
+CONVERSATION_LAYOUT='conversation_then_catalogue'
+def validate_threads_images(p, require_conversation=False):
+    # Keep catalogue fields stable; the explicit layout controls display order.
+    second=p.get('threads_main_image_url')
+    digest=p.get('threads_main_image_sha256','')
+    check(isinstance(digest,str) and re.fullmatch(r'[a-f0-9]{64}',digest),
+          'Require checksum of Threads image')
+    check(isinstance(second,str) and second != p['image_url'], 'Require distinct Threads images')
+    layout=p.get('threads_image_layout')
+    if layout==CONVERSATION_LAYOUT:
+        sid=p['sticker_id']
+        pattern=r'https://raw\.githubusercontent\.com/tsukuyomi3356/line-sticker-promo-assets/[a-f0-9]{40}/stamps/conversation-[0-9]{8}-'+sid+r'\.(?:png|jpg)'
+        check(re.fullmatch(pattern,second), 'Require immutable trusted conversation image URL')
+        ev=p.get('threads_conversation_evidence') or {}
+        sources=ev.get('official_sources') or []
+        check(ev.get('sticker_id')==sid and ev.get('image_sha256')==digest and
+              ev.get('visually_verified') is True and ev.get('reviewed_at_jst') and
+              bool(sources) and len(sources)==len(set(sources)) and
+              all(x in p.get('official_sources',[]) for x in sources),
+              'Conversation image needs verified same-product source evidence')
+        hashes=ev.get('source_sha256') or []
+        check(len(hashes)==len(sources) and all(isinstance(x,str) and re.fullmatch(r'[a-f0-9]{64}',x) for x in hashes),
+              'Conversation source checksums required')
+    else:
+        check(not require_conversation, 'New requests require conversation_then_catalogue layout')
+        check(layout is None and second in p.get('official_sources',[]),
+              'Require single sticker belonging to the same verified product')
+
+def threads_image_urls(entry):
+    urls=[entry['image_url']]
+    if entry.get('threads_main_image_url'):
+        urls.append(entry['threads_main_image_url'])
+    if entry.get('threads_image_layout')==CONVERSATION_LAYOUT:
+        check(len(urls)==2, 'Conversation layout requires two images')
+        urls.reverse()
+    return urls
+
 def validate(req):
     at=now()
     night=os.environ.get('NEXT_DAY_OPERATION')=='true'
@@ -89,14 +126,7 @@ def validate(req):
         image_match=re.fullmatch(r'https://raw\.githubusercontent\.com/tsukuyomi3356/line-sticker-promo-assets/[a-f0-9]{40}/stamps/daily-(\d{8})-'+sid+r'\.jpg',p['image_url'])
         check(image_match is not None and image_match.group(1)<=DAY.replace('-',''),'Require immutable trusted image URL')
         if DAY >= '2026-10-29':
-            # New Threads posts use the authentic list image on the left and
-            # a verified single sticker from the same product on the right.
-            second=p.get('threads_main_image_url')
-            digest=p.get('threads_main_image_sha256','')
-            check(isinstance(second,str) and second in p.get('official_sources',[]) and second != p['image_url'],
-                  'Require single sticker belonging to the same verified product')
-            check(isinstance(digest,str) and re.fullmatch(r'[a-f0-9]{64}',digest),
-                  'Require checksum of single sticker image')
+            validate_threads_images(p, require_conversation=DAY >= '2026-11-15')
 def validate_post_format(product, service):
     if service!='threads': return
     parent=product['texts']['threads']
@@ -183,9 +213,7 @@ def verify(p,entry,cid):
         media=thread[0].get('assets') or p.get('assets',[])
     else:
         media=p.get('assets',[])
-    expected_urls=[entry['image_url']]
-    if entry['service']=='threads' and entry.get('thread_reply') and entry.get('threads_main_image_url'):
-        expected_urls.append(entry['threads_main_image_url'])
+    expected_urls=threads_image_urls(entry) if entry['service']=='threads' and entry.get('thread_reply') else [entry['image_url']]
     return (len(media)==len(expected_urls) and
             all(str(asset.get('mimeType','')).startswith('image/') and
                 asset.get('source')==url for asset,url in zip(media,expected_urls)))
@@ -224,9 +252,7 @@ def build_create_mutation(e,cid):
     fields='text:'+json.dumps(e['text'],ensure_ascii=False)+',channelId:'+json.dumps(cid)+',schedulingType:automatic,mode:customScheduled,dueAt:'+json.dumps(e['scheduled_at'])
     image='{image:{url:'+json.dumps(e['image_url'])+'}}'
     if e['service']=='threads' and e.get('thread_reply'):
-        assets=[image]
-        if e.get('threads_main_image_url'):
-            assets.append('{image:{url:'+json.dumps(e['threads_main_image_url'])+'}}')
+        assets=['{image:{url:'+json.dumps(url)+'}}' for url in threads_image_urls(e)]
         root='{text:'+json.dumps(e['text'],ensure_ascii=False)+',assets:['+','.join(assets)+']}'
         response='{text:'+json.dumps(e['thread_reply'],ensure_ascii=False)+'}'
         fields+=',metadata:{threads:{thread:['+root+','+response+']}}'
@@ -262,9 +288,9 @@ def main():
             with urlopen(Request(second,headers={'User-Agent':'Mozilla/5.0'}),timeout=30) as response:
                 single=response.read(4000001)
                 check(response.status==200 and response.headers.get('Content-Type','').startswith('image/')
-                      and 1000<len(single)<4000000,'Invalid single sticker image')
+                      and 1000<len(single)<4000000,'Invalid Threads conversation or legacy sticker image')
             check(hashlib.sha256(single).hexdigest()==p['threads_main_image_sha256'],
-                  'Single sticker image checksum mismatch')
+                  'Threads image checksum mismatch')
     j,_=remote_journal()
     # Persist the exact evidence/decision alongside the real reservation journal.
     analysis_day=os.environ.get('ANALYSIS_DATE',DAY)
@@ -316,6 +342,9 @@ def main():
                 if p.get('threads_main_image_url'):
                     entry['threads_main_image_url']=p['threads_main_image_url']
                     entry['threads_main_image_sha256']=p['threads_main_image_sha256']
+                    if p.get('threads_image_layout'):
+                        entry['threads_image_layout']=p['threads_image_layout']
+                        entry['threads_conversation_evidence']=p['threads_conversation_evidence']
             entry['time_reason']=time_reason
             entry['timing_fallback']=timing_fallback
             plan.append(entry);capacity-=1
