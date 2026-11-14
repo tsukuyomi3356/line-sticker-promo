@@ -1,0 +1,84 @@
+{
+  "test": "2026-11-14-conversation-first-buffer",
+  "authorization": "User requested one actual Buffer reservation test after updating task/GitHub; latest correction: left conversation, right catalogue.",
+  "state": "verified_ui",
+  "channel": "tsukuyomi3356",
+  "channel_id": "6ad5d123778b240e2f55db22",
+  "buffer_post_id": "6af80f3b8332318759d4b04a",
+  "scheduled_at": "2026-11-14T20:09:00+09:00",
+  "sticker_id": "37701264",
+  "title": "今から帰る・帰宅連絡｜家族へ毎日使える",
+  "count": 16,
+  "threads_image_layout": "conversation_then_catalogue",
+  "parent_text": "「今から帰るね」のひと言、スタンプだとちょっとやわらかく伝わる。\n\n帰りを待つ人とのLINE、文字派？スタンプ派？🐧",
+  "thread_reply": "帰宅連絡に使える、ペンギンのLINEスタンプ全16種類です🐧\n\n「今から帰るね！」「もうすぐ着くよ！」「気をつけて帰ってね」など、家族や恋人とのいつもの連絡に。\n\n1枚目はトークでの使用イメージ、2枚目は収録スタンプ一覧です。\n\nhttps://line.me/S/sticker/37701264",
+  "share_url": "https://line.me/S/sticker/37701264",
+  "ordered_source_images": [
+    {
+      "role": "conversation",
+      "url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/66beb8070e193451142d4496595164060395fa28/stamps/conversation-20261114-37701264.jpg",
+      "sha256": "8b4f50f13e6953a65606c488f6879f7994f181449d981a0e37e5df9ec5ac8e17"
+    },
+    {
+      "role": "catalogue",
+      "url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/66beb8070e193451142d4496595164060395fa28/stamps/daily-20261114-37701264.jpg",
+      "sha256": "b01e4453045af883c70099f30cb28ccfe298ef5174ea237cd9962a8e52a4518f"
+    }
+  ],
+  "buffer_preview_image_urls": [
+    "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af80ef22009fd90a6cf6568",
+    "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af80ef26c27d72ec6ea2d22"
+  ],
+  "verification": {
+    "method": "buffer_ui_queue_and_reopened_composer",
+    "post_id_read_from": "rendered article data-post-id",
+    "scheduled_state": true,
+    "parent_images": 2,
+    "reply_images": 0,
+    "thread_posts": 2,
+    "image_order_visually_confirmed": true,
+    "parent_reply_link_readback": true,
+    "slot_interval_minutes": {
+      "previous": 68,
+      "next": 67
+    },
+    "queue_count_before": 3,
+    "queue_count_after": 4,
+    "public_source_images_http200_and_sha256_checked": true,
+    "published": false
+  },
+  "threads_conversation_evidence": {
+    "sticker_id": "37701264",
+    "image_sha256": "8b4f50f13e6953a65606c488f6879f7994f181449d981a0e37e5df9ec5ac8e17",
+    "visually_verified": true,
+    "reviewed_at_jst": "2026-11-14T16:35:00+09:00",
+    "official_sources": [
+      "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775281/android/sticker.png?v=1",
+      "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775294/android/sticker.png?v=1"
+    ],
+    "source_sha256": [
+      "c03ca51b56541d60b58d3788654207f8f0dea6a182148ea418b308955557f88f",
+      "a573e2c195dd6c90823a9a475ce3b81d947ecde6f6d388aacd8034975a17d418"
+    ],
+    "words": [
+      "今から帰るね！",
+      "気をつけて帰ってね"
+    ],
+    "method": "imagegen_reference_composite",
+    "notes": "対象作品の公式画像2点を参照し、絵柄・色・元文言と架空の会話を目視確認。"
+  },
+  "commits": {
+    "promo": "1dd1535ba07471afc8e754c7b1206eeb84fe63fb",
+    "assets": "66beb8070e193451142d4496595164060395fa28"
+  },
+  "automation_id": "6af47d083d4c819195869c2585a52525",
+  "no_resend": true,
+  "do_not_duplicate_in_daily_batch": true,
+  "existing_reservations_modified": false,
+  "additional_paid_services_used": false,
+  "checks": {
+    "local_unit_tests_passed": 11,
+    "github_offline_ci": "success"
+  },
+  "notes": "Manual 1-post test is separate from the existing ten-product daily request. Buffer uploaded copies, not direct GitHub source URLs. UI-verified reservation is not publication verification."
+}
