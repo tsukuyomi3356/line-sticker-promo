@@ -8,7 +8,7 @@
   "ready_for_booking": false,
   "approved": false,
   "buffer_checked": false,
-  "reason": "Only 5 authentic same-product conversation image manifests were found as of Nov 14; one ID 37610765 was used in Nov 14 verified schedule and is excluded for adjacent-day deduplication. Six unique assets still unavailable; live Buffer readback unavailable and rate-limited, so do not trigger any reservation.",
+  "reason": "Live Buffer Sent plus Nov14 ledger manual_tests confirms all four candidates were published Nov14. Do not schedule them Nov15; replacement ten already reserved and verified in ledger/reservations-2026-11-15.json.",
   "notes": [
     "Not a booking request; no automation path points here.",
     "Product images are source candidates from previously verified official sources; live stock/links and image HTTP/SHA must still be checked in authorized writer.",
@@ -384,5 +384,7 @@
       "approved": false,
       "prepared_only": true
     }
-  ]
+  ],
+  "status": "SUPERSEDED_ALL_FOUR_USED_NOV14",
+  "superseded_by": "ledger/reservations-2026-11-15.json"
 }
