@@ -1,259 +1,502 @@
 {
   "target_date": "2026-11-15",
   "account": "tsukuyomi3356",
-  "status": "NOT_BOOKING_READY_5_OF_10_CONVERSATION_ASSETS_ONLY",
-  "found": 5,
-  "ready_unique_non_recent": 4,
+  "status": "BUFFER_VERIFIED_10_OF_10",
+  "found": 10,
+  "ready_unique_non_previous_day": 10,
   "required_unique": 10,
-  "all_posts_authorized": false,
-  "buffer_readback_available_in_chat": false,
-  "note": "Only 5 work-matched conversation assets exist on assets main, one was also used Nov14. Do not mix legacy main stickers with conversation. Existing writer requires ten complete independent products; no trigger writes.",
+  "all_posts_authorized": true,
+  "buffer_readback_available_in_chat": true,
+  "asset_commit": "47e02686774dd72e17e810ebc1f360abfc748df1",
+  "ledger_path": "ledger/reservations-2026-11-15.json",
+  "excluded_previous_day": [
+    "37610765",
+    "37635402",
+    "37657805",
+    "37657809",
+    "37701264"
+  ],
+  "correction": "All five old conversation-image works, including the four earlier marked possible candidates, were published Nov14; confirmed in Buffer Sent and Nov14 ledger manual_tests.",
   "items": [
     {
-      "sticker_id": "37610765",
-      "title": "街の設備で面白い例え｜日常の返事",
-      "sale_url": "https://store.line.me/stickershop/product/37610765/ja",
-      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/daily-20261106-37610765.jpg",
-      "image_sha256": "1245a00f5764c01630bdc89eaf161a5e4680003eca1456d1d5378e8651a9c5bf",
-      "threads_main_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/conversation-20261114-37610765.jpg",
-      "threads_main_image_sha256": "c22b38c4d8bb76e746882b9f2487ff2810da168d1e2be326f647e8024ac0fd8f",
+      "key": "2026-11-15:threads:37932819",
+      "service": "threads",
+      "sticker_id": "37932819",
+      "title": "スーパーのレジ列あるある｜買い物連絡",
+      "text": "スーパーで、空いていそうなレジを選んだのに隣が早い。そんな日もありますよね。\n買い物中の連絡、スタンプで伝えることはありますか？",
+      "thread_reply": "「スーパーのレジ列あるある｜買い物連絡」全16種類。\n「こっち早そう」「レジ混みすぎ」など、買い物中のやり取りに使えるスタンプです。\nhttps://line.me/S/sticker/37932819",
+      "share_url": "https://line.me/S/sticker/37932819",
+      "scheduled_at": "2026-11-15T10:31:00+09:00",
+      "state": "verified_ui",
+      "post_id": "6af8fd1605476694459bbb2b",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/daily-20261115-37932819.jpg",
+      "image_sha256": "8116d07d084bc5e84a97b438ee6d4ac04223cdec23f08bc3c6bf00a0609c6196",
+      "threads_main_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/conversation-20261115-37932819.jpg",
+      "threads_main_image_sha256": "aa5d117e995862bd4463ff618c05b04c04a95cab19e8fb601a6baf8d24ac3bfa",
       "threads_image_layout": "conversation_then_catalogue",
       "threads_conversation_evidence": {
-        "sticker_id": "37610765",
-        "image_sha256": "c22b38c4d8bb76e746882b9f2487ff2810da168d1e2be326f647e8024ac0fd8f",
+        "sticker_id": "37932819",
+        "image_sha256": "aa5d117e995862bd4463ff618c05b04c04a95cab19e8fb601a6baf8d24ac3bfa",
         "visually_verified": true,
-        "reviewed_at_jst": "2026-11-14T18:30:00+09:00",
         "official_sources": [
-          "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562929/android/sticker.png?v=1",
-          "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562933/android/sticker.png?v=1"
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/930399985/android/sticker.png?v=1",
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/930399986/android/sticker.png?v=1"
         ],
         "source_sha256": [
-          "9acefb896d240ba0d385998d25338495e4142f413ac235a6c0d01732a6c9ba39",
-          "7fd293ed0dc96420e153c0620227e848f4ab71445acd6b3aed8dd1bc11ef670a"
+          "939e94f67f3e186ec02a22baa4e8c956fc8c98c7a24fbf9e03a08c980db5f358",
+          "5a9e13fdbeb55b47d0f70d240284036c979301361b743f629d5c15a6f1094161"
         ],
-        "method": "imagegen_reference_composite",
-        "words": [
-          "信号機のようにちょっと待った！",
-          "改札のようにスムーズにOK！"
-        ]
+        "method": "imagegen_reference_composite"
       },
-      "official_sources": [
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562929/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562930/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562931/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562932/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562933/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562934/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562935/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562936/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562937/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562938/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562939/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562940/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562941/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562942/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562943/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562944/android/sticker.png?v=1"
-      ],
-      "eligible_since": "defer_recent_2026-11-14_post",
-      "verified_from": "stamps/manifests/conversation-20261114-37610765.json"
+      "readback": {
+        "parent_text": "スーパーで、空いていそうなレジを選んだのに隣が早い。そんな日もありますよね。\n買い物中の連絡、スタンプで伝えることはありますか？",
+        "reply_text": "「スーパーのレジ列あるある｜買い物連絡」全16種類。\n「こっち早そう」「レジ混みすぎ」など、買い物中のやり取りに使えるスタンプです。\nhttps://line.me/S/sticker/37932819",
+        "url": "https://line.me/S/sticker/37932819",
+        "parent_image_count": 2,
+        "parent_image_order": [
+          "conversation",
+          "catalogue"
+        ],
+        "reply_image_count": 0,
+        "buffer_media_urls": [
+          "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af8fc6ce6df7b413aaaa7ad",
+          "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af8fc6c5f895d4a99febbe6"
+        ],
+        "confirmed_in_saved_composer": true
+      },
+      "do_not_resend": true
     },
     {
-      "sticker_id": "37635402",
-      "title": "遊んだ後のお礼・帰宅連絡・また会おう",
-      "sale_url": "https://store.line.me/stickershop/product/37635402/ja",
-      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/daily-20261101-37635402.jpg",
-      "image_sha256": "8c25013913e7b1733ef70fe9cfcb2b5cb62f1ae5a68843d61f7b8499e076ec68",
-      "threads_main_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/conversation-20261114-37635402.jpg",
-      "threads_main_image_sha256": "3939d5e3f19036f67c101a411db08c2610228d82df63e29f18ecd59f63777aa3",
+      "key": "2026-11-15:threads:37582437",
+      "service": "threads",
+      "sticker_id": "37582437",
+      "title": "忘れ物チェック・持ち物確認・外出前の連絡",
+      "text": "出かける直前の「鍵、持った？」に助けられることがあります。\n忘れ物チェック、家族と声をかけ合っていますか？",
+      "thread_reply": "「忘れ物チェック・持ち物確認・外出前の連絡」全16種類。\n「忘れ物ない？」「鍵、持った？」など、お出かけ前の確認に使えるスタンプです。\nhttps://line.me/S/sticker/37582437",
+      "share_url": "https://line.me/S/sticker/37582437",
+      "scheduled_at": "2026-11-15T11:37:00+09:00",
+      "state": "verified_ui",
+      "post_id": "6af8ff2598a7764872b743e9",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/daily-20261115-37582437.jpg",
+      "image_sha256": "e58febabf2eabe2c55e496773964c9bc602f069861d954ea6de01438955fb2af",
+      "threads_main_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/conversation-20261115-37582437.jpg",
+      "threads_main_image_sha256": "0bd20afd4666ee0cb062183a1b2d7aac069d7a9048198e9dc5bf53074ed9bbf1",
       "threads_image_layout": "conversation_then_catalogue",
       "threads_conversation_evidence": {
-        "sticker_id": "37635402",
-        "image_sha256": "3939d5e3f19036f67c101a411db08c2610228d82df63e29f18ecd59f63777aa3",
+        "sticker_id": "37582437",
+        "image_sha256": "0bd20afd4666ee0cb062183a1b2d7aac069d7a9048198e9dc5bf53074ed9bbf1",
         "visually_verified": true,
-        "reviewed_at_jst": "2026-11-14T18:30:00+09:00",
         "official_sources": [
-          "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163217/android/sticker.png?v=1",
-          "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163226/android/sticker.png?v=1"
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853329/android/sticker.png?v=1",
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853330/android/sticker.png?v=1"
         ],
         "source_sha256": [
-          "6f2c800891cb30953cc13caf38d161b8215bc6b61263b3824de2db6233d3791d",
-          "a557bdb6f3c296d90e48109ac505d6ae399288dd62b10d098ba252507bd8dbed"
+          "2766e065f6e75aadefbdf7ed062478bad07a8de75c1084318ad95af957a8212a",
+          "e1199de5faa9a98d3dd55bcfd3994be13dcabc23518fc20d9949dc75c10ad0e7"
         ],
-        "method": "imagegen_reference_composite",
-        "words": [
-          "今日はありがとう！",
-          "また集まろうね"
-        ]
+        "method": "imagegen_reference_composite"
       },
-      "official_sources": [
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163217/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163218/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163219/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163220/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163221/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163222/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163223/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163224/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163225/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163226/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163227/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163228/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163229/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163230/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163231/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163232/android/sticker.png?v=1"
-      ],
-      "eligible_since": "possible_candidate_pending_live_buffer_dedupe",
-      "verified_from": "stamps/manifests/conversation-20261114-37635402.json"
+      "readback": {
+        "parent_text": "出かける直前の「鍵、持った？」に助けられることがあります。\n忘れ物チェック、家族と声をかけ合っていますか？",
+        "reply_text": "「忘れ物チェック・持ち物確認・外出前の連絡」全16種類。\n「忘れ物ない？」「鍵、持った？」など、お出かけ前の確認に使えるスタンプです。\nhttps://line.me/S/sticker/37582437",
+        "url": "https://line.me/S/sticker/37582437",
+        "parent_image_count": 2,
+        "parent_image_order": [
+          "conversation",
+          "catalogue"
+        ],
+        "reply_image_count": 0,
+        "buffer_media_urls": [
+          "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af8ff0a36a070dd919c92aa",
+          "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af8ff0ab37741c6f9035b4c"
+        ],
+        "confirmed_in_saved_composer": true
+      },
+      "do_not_resend": true
     },
     {
-      "sticker_id": "37657805",
-      "title": "手が離せない時の返事｜あとで連絡する",
-      "sale_url": "https://store.line.me/stickershop/product/37657805/ja",
-      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/daily-20261101-37657805.jpg",
-      "image_sha256": "86edc94a32a171c181ed734fbf2ebfcae866c1ccbc4b9343d5799e68c758f7fc",
-      "threads_main_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/conversation-20261114-37657805.jpg",
-      "threads_main_image_sha256": "7eb428fc2f7b1c1c8e6569f78bb641a5545a493e8ca5f9917d3c52fca9a353e5",
+      "key": "2026-11-15:threads:37713527",
+      "service": "threads",
+      "sticker_id": "37713527",
+      "title": "洗濯物の取り込み・家事当番の家族連絡",
+      "text": "家事の分担は「お願い」と「やったよ」のひと言があると助かりますね。\n洗濯の担当、家族でどう共有していますか？",
+      "thread_reply": "「洗濯物の取り込み・家事当番の家族連絡」全16種類。\n「洗濯お願い！」「洗濯回したよ！」など、家族の家事連絡に使えます。\nhttps://line.me/S/sticker/37713527",
+      "share_url": "https://line.me/S/sticker/37713527",
+      "scheduled_at": "2026-11-15T12:43:00+09:00",
+      "state": "verified_ui",
+      "post_id": "6af8fe2111546cac226bb4a9",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/daily-20261115-37713527.jpg",
+      "image_sha256": "cbadb87beb46ddbeb34f83bdc6d2f4ab3b6c7b54e3c118ffa3f93d698c36f85f",
+      "threads_main_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/conversation-20261115-37713527.jpg",
+      "threads_main_image_sha256": "341c9da5e76078d14e7b256c62e01f95db747d8657f59884f0b764f3b5daee1b",
       "threads_image_layout": "conversation_then_catalogue",
       "threads_conversation_evidence": {
-        "sticker_id": "37657805",
-        "image_sha256": "7eb428fc2f7b1c1c8e6569f78bb641a5545a493e8ca5f9917d3c52fca9a353e5",
+        "sticker_id": "37713527",
+        "image_sha256": "341c9da5e76078d14e7b256c62e01f95db747d8657f59884f0b764f3b5daee1b",
         "visually_verified": true,
-        "reviewed_at_jst": "2026-11-14T18:30:00+09:00",
         "official_sources": [
-          "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714145/android/sticker.png?v=1",
-          "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714159/android/sticker.png?v=1"
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/925062409/android/sticker.png?v=1",
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/925062410/android/sticker.png?v=1"
         ],
         "source_sha256": [
-          "9a13ff5b2b230f01baa8e908aa8f6623aa0baa732e3d7e3af9ef9fdc62d50935",
-          "73f2dc6e387f82df933951f031d843e652efaae63076b79feca2ef99ba14ec82"
+          "2c4adbb7ec22a1bb3f2258e4b4d74311ca76278f78fdc2aaebb0d53f44a633e0",
+          "ff242b63ead94e1d0e7a877d21a4b9485da238557dead06930509fca81747818"
         ],
-        "method": "imagegen_reference_composite",
-        "words": [
-          "今ちょっと手が離せない！",
-          "ひと段落したよ！"
-        ]
+        "method": "imagegen_reference_composite"
       },
-      "official_sources": [
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714145/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714146/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714147/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714148/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714149/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714150/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714151/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714152/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714153/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714154/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714155/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714156/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714157/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714158/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714159/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714160/android/sticker.png?v=1"
-      ],
-      "eligible_since": "possible_candidate_pending_live_buffer_dedupe",
-      "verified_from": "stamps/manifests/conversation-20261114-37657805.json"
+      "readback": {
+        "parent_text": "家事の分担は「お願い」と「やったよ」のひと言があると助かりますね。\n洗濯の担当、家族でどう共有していますか？",
+        "reply_text": "「洗濯物の取り込み・家事当番の家族連絡」全16種類。\n「洗濯お願い！」「洗濯回したよ！」など、家族の家事連絡に使えます。\nhttps://line.me/S/sticker/37713527",
+        "url": "https://line.me/S/sticker/37713527",
+        "parent_image_count": 2,
+        "parent_image_order": [
+          "conversation",
+          "catalogue"
+        ],
+        "reply_image_count": 0,
+        "buffer_media_urls": [
+          "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af8fe1036a070dd919c8f49",
+          "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af8fe10157682fc26331b3b"
+        ],
+        "confirmed_in_saved_composer": true
+      },
+      "do_not_resend": true
     },
     {
-      "sticker_id": "37657809",
-      "title": "褒められて照れる返事｜かわいいアザラシ",
-      "sale_url": "https://store.line.me/stickershop/product/37657809/ja",
-      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/daily-20261101-37657809.jpg",
-      "image_sha256": "cc1f9ef9bd3067e7c73630ca847c09a0295467560afeb3bd998ee756969ee87c",
-      "threads_main_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/conversation-20261114-37657809.jpg",
-      "threads_main_image_sha256": "48dcd8122760559bd976363b9b8884aca6a36790fc2ad2ec76773aa5ec4eea6c",
+      "key": "2026-11-15:threads:37701266",
+      "service": "threads",
+      "sticker_id": "37701266",
+      "title": "ペットのお世話・引き継ぎ連絡｜三毛猫",
+      "text": "ペットのお世話、やったかどうかを家族で共有しておきたいですね。\nごはんの担当が変わるとき、ひと言の連絡を忘れずに。",
+      "thread_reply": "「ペットのお世話・引き継ぎ連絡｜三毛猫」全16種類。\n「ごはんお願い！」「ごはんあげたよ！」など、お世話の引き継ぎに使えるスタンプです。\nhttps://line.me/S/sticker/37701266",
+      "share_url": "https://line.me/S/sticker/37701266",
+      "scheduled_at": "2026-11-15T13:49:00+09:00",
+      "state": "verified_ui",
+      "post_id": "6af8fe9598a7764872b73189",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/daily-20261115-37701266.jpg",
+      "image_sha256": "7346c8c8c5c40f721938b6bb4963703b37d404b0d41d5a68dccfc98cde6c0690",
+      "threads_main_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/conversation-20261115-37701266.jpg",
+      "threads_main_image_sha256": "969943fd24e97f9887abfa6190129ed40e23db54d07c27b0322a3bd65a29ed52",
       "threads_image_layout": "conversation_then_catalogue",
       "threads_conversation_evidence": {
-        "sticker_id": "37657809",
-        "image_sha256": "48dcd8122760559bd976363b9b8884aca6a36790fc2ad2ec76773aa5ec4eea6c",
+        "sticker_id": "37701266",
+        "image_sha256": "969943fd24e97f9887abfa6190129ed40e23db54d07c27b0322a3bd65a29ed52",
         "visually_verified": true,
-        "reviewed_at_jst": "2026-11-14T18:30:00+09:00",
         "official_sources": [
-          "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714233/android/sticker.png?v=1",
-          "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714235/android/sticker.png?v=1"
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775321/android/sticker.png?v=1",
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775322/android/sticker.png?v=1"
         ],
         "source_sha256": [
-          "244887f6be8ffd2dde2c5b794f8972ae5a6cfe01c7477f153aec2a8694e5b079",
-          "8c295585af94f9f759dcd799c9e5391b11c7afdec140e48f6705c4cb2e737bf8"
+          "df34ef7ccae610360d286b228e1b642b4c4de30333b40750f4c169355c719d1b",
+          "0ada913c024db28eb3f7d366f2bde38faf8de060c3c6aebd28507a088770b989"
         ],
-        "method": "imagegen_reference_composite",
-        "words": [
-          "えっ、うれしい！",
-          "ちょっと照れる"
-        ]
+        "method": "imagegen_reference_composite"
       },
-      "official_sources": [
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714233/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714234/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714235/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714236/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714237/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714238/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714239/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714240/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714241/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714242/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714243/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714244/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714245/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714246/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714247/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714248/android/sticker.png?v=1"
-      ],
-      "eligible_since": "possible_candidate_pending_live_buffer_dedupe",
-      "verified_from": "stamps/manifests/conversation-20261114-37657809.json"
+      "readback": {
+        "parent_text": "ペットのお世話、やったかどうかを家族で共有しておきたいですね。\nごはんの担当が変わるとき、ひと言の連絡を忘れずに。",
+        "reply_text": "「ペットのお世話・引き継ぎ連絡｜三毛猫」全16種類。\n「ごはんお願い！」「ごはんあげたよ！」など、お世話の引き継ぎに使えるスタンプです。\nhttps://line.me/S/sticker/37701266",
+        "url": "https://line.me/S/sticker/37701266",
+        "parent_image_count": 2,
+        "parent_image_order": [
+          "conversation",
+          "catalogue"
+        ],
+        "reply_image_count": 0,
+        "buffer_media_urls": [
+          "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af8fe79e6df7b413aaaad1d",
+          "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af8fe79157682fc26331c74"
+        ],
+        "confirmed_in_saved_composer": true
+      },
+      "do_not_resend": true
     },
     {
-      "sticker_id": "37701264",
-      "title": "今から帰る・帰宅連絡｜家族へ毎日使える",
-      "sale_url": "https://store.line.me/stickershop/product/37701264/ja",
-      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/daily-20261114-37701264.jpg",
-      "image_sha256": "b01e4453045af883c70099f30cb28ccfe298ef5174ea237cd9962a8e52a4518f",
-      "threads_main_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/conversation-20261114-37701264.jpg",
-      "threads_main_image_sha256": "8b4f50f13e6953a65606c488f6879f7994f181449d981a0e37e5df9ec5ac8e17",
+      "key": "2026-11-15:threads:37713548",
+      "service": "threads",
+      "sticker_id": "37713548",
+      "title": "節約・支払い・割り勘｜招き猫のお金連絡",
+      "text": "買い物は好き。でも「今日は見るだけ！」の日もありますよね。\n友だちに節約中って、どんなふうに伝えていますか？",
+      "thread_reply": "「節約・支払い・割り勘｜招き猫のお金連絡」全32種類。\n「今月は節約中！」「今日は見るだけ！」など、お金まわりの連絡をやわらかく。\nhttps://line.me/S/sticker/37713548",
+      "share_url": "https://line.me/S/sticker/37713548",
+      "scheduled_at": "2026-11-15T14:55:00+09:00",
+      "state": "verified_ui",
+      "post_id": "6af8fe0313b9474c07804f1d",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/daily-20261115-37713548.jpg",
+      "image_sha256": "1816be90a4f2e053013856f15a28b89568510563ffea71bccdbdb6fa1b4c38a5",
+      "threads_main_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/conversation-20261115-37713548.jpg",
+      "threads_main_image_sha256": "644c796187978b9dc2a71ec5dcc7f8478c4bb5dc0b64434316d5a8870ee8e173",
       "threads_image_layout": "conversation_then_catalogue",
       "threads_conversation_evidence": {
-        "sticker_id": "37701264",
-        "image_sha256": "8b4f50f13e6953a65606c488f6879f7994f181449d981a0e37e5df9ec5ac8e17",
+        "sticker_id": "37713548",
+        "image_sha256": "644c796187978b9dc2a71ec5dcc7f8478c4bb5dc0b64434316d5a8870ee8e173",
         "visually_verified": true,
-        "reviewed_at_jst": "2026-11-14T16:35:00+09:00",
         "official_sources": [
-          "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775281/android/sticker.png?v=1",
-          "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775294/android/sticker.png?v=1"
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/925062817/android/sticker.png?v=1",
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/925062818/android/sticker.png?v=1"
         ],
         "source_sha256": [
-          "c03ca51b56541d60b58d3788654207f8f0dea6a182148ea418b308955557f88f",
-          "a573e2c195dd6c90823a9a475ce3b81d947ecde6f6d388aacd8034975a17d418"
+          "ce2106c2a8f8109b0f56abb7d6a602dcc5d39f0334247dd99d0c15e7104f2ab1",
+          "3a21e9da04b2f4860f265197fe15f3eadd561b0c40bfcd1797c0f1944c745669"
         ],
-        "words": [
-          "今から帰るね！",
-          "気をつけて帰ってね"
-        ],
-        "method": "imagegen_reference_composite",
-        "notes": "対象作品の公式画像2点を参照し、絵柄・色・元文言と架空の会話を目視確認。"
+        "method": "imagegen_reference_composite"
       },
-      "official_sources": [
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775281/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775282/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775283/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775284/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775285/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775286/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775287/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775288/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775289/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775290/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775291/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775292/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775293/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775294/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775295/android/sticker.png?v=1",
-        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775296/android/sticker.png?v=1"
-      ],
-      "eligible_since": "possible_candidate_pending_live_buffer_dedupe",
-      "verified_from": "stamps/manifests/conversation-20261114-37701264.json"
+      "readback": {
+        "parent_text": "買い物は好き。でも「今日は見るだけ！」の日もありますよね。\n友だちに節約中って、どんなふうに伝えていますか？",
+        "reply_text": "「節約・支払い・割り勘｜招き猫のお金連絡」全32種類。\n「今月は節約中！」「今日は見るだけ！」など、お金まわりの連絡をやわらかく。\nhttps://line.me/S/sticker/37713548",
+        "url": "https://line.me/S/sticker/37713548",
+        "parent_image_count": 2,
+        "parent_image_order": [
+          "conversation",
+          "catalogue"
+        ],
+        "reply_image_count": 0,
+        "buffer_media_urls": [
+          "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af8fdef5f895d4a99febf88",
+          "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af8fdef5f895d4a99febf8f"
+        ],
+        "confirmed_in_saved_composer": true
+      },
+      "do_not_resend": true
+    },
+    {
+      "key": "2026-11-15:threads:37714986",
+      "service": "threads",
+      "sticker_id": "37714986",
+      "title": "返信不要・既読だけでOK｜連絡と共有",
+      "text": "予定を共有したいけど、返事を急がせたくない。\n「既読だけでOK」って添えるだけで、少し気楽に送れますね。",
+      "thread_reply": "「返信不要・既読だけでOK｜連絡と共有」全16種類。\n「既読だけでOK！」「返信不要だよ〜」など、相手のペースに合わせた連絡に。\nhttps://line.me/S/sticker/37714986",
+      "share_url": "https://line.me/S/sticker/37714986",
+      "scheduled_at": "2026-11-15T16:01:00+09:00",
+      "state": "verified_ui",
+      "post_id": "6af8fde311546cac226bac4f",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/daily-20261115-37714986.jpg",
+      "image_sha256": "ea84380816c5f9195c2d8f4a191383d09f86fa595cd4aa1910c43437bc030071",
+      "threads_main_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/conversation-20261115-37714986.jpg",
+      "threads_main_image_sha256": "2e4e940b2586ee98ebd9742ae899b73454f145391884b967174352e5c8697a91",
+      "threads_image_layout": "conversation_then_catalogue",
+      "threads_conversation_evidence": {
+        "sticker_id": "37714986",
+        "image_sha256": "2e4e940b2586ee98ebd9742ae899b73454f145391884b967174352e5c8697a91",
+        "visually_verified": true,
+        "official_sources": [
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/925100793/android/sticker.png?v=1",
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/925100794/android/sticker.png?v=1"
+        ],
+        "source_sha256": [
+          "fbae7e12efeef38aedd752a7bc48270c047a5fc8c7ca2ae5c6194c1fb71355d1",
+          "86954eedd7f22e772d71824f7144e9e8590d08403e91c7fbf26e570bc0f626b0"
+        ],
+        "method": "imagegen_reference_composite"
+      },
+      "readback": {
+        "parent_text": "予定を共有したいけど、返事を急がせたくない。\n「既読だけでOK」って添えるだけで、少し気楽に送れますね。",
+        "reply_text": "「返信不要・既読だけでOK｜連絡と共有」全16種類。\n「既読だけでOK！」「返信不要だよ〜」など、相手のペースに合わせた連絡に。\nhttps://line.me/S/sticker/37714986",
+        "url": "https://line.me/S/sticker/37714986",
+        "parent_image_count": 2,
+        "parent_image_order": [
+          "conversation",
+          "catalogue"
+        ],
+        "reply_image_count": 0,
+        "buffer_media_urls": [
+          "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af8fdd0b37741c6f9035815",
+          "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af8fdd0157682fc26331a52"
+        ],
+        "confirmed_in_saved_composer": true
+      },
+      "do_not_resend": true
+    },
+    {
+      "key": "2026-11-15:threads:37701262",
+      "service": "threads",
+      "sticker_id": "37701262",
+      "title": "相談を聞く相づち｜寄り添ううさぎの返事",
+      "text": "誰かに話を聞いてほしい日。すぐに答えを出すより、まず「うんうん」と受け止めたい。\n相談を聞くとき、どんな返事をしていますか？",
+      "thread_reply": "「相談を聞く相づち｜寄り添ううさぎの返事」全16種類。\n「うんうん」「そうなんだね」など、話を聞く気持ちを伝えるやさしい返事に。\nhttps://line.me/S/sticker/37701262",
+      "share_url": "https://line.me/S/sticker/37701262",
+      "scheduled_at": "2026-11-15T17:07:00+09:00",
+      "state": "verified_ui",
+      "post_id": "6af8fecfe21589abed238390",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/daily-20261115-37701262.jpg",
+      "image_sha256": "c9eab172a522dd96f4ee6638d405a49c571d027393ccf7ec3d62b1e854ce1cb0",
+      "threads_main_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/conversation-20261115-37701262.jpg",
+      "threads_main_image_sha256": "b39f57a6996cdbedf0671957d4743d189d4c7333b8332a1b34b344072572f3f5",
+      "threads_image_layout": "conversation_then_catalogue",
+      "threads_conversation_evidence": {
+        "sticker_id": "37701262",
+        "image_sha256": "b39f57a6996cdbedf0671957d4743d189d4c7333b8332a1b34b344072572f3f5",
+        "visually_verified": true,
+        "official_sources": [
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775257/android/sticker.png?v=1",
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775258/android/sticker.png?v=1"
+        ],
+        "source_sha256": [
+          "99d116d487e6224b2c347dac7c9a980d7f56f8557d5465b8d9a6ccff5f2ade56",
+          "1cb290e3f3d3aa9cf34632c60e5c5c1f17a59bda9a391dfc60f6a55f71982134"
+        ],
+        "method": "imagegen_reference_composite"
+      },
+      "readback": {
+        "parent_text": "誰かに話を聞いてほしい日。すぐに答えを出すより、まず「うんうん」と受け止めたい。\n相談を聞くとき、どんな返事をしていますか？",
+        "reply_text": "「相談を聞く相づち｜寄り添ううさぎの返事」全16種類。\n「うんうん」「そうなんだね」など、話を聞く気持ちを伝えるやさしい返事に。\nhttps://line.me/S/sticker/37701262",
+        "url": "https://line.me/S/sticker/37701262",
+        "parent_image_count": 2,
+        "parent_image_order": [
+          "conversation",
+          "catalogue"
+        ],
+        "reply_image_count": 0,
+        "buffer_media_urls": [
+          "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af8fea59f1cfacab9741c91",
+          "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af8fea5157682fc26331ced"
+        ],
+        "confirmed_in_saved_composer": true
+      },
+      "do_not_resend": true
+    },
+    {
+      "key": "2026-11-15:threads:37582442",
+      "service": "threads",
+      "sticker_id": "37582442",
+      "title": "宅配便の受け取り・再配達・置き配の連絡",
+      "text": "荷物が届く日、家族に「受け取れそう？」と確認したいとき。\n宅配便の連絡、みなさんはどう共有していますか？",
+      "thread_reply": "「宅配便の受け取り・再配達・置き配の連絡」全16種類。\n「荷物、今日届くよ」「受け取れそう？」など、家族との荷物の連絡に。\nhttps://line.me/S/sticker/37582442",
+      "share_url": "https://line.me/S/sticker/37582442",
+      "scheduled_at": "2026-11-15T18:13:00+09:00",
+      "state": "verified_ui",
+      "post_id": "6af8fefa6c6fd95e1f85ee21",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/daily-20261115-37582442.jpg",
+      "image_sha256": "01580aeb84d55adfc2e0f1e6a753a27070e77788d27569f315050e091ae70131",
+      "threads_main_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/conversation-20261115-37582442.jpg",
+      "threads_main_image_sha256": "056363ba7bb673f5d3ea756c67df0fe16787766d36ebdc25e1c17fd15aeced0c",
+      "threads_image_layout": "conversation_then_catalogue",
+      "threads_conversation_evidence": {
+        "sticker_id": "37582442",
+        "image_sha256": "056363ba7bb673f5d3ea756c67df0fe16787766d36ebdc25e1c17fd15aeced0c",
+        "visually_verified": true,
+        "official_sources": [
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853465/android/sticker.png?v=1",
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853466/android/sticker.png?v=1"
+        ],
+        "source_sha256": [
+          "d0ecf7b53dab5f7c4bc9d4e59dede55eb9310242163ce82241a4fbfe524c8b71",
+          "c5a00bc44c8e42e8535981786a6f76491863e6a8159e15536658fa59cc200514"
+        ],
+        "method": "imagegen_reference_composite"
+      },
+      "readback": {
+        "parent_text": "荷物が届く日、家族に「受け取れそう？」と確認したいとき。\n宅配便の連絡、みなさんはどう共有していますか？",
+        "reply_text": "「宅配便の受け取り・再配達・置き配の連絡」全16種類。\n「荷物、今日届くよ」「受け取れそう？」など、家族との荷物の連絡に。\nhttps://line.me/S/sticker/37582442",
+        "url": "https://line.me/S/sticker/37582442",
+        "parent_image_count": 2,
+        "parent_image_order": [
+          "conversation",
+          "catalogue"
+        ],
+        "reply_image_count": 0,
+        "buffer_media_urls": [
+          "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af8fee05f895d4a99fec28d",
+          "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af8fee09f1cfacab9741d43"
+        ],
+        "confirmed_in_saved_composer": true
+      },
+      "do_not_resend": true
+    },
+    {
+      "key": "2026-11-15:threads:37713509",
+      "service": "threads",
+      "sticker_id": "37713509",
+      "title": "お風呂入る・出たよの連絡｜カピバラの返事",
+      "text": "お風呂に入る前、しばらく返信できないことをひと言。\n家族や友だちへの連絡も、カピバラだと少しのんびりした雰囲気に。",
+      "thread_reply": "「お風呂入る・出たよの連絡｜カピバラの返事」全16種類。\n「今からお風呂！」「しばらく返信できないよ」など、入浴前後の連絡に。\nhttps://line.me/S/sticker/37713509",
+      "share_url": "https://line.me/S/sticker/37713509",
+      "scheduled_at": "2026-11-15T20:19:00+09:00",
+      "state": "verified_ui",
+      "post_id": "6af8fe676deb740af6398e19",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/daily-20261115-37713509.jpg",
+      "image_sha256": "691f6a4017305ac442ba4be50bc44868945afa24eaaa2f21552c118784b83db1",
+      "threads_main_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/conversation-20261115-37713509.jpg",
+      "threads_main_image_sha256": "ceeca4c9ea0672d8541e1f61df3fb20ad9780c55186530219604f9a7401aa614",
+      "threads_image_layout": "conversation_then_catalogue",
+      "threads_conversation_evidence": {
+        "sticker_id": "37713509",
+        "image_sha256": "ceeca4c9ea0672d8541e1f61df3fb20ad9780c55186530219604f9a7401aa614",
+        "visually_verified": true,
+        "official_sources": [
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/925062009/android/sticker.png?v=1",
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/925062010/android/sticker.png?v=1"
+        ],
+        "source_sha256": [
+          "26e70dd50f711596712db41388e00fb888bec1dfa5df3053f73b93053a6c3aa4",
+          "a02219a217241434383d19bcdd6e8c8c421b6cf74cd6e7918be4ca334d6ca239"
+        ],
+        "method": "imagegen_reference_composite"
+      },
+      "readback": {
+        "parent_text": "お風呂に入る前、しばらく返信できないことをひと言。\n家族や友だちへの連絡も、カピバラだと少しのんびりした雰囲気に。",
+        "reply_text": "「お風呂入る・出たよの連絡｜カピバラの返事」全16種類。\n「今からお風呂！」「しばらく返信できないよ」など、入浴前後の連絡に。\nhttps://line.me/S/sticker/37713509",
+        "url": "https://line.me/S/sticker/37713509",
+        "parent_image_count": 2,
+        "parent_image_order": [
+          "conversation",
+          "catalogue"
+        ],
+        "reply_image_count": 0,
+        "buffer_media_urls": [
+          "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af8fe355f895d4a99fec076",
+          "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af8fe35858724c8176c5ffc"
+        ],
+        "confirmed_in_saved_composer": true
+      },
+      "do_not_resend": true
+    },
+    {
+      "key": "2026-11-15:threads:37777926",
+      "service": "threads",
+      "sticker_id": "37777926",
+      "title": "大好き｜恋人・夫婦のラブラブな気持ち",
+      "text": "「好き」って、何でもない日にも伝えたくなる。\n大切な人へのLINE、照れるときはスタンプに頼ってもいいですよね。",
+      "thread_reply": "「大好き｜恋人・夫婦のラブラブな気持ち」全16種類。\n「だいすき」「今日も大好き！」など、恋人や夫婦のやり取りに。\nhttps://line.me/S/sticker/37777926",
+      "share_url": "https://line.me/S/sticker/37777926",
+      "scheduled_at": "2026-11-15T21:25:00+09:00",
+      "state": "verified_ui",
+      "post_id": "6af8fdb9866dffc186137af2",
+      "image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/daily-20261115-37777926.jpg",
+      "image_sha256": "30a2a5e0bf75ea1df0d7ca83db367fffc1efb6ba727fd12bccdaa6a6e434c168",
+      "threads_main_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/conversation-20261115-37777926.jpg",
+      "threads_main_image_sha256": "d0fbac710ba220d6db806b93aa4a68f157af187b5a8be16409f500a5ea6791d8",
+      "threads_image_layout": "conversation_then_catalogue",
+      "threads_conversation_evidence": {
+        "sticker_id": "37777926",
+        "image_sha256": "d0fbac710ba220d6db806b93aa4a68f157af187b5a8be16409f500a5ea6791d8",
+        "visually_verified": true,
+        "official_sources": [
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/926589697/android/sticker.png?v=1",
+          "https://stickershop.line-scdn.net/stickershop/v1/sticker/926589698/android/sticker.png?v=1"
+        ],
+        "source_sha256": [
+          "b95e7e6be2d04881a323e02bd10622bacc96341acdd515b17c71278edadac625",
+          "d7226a2ed5297e47b6172cf875d8a949bf02b0fe5507f616095dbe5438b8350b"
+        ],
+        "method": "imagegen_reference_composite"
+      },
+      "readback": {
+        "parent_text": "「好き」って、何でもない日にも伝えたくなる。\n大切な人へのLINE、照れるときはスタンプに頼ってもいいですよね。",
+        "reply_text": "「大好き｜恋人・夫婦のラブラブな気持ち」全16種類。\n「だいすき」「今日も大好き！」など、恋人や夫婦のやり取りに。\nhttps://line.me/S/sticker/37777926",
+        "url": "https://line.me/S/sticker/37777926",
+        "parent_image_count": 2,
+        "parent_image_order": [
+          "conversation",
+          "catalogue"
+        ],
+        "reply_image_count": 0,
+        "buffer_media_urls": [
+          "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af8fd8b9f1cfacab9741a00",
+          "https://images.buffer.com/dynamic-internal/fit-in/360x/filters:format(webp)/https://buffer-media-uploads.s3.amazonaws.com/6ad4f9686f9886286742dcd5/6af8fd8bcced0aebb690d3cd"
+        ],
+        "confirmed_in_saved_composer": true
+      },
+      "do_not_resend": true
     }
   ]
 }
