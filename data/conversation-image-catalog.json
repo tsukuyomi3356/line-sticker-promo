@@ -1,0 +1,279 @@
+{
+  "policy_date_jst": "2026-11-15",
+  "purpose": "Reusable Threads LINE conversation images keyed by LINE sticker work ID; image reused across posting dates; never interpreted as authorization to duplicate a post.",
+  "image_selection_rule": "Reuse verified existing image for the exact sticker_id. Generate a new conversation image only for sticker_id without an existing verified valid image. Verify official artwork and URL/SHA256 before scheduling. Missing/invalid evidence blocks scheduling; never substitute another work.",
+  "data_provenance": "Existing Nov14 and Nov15 GitHub ledgers; no fresh image URL retrieval or Buffer reread in this update.",
+  "format": "parent image 1 conversation; parent image 2 same-work catalogue; reply images 0",
+  "items": [
+    {
+      "sticker_id": "37582437",
+      "title": "忘れ物チェック・持ち物確認・外出前の連絡",
+      "conversation_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/conversation-20261115-37582437.jpg",
+      "conversation_image_sha256": "0bd20afd4666ee0cb062183a1b2d7aac069d7a9048198e9dc5bf53074ed9bbf1",
+      "source_date_jst": "2026-11-15",
+      "catalogue_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/daily-20261115-37582437.jpg",
+      "official_sticker_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853329/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853330/android/sticker.png?v=1"
+      ],
+      "official_source_sha256": [
+        "2766e065f6e75aadefbdf7ed062478bad07a8de75c1084318ad95af957a8212a",
+        "e1199de5faa9a98d3dd55bcfd3994be13dcabc23518fc20d9949dc75c10ad0e7"
+      ],
+      "visually_verified": true,
+      "verification_record": "ledger/reservations-2026-11-15.json"
+    },
+    {
+      "sticker_id": "37582442",
+      "title": "宅配便の受け取り・再配達・置き配の連絡",
+      "conversation_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/conversation-20261115-37582442.jpg",
+      "conversation_image_sha256": "056363ba7bb673f5d3ea756c67df0fe16787766d36ebdc25e1c17fd15aeced0c",
+      "source_date_jst": "2026-11-15",
+      "catalogue_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/daily-20261115-37582442.jpg",
+      "official_sticker_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853465/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921853466/android/sticker.png?v=1"
+      ],
+      "official_source_sha256": [
+        "d0ecf7b53dab5f7c4bc9d4e59dede55eb9310242163ce82241a4fbfe524c8b71",
+        "c5a00bc44c8e42e8535981786a6f76491863e6a8159e15536658fa59cc200514"
+      ],
+      "visually_verified": true,
+      "verification_record": "ledger/reservations-2026-11-15.json"
+    },
+    {
+      "sticker_id": "37610765",
+      "title": "街の設備で面白い例え｜日常の返事",
+      "conversation_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/conversation-20261114-37610765.jpg",
+      "conversation_image_sha256": "c22b38c4d8bb76e746882b9f2487ff2810da168d1e2be326f647e8024ac0fd8f",
+      "source_date_jst": "2026-11-14",
+      "catalogue_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/66beb8070e193451142d4496595164060395fa28/stamps/daily-20261106-37610765.jpg",
+      "official_sticker_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562929/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/922562933/android/sticker.png?v=1"
+      ],
+      "official_source_sha256": [
+        "9acefb896d240ba0d385998d25338495e4142f413ac235a6c0d01732a6c9ba39",
+        "7fd293ed0dc96420e153c0620227e848f4ab71445acd6b3aed8dd1bc11ef670a"
+      ],
+      "visually_verified": true,
+      "verification_record": "operations/manual/2026-11-14-evening-conversation-reservations.json"
+    },
+    {
+      "sticker_id": "37635402",
+      "title": "遊んだ後のお礼・帰宅連絡・また会おう",
+      "conversation_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/conversation-20261114-37635402.jpg",
+      "conversation_image_sha256": "3939d5e3f19036f67c101a411db08c2610228d82df63e29f18ecd59f63777aa3",
+      "source_date_jst": "2026-11-14",
+      "catalogue_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/66beb8070e193451142d4496595164060395fa28/stamps/daily-20261101-37635402.jpg",
+      "official_sticker_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163217/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163226/android/sticker.png?v=1"
+      ],
+      "official_source_sha256": [
+        "6f2c800891cb30953cc13caf38d161b8215bc6b61263b3824de2db6233d3791d",
+        "a557bdb6f3c296d90e48109ac505d6ae399288dd62b10d098ba252507bd8dbed"
+      ],
+      "visually_verified": true,
+      "verification_record": "operations/manual/2026-11-14-evening-conversation-reservations.json"
+    },
+    {
+      "sticker_id": "37657805",
+      "title": "手が離せない時の返事｜あとで連絡する",
+      "conversation_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/conversation-20261114-37657805.jpg",
+      "conversation_image_sha256": "7eb428fc2f7b1c1c8e6569f78bb641a5545a493e8ca5f9917d3c52fca9a353e5",
+      "source_date_jst": "2026-11-14",
+      "catalogue_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/66beb8070e193451142d4496595164060395fa28/stamps/daily-20261101-37657805.jpg",
+      "official_sticker_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714145/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714159/android/sticker.png?v=1"
+      ],
+      "official_source_sha256": [
+        "9a13ff5b2b230f01baa8e908aa8f6623aa0baa732e3d7e3af9ef9fdc62d50935",
+        "73f2dc6e387f82df933951f031d843e652efaae63076b79feca2ef99ba14ec82"
+      ],
+      "visually_verified": true,
+      "verification_record": "operations/manual/2026-11-14-evening-conversation-reservations.json"
+    },
+    {
+      "sticker_id": "37657809",
+      "title": "褒められて照れる返事｜かわいいアザラシ",
+      "conversation_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/5a83fe384dcf637cfe169a12bb31d87d30704c85/stamps/conversation-20261114-37657809.jpg",
+      "conversation_image_sha256": "48dcd8122760559bd976363b9b8884aca6a36790fc2ad2ec76773aa5ec4eea6c",
+      "source_date_jst": "2026-11-14",
+      "catalogue_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/66beb8070e193451142d4496595164060395fa28/stamps/daily-20261101-37657809.jpg",
+      "official_sticker_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714233/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/923714235/android/sticker.png?v=1"
+      ],
+      "official_source_sha256": [
+        "244887f6be8ffd2dde2c5b794f8972ae5a6cfe01c7477f153aec2a8694e5b079",
+        "8c295585af94f9f759dcd799c9e5391b11c7afdec140e48f6705c4cb2e737bf8"
+      ],
+      "visually_verified": true,
+      "verification_record": "operations/manual/2026-11-14-evening-conversation-reservations.json"
+    },
+    {
+      "sticker_id": "37701262",
+      "title": "相談を聞く相づち｜寄り添ううさぎの返事",
+      "conversation_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/conversation-20261115-37701262.jpg",
+      "conversation_image_sha256": "b39f57a6996cdbedf0671957d4743d189d4c7333b8332a1b34b344072572f3f5",
+      "source_date_jst": "2026-11-15",
+      "catalogue_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/daily-20261115-37701262.jpg",
+      "official_sticker_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775257/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775258/android/sticker.png?v=1"
+      ],
+      "official_source_sha256": [
+        "99d116d487e6224b2c347dac7c9a980d7f56f8557d5465b8d9a6ccff5f2ade56",
+        "1cb290e3f3d3aa9cf34632c60e5c5c1f17a59bda9a391dfc60f6a55f71982134"
+      ],
+      "visually_verified": true,
+      "verification_record": "ledger/reservations-2026-11-15.json"
+    },
+    {
+      "sticker_id": "37701264",
+      "title": "今から帰る・帰宅連絡｜家族へ毎日使える",
+      "conversation_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/66beb8070e193451142d4496595164060395fa28/stamps/conversation-20261114-37701264.jpg",
+      "conversation_image_sha256": "8b4f50f13e6953a65606c488f6879f7994f181449d981a0e37e5df9ec5ac8e17",
+      "source_date_jst": "2026-11-14",
+      "catalogue_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/66beb8070e193451142d4496595164060395fa28/stamps/daily-20261114-37701264.jpg",
+      "official_sticker_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775281/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775294/android/sticker.png?v=1"
+      ],
+      "official_source_sha256": [
+        "c03ca51b56541d60b58d3788654207f8f0dea6a182148ea418b308955557f88f",
+        "a573e2c195dd6c90823a9a475ce3b81d947ecde6f6d388aacd8034975a17d418"
+      ],
+      "visually_verified": true,
+      "verification_record": "operations/tests/2026-11-14-conversation-first-buffer-test.json"
+    },
+    {
+      "sticker_id": "37701266",
+      "title": "ペットのお世話・引き継ぎ連絡｜三毛猫",
+      "conversation_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/conversation-20261115-37701266.jpg",
+      "conversation_image_sha256": "969943fd24e97f9887abfa6190129ed40e23db54d07c27b0322a3bd65a29ed52",
+      "source_date_jst": "2026-11-15",
+      "catalogue_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/daily-20261115-37701266.jpg",
+      "official_sticker_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775321/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/924775322/android/sticker.png?v=1"
+      ],
+      "official_source_sha256": [
+        "df34ef7ccae610360d286b228e1b642b4c4de30333b40750f4c169355c719d1b",
+        "0ada913c024db28eb3f7d366f2bde38faf8de060c3c6aebd28507a088770b989"
+      ],
+      "visually_verified": true,
+      "verification_record": "ledger/reservations-2026-11-15.json"
+    },
+    {
+      "sticker_id": "37713509",
+      "title": "お風呂入る・出たよの連絡｜カピバラの返事",
+      "conversation_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/conversation-20261115-37713509.jpg",
+      "conversation_image_sha256": "ceeca4c9ea0672d8541e1f61df3fb20ad9780c55186530219604f9a7401aa614",
+      "source_date_jst": "2026-11-15",
+      "catalogue_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/daily-20261115-37713509.jpg",
+      "official_sticker_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/925062009/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/925062010/android/sticker.png?v=1"
+      ],
+      "official_source_sha256": [
+        "26e70dd50f711596712db41388e00fb888bec1dfa5df3053f73b93053a6c3aa4",
+        "a02219a217241434383d19bcdd6e8c8c421b6cf74cd6e7918be4ca334d6ca239"
+      ],
+      "visually_verified": true,
+      "verification_record": "ledger/reservations-2026-11-15.json"
+    },
+    {
+      "sticker_id": "37713527",
+      "title": "洗濯物の取り込み・家事当番の家族連絡",
+      "conversation_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/conversation-20261115-37713527.jpg",
+      "conversation_image_sha256": "341c9da5e76078d14e7b256c62e01f95db747d8657f59884f0b764f3b5daee1b",
+      "source_date_jst": "2026-11-15",
+      "catalogue_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/daily-20261115-37713527.jpg",
+      "official_sticker_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/925062409/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/925062410/android/sticker.png?v=1"
+      ],
+      "official_source_sha256": [
+        "2c4adbb7ec22a1bb3f2258e4b4d74311ca76278f78fdc2aaebb0d53f44a633e0",
+        "ff242b63ead94e1d0e7a877d21a4b9485da238557dead06930509fca81747818"
+      ],
+      "visually_verified": true,
+      "verification_record": "ledger/reservations-2026-11-15.json"
+    },
+    {
+      "sticker_id": "37713548",
+      "title": "節約・支払い・割り勘｜招き猫のお金連絡",
+      "conversation_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/conversation-20261115-37713548.jpg",
+      "conversation_image_sha256": "644c796187978b9dc2a71ec5dcc7f8478c4bb5dc0b64434316d5a8870ee8e173",
+      "source_date_jst": "2026-11-15",
+      "catalogue_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/daily-20261115-37713548.jpg",
+      "official_sticker_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/925062817/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/925062818/android/sticker.png?v=1"
+      ],
+      "official_source_sha256": [
+        "ce2106c2a8f8109b0f56abb7d6a602dcc5d39f0334247dd99d0c15e7104f2ab1",
+        "3a21e9da04b2f4860f265197fe15f3eadd561b0c40bfcd1797c0f1944c745669"
+      ],
+      "visually_verified": true,
+      "verification_record": "ledger/reservations-2026-11-15.json"
+    },
+    {
+      "sticker_id": "37714986",
+      "title": "返信不要・既読だけでOK｜連絡と共有",
+      "conversation_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/conversation-20261115-37714986.jpg",
+      "conversation_image_sha256": "2e4e940b2586ee98ebd9742ae899b73454f145391884b967174352e5c8697a91",
+      "source_date_jst": "2026-11-15",
+      "catalogue_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/daily-20261115-37714986.jpg",
+      "official_sticker_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/925100793/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/925100794/android/sticker.png?v=1"
+      ],
+      "official_source_sha256": [
+        "fbae7e12efeef38aedd752a7bc48270c047a5fc8c7ca2ae5c6194c1fb71355d1",
+        "86954eedd7f22e772d71824f7144e9e8590d08403e91c7fbf26e570bc0f626b0"
+      ],
+      "visually_verified": true,
+      "verification_record": "ledger/reservations-2026-11-15.json"
+    },
+    {
+      "sticker_id": "37777926",
+      "title": "大好き｜恋人・夫婦のラブラブな気持ち",
+      "conversation_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/conversation-20261115-37777926.jpg",
+      "conversation_image_sha256": "d0fbac710ba220d6db806b93aa4a68f157af187b5a8be16409f500a5ea6791d8",
+      "source_date_jst": "2026-11-15",
+      "catalogue_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/daily-20261115-37777926.jpg",
+      "official_sticker_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/926589697/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/926589698/android/sticker.png?v=1"
+      ],
+      "official_source_sha256": [
+        "b95e7e6be2d04881a323e02bd10622bacc96341acdd515b17c71278edadac625",
+        "d7226a2ed5297e47b6172cf875d8a949bf02b0fe5507f616095dbe5438b8350b"
+      ],
+      "visually_verified": true,
+      "verification_record": "ledger/reservations-2026-11-15.json"
+    },
+    {
+      "sticker_id": "37932819",
+      "title": "スーパーのレジ列あるある｜買い物連絡",
+      "conversation_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/conversation-20261115-37932819.jpg",
+      "conversation_image_sha256": "aa5d117e995862bd4463ff618c05b04c04a95cab19e8fb601a6baf8d24ac3bfa",
+      "source_date_jst": "2026-11-15",
+      "catalogue_image_url": "https://raw.githubusercontent.com/tsukuyomi3356/line-sticker-promo-assets/47e02686774dd72e17e810ebc1f360abfc748df1/stamps/daily-20261115-37932819.jpg",
+      "official_sticker_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/930399985/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/930399986/android/sticker.png?v=1"
+      ],
+      "official_source_sha256": [
+        "939e94f67f3e186ec02a22baa4e8c956fc8c98c7a24fbf9e03a08c980db5f358",
+        "5a9e13fdbeb55b47d0f70d240284036c979301361b743f629d5c15a6f1094161"
+      ],
+      "visually_verified": true,
+      "verification_record": "ledger/reservations-2026-11-15.json"
+    }
+  ]
+}
