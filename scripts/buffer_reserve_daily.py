@@ -103,7 +103,19 @@ def validate(req):
     target=(at.date() if late_night else at.date()+timedelta(days=1) if night else at.date()).isoformat()
     check(req['date']==DAY==target and (not night or (at.hour,at.minute)>=(22,30) or late_night),
           'Invalid target date or night window')
-    check(len(req['products'])==10 and len({p['sticker_id'] for p in req['products']})==10,'Need ten unique products')
+    six = DAY >= '2026-11-17'
+    target_count = 6 if six else 10
+    check(isinstance(req.get('products'),list) and
+          len(req['products'])==target_count and
+          len({p['sticker_id'] for p in req['products']})==target_count,
+          'Need required count of unique products')
+    if six:
+        allowed = ('empathy_humor','conversation_example','work_introduction')
+        purposes = [p.get('post_purpose') for p in req['products']]
+        check(req.get('version')=='threads_6_v1' and
+              all(x in allowed for x in purposes) and
+              all(purposes.count(x)==2 for x in allowed),
+              'LINE_SIX_MUST_BE_2_HUMOR_2_CONVERSATION_2_INTRODUCTION')
     for p in req['products']:
         sid=p['sticker_id']; check(re.fullmatch(r'\d{7,12}',sid),'Invalid product ID')
         check(p['share_url']=='https://line.me/S/sticker/'+sid,'Sticker share URL mismatch')
@@ -148,8 +160,13 @@ def validate_post_format(product, service):
     blocks=parent.split('\n\n')
     check(2<=len(blocks)<=5 and all(b.strip() for b in blocks),
           'Require readable parent paragraphs')
-    check(any('？' in b or '?' in b for b in blocks),
-          'Parent should invite a natural reply')
+    if DAY >= '2026-11-17':
+        check(40 <= len(parent.replace('\\n','')) <= 100 and
+              100 <= len(reply.replace('\\n','')) <= 350,
+              'LINE_SIX_PARENT_OR_REPLY_LENGTH_INVALID')
+    else:
+        check(any('？' in b or '?' in b for b in blocks),
+              'Parent should invite a natural reply')
     check(reply.splitlines()[-1]==product['share_url'],'Reply needs standalone final URL')
     check(len(reply.split('\n\n'))>=3 and all(b.strip() for b in reply.split('\n\n')),
           'Require readable reply paragraphs')
@@ -351,7 +368,8 @@ def main():
     if night:
         for service in EXPECTED:
             existing=sum(e.get('service')==service and e.get('state')=='verified' for e in j['posts'])
-            check(existing+sum(e['service']==service for e in plan)==10,'Incomplete next-day plan or insufficient Buffer capacity')
+            check(existing+sum(e['service']==service for e in plan)==(6 if DAY >= '2026-11-17' else 10),
+                  'Incomplete next-day plan or insufficient Buffer capacity')
     print('VALIDATED_PLAN='+json.dumps(plan,ensure_ascii=False),flush=True)
     if not write:print('DRY_RUN_PASSED; no posts created');return
     # One fixed Actions concurrency group serializes all writers; persist intent before POST.
