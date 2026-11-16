@@ -103,7 +103,8 @@ def validate(req):
     target=(at.date() if late_night else at.date()+timedelta(days=1) if night else at.date()).isoformat()
     check(req['date']==DAY==target and (not night or (at.hour,at.minute)>=(22,30) or late_night),
           'Invalid target date or night window')
-    check(len(req['products'])==10 and len({p['sticker_id'] for p in req['products']})==10,'Need ten unique products')
+    target_count = 6 if DAY >= '2026-11-17' else 10
+    check(len(req['products'])==target_count and len({p['sticker_id'] for p in req['products']})==target_count,'Required unique products count mismatch')
     for p in req['products']:
         sid=p['sticker_id']; check(re.fullmatch(r'\d{7,12}',sid),'Invalid product ID')
         check(p['share_url']=='https://line.me/S/sticker/'+sid,'Sticker share URL mismatch')
@@ -351,7 +352,7 @@ def main():
     if night:
         for service in EXPECTED:
             existing=sum(e.get('service')==service and e.get('state')=='verified' for e in j['posts'])
-            check(existing+sum(e['service']==service for e in plan)==10,'Incomplete next-day plan or insufficient Buffer capacity')
+            check(existing+sum(e['service']==service for e in plan)==(6 if DAY >= '2026-11-17' else 10),'Incomplete next-day plan or insufficient Buffer capacity')
     print('VALIDATED_PLAN='+json.dumps(plan,ensure_ascii=False),flush=True)
     if not write:print('DRY_RUN_PASSED; no posts created');return
     # One fixed Actions concurrency group serializes all writers; persist intent before POST.
