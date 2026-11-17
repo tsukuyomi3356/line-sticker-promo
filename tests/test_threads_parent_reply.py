@@ -3,6 +3,7 @@
 import sys
 import unittest
 from copy import deepcopy
+from unittest.mock import patch
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -27,6 +28,13 @@ def scheduled():
     return dict(text=PARENT,channelId="threads-channel",dueAt=entry()["scheduled_at"],status="scheduled",assets=[],metadata={"threadCount":2,"thread":[{"text":PARENT,"assets":[{"id":"asset-1","mimeType":"image/jpeg","source":IMAGE},{"id":"asset-2","mimeType":"image/png","source":SINGLE}]},{"text":REPLY,"assets":[]}]})
 
 class ThreadSafety(unittest.TestCase):
+    def setUp(self):
+        # Fixtures are from Oct 29. Pin date to historical ten-post policy;
+        # today's six-post policy is tested by test_threads_six_contract.
+        self.legacy_day=patch.object(b,'DAY','2026-10-29')
+        self.legacy_day.start()
+        self.addCleanup(self.legacy_day.stop)
+
     def test_parent_and_reply_format(self):
         b.validate_post_format(product(),"threads")
 
