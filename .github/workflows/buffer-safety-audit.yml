@@ -1,9 +1,7 @@
 name: Buffer safety tests and read-only audit
 on:
-  push:
-    branches: [feature/safe-daily-promo-20261021]
-    paths: [.github/workflows/buffer-safety-audit.yml]
   workflow_dispatch:
+
 permissions:
   contents: read
 concurrency:
