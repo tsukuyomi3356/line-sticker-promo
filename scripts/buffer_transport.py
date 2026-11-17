@@ -12,6 +12,44 @@ MAX_ATTEMPTS = 5
 MAX_WAIT = 180
 MIN_INTERVAL = 6
 _last_call = None
+_last_quota = {}
+
+def quota_snapshot(headers):
+    """Parse only the 15min/day/30days remaining windows, never partition IDs."""
+    if headers is None:
+        return {}
+    values = headers.get_all('RateLimit', []) if hasattr(headers, 'get_all') else []
+    if not values and hasattr(headers,'get'):
+        value=headers.get('RateLimit','')
+        values=[value] if value else []
+    result={}
+    for value in values:
+        for name, remaining, reset in re.findall(
+                r'"[0-9]+-in-(15min|1day|30days)";\s*r=(\d+);\s*t=(\d+)',
+                value,re.I):
+            result[name.lower()]={'remaining':int(remaining),'reset_seconds':int(reset)}
+    return result
+
+def observe_quota(headers):
+    """Reuse existing API response: no dedicated quota query."""
+    global _last_quota
+    snapshot=quota_snapshot(headers)
+    if snapshot:
+        _last_quota=snapshot
+        print(json.dumps({'event':'buffer_quota','windows':snapshot},
+                         sort_keys=True),flush=True)
+
+def require_quota_budget(request_count,context='preflight'):
+    if not _last_quota:
+        print(json.dumps({'event':'buffer_quota_unavailable','context':context}),flush=True)
+        return
+    for name, status in _last_quota.items():
+        if status['remaining']<=request_count:
+            print(json.dumps({'event':'buffer_quota_low_stop','window':name,
+                              'remaining':status['remaining'],
+                              'required':request_count,'context':context}),flush=True)
+            raise RuntimeError('BUFFER_QUOTA_LOW_SAFE_STOP')
+
 
 def retry_delay(value, attempt):
     try:
