@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.request import Request,urlopen
 from urllib.error import HTTPError
 from zoneinfo import ZoneInfo
-from buffer_transport import call as buffer_call
+from buffer_transport import call as buffer_call, observe_quota, require_quota_budget
 JST=ZoneInfo('Asia/Tokyo')
 EXPECTED={'threads':'tsukuyomi3356'}  # X disconnected: Threads-only new reservations
 BRANCH='feature/safe-daily-promo-20261021'
@@ -25,7 +25,11 @@ def http(url,payload=None,token=None,method=None):
     if token: headers['Authorization']='Bearer '+token
     if payload is not None: headers['Content-Type']='application/json'
     req=Request(url,data=None if payload is None else json.dumps(payload,ensure_ascii=False).encode(),headers=headers,method=method)
-    with urlopen(req,timeout=35) as r: return json.load(r)
+    with urlopen(req,timeout=35) as r:
+        result=json.load(r)
+        if url=='https://api.buffer.com':
+            observe_quota(r.headers)
+        return result
 def gql(q):
     r=buffer_call(q, lambda: http('https://api.buffer.com',{'query':q},os.environ['BUFFER_API_KEY']))
     check(not r.get('errors'),'Buffer GraphQL rejected request')
@@ -372,12 +376,16 @@ def main():
                   'Incomplete next-day plan or insufficient Buffer capacity')
     print('VALIDATED_PLAN='+json.dumps(plan,ensure_ascii=False),flush=True)
     if not write:print('DRY_RUN_PASSED; no posts created');return
+    # Existing Buffer headers fund the 1 create + 1 by-ID readback per
+    # intended reservation; no quota-only API request is introduced.
+    require_quota_budget(2*len(plan), context='line_preflight')
     # One fixed Actions concurrency group serializes all writers; persist intent before POST.
+    # Reuse the complete initial history, then append only exact verified posts.
     for e in plan:
         time.sleep(5+random.uniform(0.5,2))
         check(stamp(e['scheduled_at'])>now()+timedelta(minutes=5),'Reservation time is no longer safely future')
         oid,cid=mapped[e['service']]
-        fresh=history(oid,live_channel=cid)
+        fresh=posts  # Initial snapshot + post-by-ID verified additions.
         check(not conflicts(fresh,cid,e['sticker_id'],stamp(e['scheduled_at'])),'Live duplicate/time conflict')
         check(sum(p['channelId']==cid and p['status'] in ('scheduled','sending','buffer') for p in fresh)<10,'Queue became full')
         e['state']='attempting';j['posts'].append(e);persist(j)
@@ -392,6 +400,7 @@ def main():
         matches=[get_post(created['id'])]
         check(len(matches)==1 and verify(matches[0],e,cid) and [a['id'] for a in matches[0]['assets']]==e['asset_ids'],'Readback verification failed; hold for investigation')
         e['state']='verified';persist(j)
+        posts.append(matches[0])
         print('RESERVATION_VERIFIED='+json.dumps(e,ensure_ascii=False),flush=True)
     print('FINAL_VERIFIED_COUNT='+str(sum(e['state']=='verified' for e in j['posts'])),flush=True)
 if __name__=='__main__':
